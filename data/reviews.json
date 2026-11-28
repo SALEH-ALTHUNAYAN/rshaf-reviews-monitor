@@ -1,6 +1,43 @@
 {
- "updated_at": "2026-11-28T15:26:28Z",
+ "updated_at": "2026-11-28T16:52:14Z",
  "reviews": [
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2s0ek9ISnVOamxzVTJ4NFRFSm1TMmN5UkhJMlJXYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-hazm",
+   "brand": "رشف",
+   "branch_name": "الرس - الحزم (شارع الجريف)",
+   "city": "الرس",
+   "stars": 5,
+   "text": "قهوتهم يممممي والموظف رمضان محترم وخدوم وأخلاقه عاليه ❤️\n\nTheir coffee is sooo delicious! And the employee Ramadan, is very respectful, helpful, and incredibly well-mannered❤️",
+   "text_translated": null,
+   "published_at": "2026-11-28T14:40:11.440Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJM1scVFrLgxURrgNoyU5fHDk",
+   "owner_reply": "يا مرحبا ديم، قهوتنا يمّي عندك وهذا يفرحنا مره، وبنوصّل شكرك لرمضان على أخلاقه وخدمته، نشوفك قريب 🩵",
+   "collected_at": "2026-11-28T16:51:15Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "taste",
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "قهوة لذيذة وموظف رمضان محترم وخدوم",
+    "staff_mentions": [
+     {
+      "name": "رمضان",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [
+     "قهوة"
+    ],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
   {
    "id": "Ci9DQUlRQUNvZENodHljRjlvT25GNk1WaFVUVmd3YW5aS1IxbFNVV3RxV2tkUFQwRRAB",
    "source": "apify",
