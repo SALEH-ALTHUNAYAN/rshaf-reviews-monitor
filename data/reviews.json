@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-28T23:18:16Z",
+ "updated_at": "2026-11-28T23:39:44Z",
  "reviews": [
   {
    "id": "Ci9DQUlRQUNvZENodHljRjlvT2pOSmRIUlRiWEpTZWxSUWEycFFUSEJhZW5oYVpFRRAB",
@@ -55,7 +55,7 @@
    "text_translated": null,
    "published_at": "2026-11-28T21:40:35.749Z",
    "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJQxBHFQAZghURcfhIamLDdPM",
-   "owner_reply": null,
+   "owner_reply": "هلا وغلا، شاكرين لك ذوقك على الكركدية، وبنوصّل شكرك لمحمد على بشاشته، بالخدمة دايم 🩵",
    "collected_at": "2026-11-28T23:17:30Z",
    "analysis": {
     "sentiment": "positive",
@@ -75,6 +75,40 @@
     "products": [
      "كركدية"
     ],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2toQ1ZIaFlPVWR3VXpOa1dqSnVUMmQyTUhJelZFRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-bukayriyah",
+   "brand": "رشف",
+   "branch_name": "البكيرية - طريق الملك عبدالعزيز",
+   "city": "البكيرية",
+   "stars": 5,
+   "text": "محمد شوجيب 👍🏻",
+   "text_translated": null,
+   "published_at": "2026-11-28T21:33:02.139Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJQxBHFQAZghURcfhIamLDdPM",
+   "owner_reply": "مساك الله بالخير، شاكرين لك تقييمك الحلو، وبنوصّل شكرك لمحمد شوجيب، ولا تطوّل علينا 🩵",
+   "collected_at": "2026-11-28T23:39:11Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "إشادة بالموظف محمد شوجيب",
+    "staff_mentions": [
+     {
+      "name": "محمد شوجيب",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [],
     "action": "",
     "model": "claude-haiku-5-5"
    },
