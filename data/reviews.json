@@ -1,6 +1,300 @@
 {
- "updated_at": "2026-11-28T16:52:14Z",
+ "updated_at": "2026-11-28T23:18:16Z",
  "reviews": [
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2pOSmRIUlRiWEpTZWxSUWEycFFUSEJhZW5oYVpFRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-hazm",
+   "brand": "رشف",
+   "branch_name": "الرس - الحزم (شارع الجريف)",
+   "city": "الرس",
+   "stars": 5,
+   "text": "القهوة لذيذه وجودتها ممتازه والخدمه سريعه ، شكر خاص لمحمد شاهين ورمضان على حسن التعامل والتعاون وسرعة تلبيه الطلب كانوا في قمه الاحترافيه",
+   "text_translated": null,
+   "published_at": "2026-11-28T23:02:08.850Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJM1scVFrLgxURrgNoyU5fHDk",
+   "owner_reply": "يا هلا، شهادتك بالقهوة وسرعة الخدمة غالية علينا، وبنوصّل شكرك لمحمد شاهين ورمضان، الله يسعدك 🩵",
+   "collected_at": "2026-11-28T23:17:30Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "taste",
+     "speed",
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "قهوة لذيذة وجودة ممتازة وخدمة سريعة مع شكر للموظفين",
+    "staff_mentions": [
+     {
+      "name": "محمد شاهين",
+      "sentiment": "positive"
+     },
+     {
+      "name": "رمضان",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [
+     "القهوة"
+    ],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2xGSU9YbEVNWEpHVjA4eFlWRkNjMmMxUjNkRVQzYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-bukayriyah",
+   "brand": "رشف",
+   "branch_name": "البكيرية - طريق الملك عبدالعزيز",
+   "city": "البكيرية",
+   "stars": 5,
+   "text": "أحب آخذ منهم كركدية لذيذ وموزون\nالموظف محمد دائمًا بشوش ومبتسم الله يسعده\nThe best employee",
+   "text_translated": null,
+   "published_at": "2026-11-28T21:40:35.749Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJQxBHFQAZghURcfhIamLDdPM",
+   "owner_reply": null,
+   "collected_at": "2026-11-28T23:17:30Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "taste",
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "كركدية لذيذة وموزونة وموظف محمد بشوش ومبتسم",
+    "staff_mentions": [
+     {
+      "name": "محمد",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [
+     "كركدية"
+    ],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2xWNWQzaEhNbTB0WWtNNGNEaERWekZTV1ZkT2FFRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-hazm",
+   "brand": "رشف",
+   "branch_name": "الرس - الحزم (شارع الجريف)",
+   "city": "الرس",
+   "stars": 5,
+   "text": "القهوه جميله جداً والمكان سريع\nقابلت رمضان ومحمد كانو مجتهدين جداً الله يسعدهم يارب ويوفقهم\nشباب المستقبل 👏🏽👏🏽👏🏽",
+   "text_translated": null,
+   "published_at": "2026-11-28T21:09:56.375Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJM1scVFrLgxURrgNoyU5fHDk",
+   "owner_reply": "هلا بك، شاكرين لك، القهوة الجميلة تفرحنا مره، وبنوصّل كلامك لرمضان ومحمد، ننتظرك دايم 🩵",
+   "collected_at": "2026-11-28T23:17:30Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "taste",
+     "speed",
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "قهوة جميلة ومكان سريع والموظفان مجتهدان",
+    "staff_mentions": [
+     {
+      "name": "رمضان",
+      "sentiment": "positive"
+     },
+     {
+      "name": "محمد",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [
+     "القهوة"
+    ],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT21SSllXaHZjQzFEY1RSTk5FeFNTemxvUnpGdmIwRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-bukayriyah",
+   "brand": "رشف",
+   "branch_name": "البكيرية - طريق الملك عبدالعزيز",
+   "city": "البكيرية",
+   "stars": 5,
+   "text": "خدمة ممتازة وقهوتهم رايقه",
+   "text_translated": null,
+   "published_at": "2026-11-28T20:43:03.522Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJQxBHFQAZghURcfhIamLDdPM",
+   "owner_reply": "هلا بك، شاكرين لك، دام القهوة رايقة والخدمة عجبتك فهذا يفرحنا مره، وبابنا مفتوح لك في أي وقت 🩵",
+   "collected_at": "2026-11-28T23:17:30Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff",
+     "taste"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "خدمة ممتازة وقهوة رايقة",
+    "staff_mentions": [],
+    "products": [
+     "القهوة"
+    ],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT21ZNWNrNHRSeTFMUVUweGRqaHBObUpyT0ZBeFluYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-hazm",
+   "brand": "رشف",
+   "branch_name": "الرس - الحزم (شارع الجريف)",
+   "city": "الرس",
+   "stars": 5,
+   "text": "Excellent service by Ramadan and Mohamed Shaheen! Very friendly and welcoming. Thank you both!",
+   "text_translated": "خدمة ممتازة من رمضان ومحمد شاهين! كانا ودودين للغاية ومرحبين. شكرًا لكما!",
+   "published_at": "2026-11-28T20:12:14.825Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJM1scVFrLgxURrgNoyU5fHDk",
+   "owner_reply": "سعدنا جدًا بشعورك بالترحيب! سننقل شكرك إلى رمضان ومحمد شاهين، ونتطلع إلى استضافتك مرة أخرى 🩵",
+   "collected_at": "2026-11-28T23:17:30Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "خدمة ممتازة ولطيفة من رمضان ومحمد شاهين",
+    "staff_mentions": [
+     {
+      "name": "Ramadan",
+      "sentiment": "positive"
+     },
+     {
+      "name": "Mohamed Shaheen",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT25GQk9XeElhelZ3ZVdkSVNFdERNSE5SWVhKNU5WRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-hazm",
+   "brand": "رشف",
+   "branch_name": "الرس - الحزم (شارع الجريف)",
+   "city": "الرس",
+   "stars": 5,
+   "text": "الماتشاء البارد سعره ١٧ مره حلو",
+   "text_translated": null,
+   "published_at": "2026-11-28T20:10:29.134Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJM1scVFrLgxURrgNoyU5fHDk",
+   "owner_reply": "يا أهلاً، شاكرين لك، دام الماتشا البارد طلع حلو مره فهذا يفرحنا، نشوفك على خير 🩵",
+   "collected_at": "2026-11-28T23:17:30Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "price",
+     "taste"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "ماتشا باردة بسعر 17 ريال ومذاقها حلو",
+    "staff_mentions": [],
+    "products": [
+     "ماتشا باردة"
+    ],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT21OSlNGbzJibFpmUlc1bE9VOURXbGQwTFVsMk5GRRAB",
+   "source": "apify",
+   "branch_id": "armeema-riyadhalkhabra",
+   "brand": "ارميما",
+   "branch_name": "رياض الخبراء",
+   "city": "رياض الخبراء",
+   "stars": 5,
+   "text": "شكرا ريمون خدمة رائعة",
+   "text_translated": null,
+   "published_at": "2026-11-28T19:40:14.036Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%A2%D8%B1%D9%85%D9%8A%D9%85%D8%A7&query_place_id=ChIJZfrLTwA5ghURLsY5s7dTucY",
+   "owner_reply": "كلامك عن الخدمة غلا علينا، وبنوصّل شكرك لريمون، ومكانك محفوظ عندنا 🧡 🍔",
+   "collected_at": "2026-11-28T23:17:30Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "خدمة رائعة من الموظف ريمون",
+    "staff_mentions": [
+     {
+      "name": "ريمون",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2sxaFJFTklPVGt3UW05a1QyTllPV2RXVVdsTFpHYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-hazm",
+   "brand": "رشف",
+   "branch_name": "الرس - الحزم (شارع الجريف)",
+   "city": "الرس",
+   "stars": 5,
+   "text": "اشكر الموظف رمضان على تعامله الراقي معنا الله يعطيه العافية والقهوه الحلوه 💕",
+   "text_translated": null,
+   "published_at": "2026-11-28T18:42:15.502Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJM1scVFrLgxURrgNoyU5fHDk",
+   "owner_reply": "أهلاً وسهلاً بك، القهوة الحلوة تفرحنا مره، ودعواتك لرمضان بنوصّلها له مع شكرك، ننتظر زيارتك الجاية 🩵",
+   "collected_at": "2026-11-28T23:17:30Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff",
+     "taste"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "شكر للموظف رمضان على تعامله الراقي وقهوة حلوة",
+    "staff_mentions": [
+     {
+      "name": "رمضان",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [
+     "القهوة"
+    ],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
   {
    "id": "Ci9DQUlRQUNvZENodHljRjlvT2s0ek9ISnVOamxzVTJ4NFRFSm1TMmN5UkhJMlJXYxAB",
    "source": "apify",
