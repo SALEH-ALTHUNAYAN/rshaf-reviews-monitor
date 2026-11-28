@@ -1,6 +1,109 @@
 {
- "updated_at": "2026-11-28T07:44:41Z",
+ "updated_at": "2026-11-28T15:26:28Z",
  "reviews": [
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT25GNk1WaFVUVmd3YW5aS1IxbFNVV3RxV2tkUFQwRRAB",
+   "source": "apify",
+   "branch_id": "armeema-rass",
+   "brand": "ارميما",
+   "branch_name": "الرس - مجمع روسيل",
+   "city": "الرس",
+   "stars": 1,
+   "text": "بتكلم عن فرع الرس ..\nاكلهم لذيذ ولايُعلى عليه\nبس لاتطلب من التطبيق توصيل اهرررب\nياخي مو منطقي ان لي ساعه وربع طالبه والى الان مدري وش وضعي !!\nطلبي مقبول بس ماجاء\nولاتواصل معي أحد وهي حبه برجر !!\nواللي يغث اكثر يحدونك على الدفع الالكتروني\nولافيه اي رقم تواصل لا بالتطبيق ولا بجوجل ماب ولا باي شي\nيعني تتدبس صدق\nطيب حامت كبدي من الانتظار\nابي الغي الطلب كيف !!\n\nحطوا لكم رقم بقوقل ماب وحساباتكم\nخلوا العالم تعرف تتواصل معكم ..",
+   "text_translated": null,
+   "published_at": "2026-11-28T12:20:05.653Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%A2%D8%B1%D9%85%D9%8A%D9%85%D8%A7&query_place_id=ChIJsXj4-w_LgxURfsDL8l_g_3c",
+   "owner_reply": "أهلاً وسهلاً، نعتذر منك على الانتظار وعلى عدم التواصل، وملاحظتك وصلت لإدارة الفرع. إذا ممكن التواصل عبر الواتساب على الرقم 0503579222 لمعرفة تفاصيل المشكلة 🧡",
+   "collected_at": "2026-11-28T15:25:26Z",
+   "analysis": {
+    "sentiment": "negative",
+    "topics": [
+     "taste",
+     "speed",
+     "payment",
+     "other"
+    ],
+    "negative_topics": [
+     "speed",
+     "payment",
+     "other"
+    ],
+    "severity": "high",
+    "summary": "تأخر الطلب بالتوصيل لأكثر من ساعة دون تواصل أو رقم للتواصل",
+    "staff_mentions": [],
+    "products": [
+     "برجر"
+    ],
+    "action": "التواصل مع العميل فوراً لمعالجة طلبه أو إلغائه، وإضافة رقم تواصل واضح لصفحات الفرع على الخرائط والتطبيقات، ومراجعة تأخيرات طلبات التوصيل.",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": true
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2xoRmJYZzRWSEJXUkZKM2RVRnliMlI1UWxRdGJXYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-hazm",
+   "brand": "رشف",
+   "branch_name": "الرس - الحزم (شارع الجريف)",
+   "city": "الرس",
+   "stars": 5,
+   "text": "",
+   "text_translated": null,
+   "published_at": "2026-11-28T10:55:35.864Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJM1scVFrLgxURrgNoyU5fHDk",
+   "owner_reply": "تسلمين أسماء، تقييمك الحلو وصلنا وفرّحنا، وننتظرك مرة ثانية 🩵",
+   "collected_at": "2026-11-28T15:25:26Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "تقييم بخمس نجوم دون تعليق نصي",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2twbGJHZDVZWEJXUVY4NGF6Wk1VRXBYTTJSdVJWRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-shananah",
+   "brand": "رشف",
+   "branch_name": "الرس - شارع الشنانة",
+   "city": "الرس",
+   "stars": 5,
+   "text": "الاسعار ممتازه والخدمه جيده والمشروببات تستحق . جايه من الرياض عشان الكوفي\nشكرا لكم\nوشكرا للموظف سانجب Sanjib",
+   "text_translated": null,
+   "published_at": "2026-11-28T06:49:05.313Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20%D9%83%D8%A7%D9%81%D9%8A%D9%87&query_place_id=ChIJK0_hObDLgxUR1aGuGOiI7tc",
+   "owner_reply": "يا هلا ومرحبا، مشوارك من الرياض عشان القهوة يشرفنا مره، وبنوصّل شكرك لسانجب، حياكِ في أي وقت 🩵",
+   "collected_at": "2026-11-28T15:25:26Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "price",
+     "staff",
+     "taste"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "أسعار ممتازة وخدمة جيدة ومشروبات مميزة وشكر للموظف سانجب",
+    "staff_mentions": [
+     {
+      "name": "سانجب Sanjib",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [
+     "الكوفي"
+    ],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
   {
    "id": "Ci9DQUlRQUNvZENodHljRjlvT205SFMwNVNZemhGWVVSc1FVODFZMEU0Vkdwak9GRRAB",
    "source": "apify",
@@ -13,7 +116,7 @@
    "text_translated": null,
    "published_at": "2026-11-28T04:54:44.941Z",
    "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20%D9%83%D8%A7%D9%81%D9%8A%D9%87&query_place_id=ChIJK0_hObDLgxUR1aGuGOiI7tc",
-   "owner_reply": "الله يسعدك يزيد، شكراً على ثقتك بقهوتنا، وبنوصّل مدحك لسانجب، وإنت دايم على البال 🩵",
+   "owner_reply": "الله يسعدك يزيد، شكراً على ثقتك بقهوتنا، وبنوصّل مدحك لسانجب",
    "collected_at": "2026-11-28T07:43:43Z",
    "analysis": {
     "sentiment": "positive",
@@ -50,7 +153,7 @@
    "text_translated": null,
    "published_at": "2026-11-28T02:52:37.086Z",
    "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20%D9%83%D8%A7%D9%81%D9%8A%D9%87&query_place_id=ChIJK0_hObDLgxUR1aGuGOiI7tc",
-   "owner_reply": "المشروبات عزيزي تتحضر وقت ماتجي عشان لو طولت مايبرد عليك 🩵\nتشرفنا بزيارتك..يومك سعيد🩵",
+   "owner_reply": "تشرفنا بزيارتك..يومك سعيد🩵",
    "collected_at": "2026-11-28T07:43:43Z",
    "analysis": {
     "sentiment": "positive",
