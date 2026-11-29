@@ -1,6 +1,161 @@
 {
- "updated_at": "2026-11-29T07:21:26Z",
+ "updated_at": "2026-11-29T16:56:11Z",
  "reviews": [
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT21vM1ltZFNVR3haVHpKclExZFFka1pzWkdzM1ZWRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-hazm",
+   "brand": "رشف",
+   "branch_name": "الرس - الحزم (شارع الجريف)",
+   "city": "الرس",
+   "stars": 5,
+   "text": "اشكر الاخ بسام ع حسن تعامله واخلاقه",
+   "text_translated": null,
+   "published_at": "2026-11-29T16:21:01.919Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJM1scVFrLgxURrgNoyU5fHDk",
+   "owner_reply": "يا مرحبا، شاكرين لك على كلامك الطيب، وبسام بيوصله مدحك لأخلاقه وحسن تعامله، تشرفنا بزيارتك 🩵",
+   "collected_at": "2026-11-29T16:55:28Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "stars-only",
+    "attempts": 1,
+    "v": 2
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2xaR2VuSktXVVJ6UjJ4MFdubHZUbFJ4WVd4MFUwRRAB",
+   "source": "apify",
+   "branch_id": "armeema-rass",
+   "brand": "ارميما",
+   "branch_name": "الرس - مجمع روسيل",
+   "city": "الرس",
+   "stars": 5,
+   "text": "",
+   "text_translated": null,
+   "published_at": "2026-11-29T15:35:55.955Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%A2%D8%B1%D9%85%D9%8A%D9%85%D8%A7&query_place_id=ChIJsXj4-w_LgxURfsDL8l_g_3c",
+   "owner_reply": "نورتنا يا متعب، شاكرين لك على النجوم الخمس، لا تطوّل علينا 🧡 🍔",
+   "collected_at": "2026-11-29T16:55:28Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "تقييم خماسي بدون تعليق نصي",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT25OaGVWZE5VblUwV1dWRlNISlVVVFk0TlV4R1pXYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-kingfahd",
+   "brand": "رشف",
+   "branch_name": "الرس - طريق الملك فهد",
+   "city": "الرس",
+   "stars": 5,
+   "text": "افضل موضف قاسم الحربي شكرا",
+   "text_translated": null,
+   "published_at": "2026-11-29T14:36:14.427Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJsXOFxN_LgxURBC_JSCvJdu4",
+   "owner_reply": "مرحبا بك، قاسم الحربي يستاهل كل خير وبنوصّل له شكرك بكل سرور، تنوّرنا دايم 🩵",
+   "collected_at": "2026-11-29T16:55:28Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "إشادة بالموظف قاسم الحربي ووصفه بالأفضل",
+    "staff_mentions": [
+     {
+      "name": "قاسم الحربي",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2xGU1ZVdDVORGRrZVdoMFgzRklOWEl4VkRKMmRHYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-shananah",
+   "brand": "رشف",
+   "branch_name": "الرس - شارع الشنانة",
+   "city": "الرس",
+   "stars": 5,
+   "text": "شكرا سانجي فلات وايت ممتاز",
+   "text_translated": null,
+   "published_at": "2026-11-29T07:35:49.907Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20%D9%83%D8%A7%D9%81%D9%8A%D9%87&query_place_id=ChIJK0_hObDLgxUR1aGuGOiI7tc",
+   "owner_reply": "هلا والله، الفلات وايت ممتاز بشهادتك وهذا يفرحنا، وبنوصّل شكرك لسانجي، ومكانك محفوظ عندنا 🩵",
+   "collected_at": "2026-11-29T16:55:28Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "taste"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "إشادة بمشروب سانجي فلات وايت وبجودته",
+    "staff_mentions": [],
+    "products": [
+     "سانجي فلات وايت"
+    ],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT205Rk4zSkxjWFkzVDBOTlJGaHdiVmR6UkMxVVpWRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-shananah",
+   "brand": "رشف",
+   "branch_name": "الرس - شارع الشنانة",
+   "city": "الرس",
+   "stars": 5,
+   "text": "سانجيب موظف اسطوري",
+   "text_translated": "سانجيب مظفيز أسطوري.",
+   "published_at": "2026-11-29T05:49:08.383Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20%D9%83%D8%A7%D9%81%D9%8A%D9%87&query_place_id=ChIJK0_hObDLgxUR1aGuGOiI7tc",
+   "owner_reply": "صباحك خير، سانجيب اسطوري بشهادتك، وكلامك الحلو بيوصله إن شاء الله، الله يحفظك 🩵",
+   "collected_at": "2026-11-29T16:55:28Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "إشادة بالموظف سانجيب ووصفه بالأسطوري",
+    "staff_mentions": [
+     {
+      "name": "سانجيب",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
   {
    "id": "Ci9DQUlRQUNvZENodHljRjlvT2xOcVQycEJORUZXYkZsUlJuQkZUbGRuUWtOSVlXYxAB",
    "source": "apify",
