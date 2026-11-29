@@ -1,6 +1,47 @@
 {
- "updated_at": "2026-11-29T16:56:11Z",
+ "updated_at": "2026-11-29T23:39:58Z",
  "reviews": [
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT214UmMxUTNkVTlIVERod1pEZHVXR0pOVDFKNVdGRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-hazm",
+   "brand": "رشف",
+   "branch_name": "الرس - الحزم (شارع الجريف)",
+   "city": "الرس",
+   "stars": 5,
+   "text": "قهوة وخدمه ممتازه و رمضان ومحمد شاميم ممتازين جداً في العمل",
+   "text_translated": null,
+   "published_at": "2026-11-29T22:56:42.757Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJM1scVFrLgxURrgNoyU5fHDk",
+   "owner_reply": "يا مية هلا، شكراً على كلامك الحلو عن القهوة والخدمة، وبنوصّل شكرك لرمضان ومحمد شاميم، ومالك إلا اللي يرضيك 🩵",
+   "collected_at": "2026-11-29T23:39:05Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "taste",
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "إشادة بجودة القهوة والخدمة وبأداء الموظفين رمضان ومحمد",
+    "staff_mentions": [
+     {
+      "name": "رمضان",
+      "sentiment": "positive"
+     },
+     {
+      "name": "محمد",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [
+     "قهوة"
+    ],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
   {
    "id": "Ci9DQUlRQUNvZENodHljRjlvT21vM1ltZFNVR3haVHpKclExZFFka1pzWkdzM1ZWRRAB",
    "source": "apify",
@@ -17,16 +58,21 @@
    "collected_at": "2026-11-29T16:55:28Z",
    "analysis": {
     "sentiment": "positive",
-    "topics": [],
+    "topics": [
+     "staff"
+    ],
     "negative_topics": [],
     "severity": "none",
-    "summary": "",
-    "staff_mentions": [],
+    "summary": "شكر للموظف بسام على حسن تعامله وأخلاقه",
+    "staff_mentions": [
+     {
+      "name": "بسام",
+      "sentiment": "positive"
+     }
+    ],
     "products": [],
     "action": "",
-    "model": "stars-only",
-    "attempts": 1,
-    "v": 2
+    "model": "claude-haiku-5-5"
    },
    "alerted": "skip"
   },
