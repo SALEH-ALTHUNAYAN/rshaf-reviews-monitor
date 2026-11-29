@@ -1,6 +1,33 @@
 {
- "updated_at": "2026-11-28T23:39:44Z",
+ "updated_at": "2026-11-29T07:21:26Z",
  "reviews": [
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2xOcVQycEJORUZXYkZsUlJuQkZUbGRuUWtOSVlXYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-shananah",
+   "brand": "رشف",
+   "branch_name": "الرس - شارع الشنانة",
+   "city": "الرس",
+   "stars": 5,
+   "text": "جيد",
+   "text_translated": null,
+   "published_at": "2026-11-29T05:22:15.179Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20%D9%83%D8%A7%D9%81%D9%8A%D9%87&query_place_id=ChIJK0_hObDLgxUR1aGuGOiI7tc",
+   "owner_reply": "أهلين بك، تقييمك وصلنا وسعدنا فيه مره، الله يحفظك 🩵",
+   "collected_at": "2026-11-29T07:20:52Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "تقييم عام إيجابي بخمس نجوم دون تفاصيل محددة",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
   {
    "id": "Ci9DQUlRQUNvZENodHljRjlvT2pOSmRIUlRiWEpTZWxSUWEycFFUSEJhZW5oYVpFRRAB",
    "source": "apify",
