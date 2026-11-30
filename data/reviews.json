@@ -1,6 +1,67 @@
 {
- "updated_at": "2026-11-30T08:13:28Z",
+ "updated_at": "2026-11-30T21:25:17Z",
  "reviews": [
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2xOdFluRTBabXd5UVdoUmRFSlpkRFpIVWpWRlVVRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-hazm",
+   "brand": "رشف",
+   "branch_name": "الرس - الحزم (شارع الجريف)",
+   "city": "الرس",
+   "stars": 5,
+   "text": "طبعا اول مايحتاج نتكلم عن رشف لانه المعروف لايعرف\nبس بتكلم عن الموظف بسام الخميس ماشاءلله عليه تبارك الله صدره رحب وبشوش الوجه وحبيب وخدوم ونصوح لو بتكلم عنه مستحيل اوفي الحق اشكره والله جزاه الله خير♥️♥️",
+   "text_translated": null,
+   "published_at": "2026-11-30T17:56:06.779Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJM1scVFrLgxURrgNoyU5fHDk",
+   "owner_reply": "حيّاكم الله وبيّاكم، بسام الخميس يستاهل كلامك الطيب وبنوصّل له شكرك، تشرفنا بزيارتك 🩵",
+   "collected_at": "2026-11-30T21:24:12Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "إشادة بالموظف بسام الخميس لحسن تعامله وكرم أخلاقه",
+    "staff_mentions": [
+     {
+      "name": "بسام الخميس",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2psS1prVlBSREZ5VVZreVYxSXRVa3g2VWpGRWIwRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-shananah",
+   "brand": "رشف",
+   "branch_name": "الرس - شارع الشنانة",
+   "city": "الرس",
+   "stars": 5,
+   "text": "",
+   "text_translated": null,
+   "published_at": "2026-11-30T11:02:40.145Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20%D9%83%D8%A7%D9%81%D9%8A%D9%87&query_place_id=ChIJK0_hObDLgxUR1aGuGOiI7tc",
+   "owner_reply": "يا هلا ومرحبا، تقييمك بالخمس نجوم غالي علينا مره، نشوفك قريب 🩵",
+   "collected_at": "2026-11-30T21:24:12Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "تقييم 5 نجوم بدون تعليق نصي",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
   {
    "id": "Ci9DQUlRQUNvZENodHljRjlvT21Kc1MwOXdNMlpMVkhoQmNuazNiV2Q0YzJGRVNYYxAB",
    "source": "apify",
