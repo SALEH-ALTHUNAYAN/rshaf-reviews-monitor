@@ -1,6 +1,298 @@
 {
- "updated_at": "2026-11-30T21:25:17Z",
+ "updated_at": "2026-12-01T08:19:06Z",
  "reviews": [
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT25oSU5uRjBXR3RQTVVKSVJrVmpSamt0ZEdSa1JVRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-shananah",
+   "brand": "رشف",
+   "branch_name": "الرس - شارع الشنانة",
+   "city": "الرس",
+   "stars": 5,
+   "text": "سنجيب كان رائعا ويعرف كيف يستقبل العميل ويرحب ويتمنى لك يوم سعيد كان هذا التأثير صباحا شكرا سنجيب اسم مقدم الخدمة سنجيب",
+   "text_translated": null,
+   "published_at": "2026-12-01T06:34:24.947Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20%D9%83%D8%A7%D9%81%D9%8A%D9%87&query_place_id=ChIJK0_hObDLgxUR1aGuGOiI7tc",
+   "owner_reply": "أهلاً، يفرحنا إن استقبال سنجيب وترحيبه الصباحي وصلك مره، وبنوصّل له شكرك، بالعافية 🩵",
+   "collected_at": "2026-12-01T08:18:08Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "ترحيب الموظف سنجيب وتمنيه يوماً سعيداً للعميل صباحاً",
+    "staff_mentions": [
+     {
+      "name": "سنجيب",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2pOcldrVmlaSGxMUldWZlNVcHZiRU5JZEU1aGNIYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-riyadhalkhabra",
+   "brand": "رشف",
+   "branch_name": "رياض الخبراء - شارع محمد الخضير",
+   "city": "رياض الخبراء",
+   "stars": 5,
+   "text": "ماشاء الله القهوة لذيذة والموظف اللي اسمه وسيم دايم بشوش",
+   "text_translated": null,
+   "published_at": "2026-12-01T06:05:27.325Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJHQ-vgIU5ghUR85KEhchZuJ8",
+   "owner_reply": "يا حيّ الله من جانا، القهوة اللذيذة تفرحنا مره، وبنوصّل شكرك لوسيم على بشاشته، بالعافية 🩵",
+   "collected_at": "2026-12-01T08:18:08Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "taste",
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "القهوة لذيذة والموظف وسيم بشوش ودائم الابتسام",
+    "staff_mentions": [
+     {
+      "name": "وسيم",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [
+     "القهوة"
+    ],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT205SGFIZHNUMWR6WTJVdGVGTmpkRmxOZGxwRllXYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-riyadhalkhabra",
+   "brand": "رشف",
+   "branch_name": "رياض الخبراء - شارع محمد الخضير",
+   "city": "رياض الخبراء",
+   "stars": 5,
+   "text": "Kashmiri is great",
+   "text_translated": "الكشميريون رائعون",
+   "published_at": "2026-12-01T06:05:20.885Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJHQ-vgIU5ghUR85KEhchZuJ8",
+   "owner_reply": "شاكرين لك تقييمك يومك سعيد",
+   "collected_at": "2026-12-01T08:18:08Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "other"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "تقييم إيجابي قصير بالإنجليزية دون تفاصيل",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2tKTFlYTXlORmMyT1daTlkzVjNOak53YmtjeFdrRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-shananah",
+   "brand": "رشف",
+   "branch_name": "الرس - شارع الشنانة",
+   "city": "الرس",
+   "stars": 5,
+   "text": "San Jeb👍🏼👍🏼👍🏼",
+   "text_translated": null,
+   "published_at": "2026-12-01T06:04:14.859Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20%D9%83%D8%A7%D9%81%D9%8A%D9%87&query_place_id=ChIJK0_hObDLgxUR1aGuGOiI7tc",
+   "owner_reply": "أهلاً سامي، شكرًا جزيلاً على كلماتك الطيبة! سنحرص على إيصالها إلى سان جيب، ونتطلع دائمًا إلى زيارتك القادمة 🩵",
+   "collected_at": "2026-12-01T08:18:08Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "تقييم إيجابي بالرموز التعبيرية دون تفاصيل",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT21neFpYTXlaM2xyZDFaSFowOHRZVlpNYkV0Vk4yYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-shananah",
+   "brand": "رشف",
+   "branch_name": "الرس - شارع الشنانة",
+   "city": "الرس",
+   "stars": 5,
+   "text": "نظافه وسرعه بالتنفيذ وخصوصا الموظف شنجيب",
+   "text_translated": null,
+   "published_at": "2026-12-01T05:54:45.583Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20%D9%83%D8%A7%D9%81%D9%8A%D9%87&query_place_id=ChIJK0_hObDLgxUR1aGuGOiI7tc",
+   "owner_reply": "أهلاً وسهلاً منى، تسلمين على كلامك الحلو عن النظافة والسرعة، وبنوصّل شكرك لشنجيب، نشوفك على خير 🩵",
+   "collected_at": "2026-12-01T08:18:08Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "hygiene",
+     "speed",
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "نظافة وسرعة في التنفيذ مع إشادة بالموظف شنجيب",
+    "staff_mentions": [
+     {
+      "name": "شنجيب",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT21STlNscHNXVEpNVjNGeFIxaEthblZqV1VoUE1GRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-riyadhalkhabra",
+   "brand": "رشف",
+   "branch_name": "رياض الخبراء - شارع محمد الخضير",
+   "city": "رياض الخبراء",
+   "stars": 5,
+   "text": "Waseem his service and hospitality is absolutely amazing",
+   "text_translated": "خدمة وسيم وكرم ضيافته مذهلان للغاية.",
+   "published_at": "2026-12-01T05:53:14.236Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJHQ-vgIU5ghUR85KEhchZuJ8",
+   "owner_reply": "كلماتك لطيفة، شكرًا لك! سيسمع وسيم ثناءك، وأنت مرحب بك دائمًا في رشاف 🩵",
+   "collected_at": "2026-12-01T08:18:08Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "خدمة وضيافة مميزة من الموظف Waseem",
+    "staff_mentions": [
+     {
+      "name": "Waseem",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2xONU5tSlBORzB5YkRoTk9UbFFOR0l5YlRCZmFVRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-riyadhalkhabra",
+   "brand": "رشف",
+   "branch_name": "رياض الخبراء - شارع محمد الخضير",
+   "city": "رياض الخبراء",
+   "stars": 5,
+   "text": "",
+   "text_translated": null,
+   "published_at": "2026-12-01T05:51:50.388Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJHQ-vgIU5ghUR85KEhchZuJ8",
+   "owner_reply": null,
+   "collected_at": "2026-12-01T08:18:08Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "تقييم 5 نجوم بدون نص",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT201UmNHdzRVVWR3Y3pCUGNWZGxjbXhDV2tsWWRtYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-riyadhalkhabra",
+   "brand": "رشف",
+   "branch_name": "رياض الخبراء - شارع محمد الخضير",
+   "city": "رياض الخبراء",
+   "stars": 5,
+   "text": "Waseem is best ever employee and good service",
+   "text_translated": "وسيم هو أفضل موظف على الإطلاق ويقدم خدمة ممتازة.",
+   "published_at": "2026-12-01T05:50:40.726Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJHQ-vgIU5ghUR85KEhchZuJ8",
+   "owner_reply": "شكرًا لك على كلماتك اللطيفة، سننقل تقديرك إلى وسيم. يسعدنا دائمًا استضافتك 🩵",
+   "collected_at": "2026-12-01T08:18:08Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "إشادة بالموظف Waseem وخدمته الممتازة",
+    "staff_mentions": [
+     {
+      "name": "Waseem",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT25oUFVEQndSMjk0VlVOM1JXRXpVRkoyY1Y4eVdsRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-riyadhalkhabra",
+   "brand": "رشف",
+   "branch_name": "رياض الخبراء - شارع محمد الخضير",
+   "city": "رياض الخبراء",
+   "stars": 5,
+   "text": "Waseem is the best employee 👍🏻",
+   "text_translated": "وسيم هو أفضل موظف 👍🏻",
+   "published_at": "2026-12-01T05:46:50.225Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJHQ-vgIU5ghUR85KEhchZuJ8",
+   "owner_reply": "أهلاً أحمد، يسعدنا سماع ذلك! سننقل كلماتك الطيبة إلى وسيم، ونتطلع إلى رؤيتك مجدداً 🩵",
+   "collected_at": "2026-12-01T08:18:08Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "العميل يشيد بالموظف وسيم ويصفه بأفضل موظف.",
+    "staff_mentions": [
+     {
+      "name": "Waseem",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
   {
    "id": "Ci9DQUlRQUNvZENodHljRjlvT2xOdFluRTBabXd5UVdoUmRFSlpkRFpIVWpWRlVVRRAB",
    "source": "apify",
