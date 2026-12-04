@@ -1,6 +1,325 @@
 {
- "updated_at": "2026-12-04T08:57:13Z",
+ "updated_at": "2026-12-04T19:03:09Z",
  "reviews": [
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT200M1dVNW1lRmhDU1hGelNYVnhWRjlCU2pkU1VIYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-riyadhalkhabra",
+   "brand": "رشف",
+   "branch_name": "رياض الخبراء - شارع محمد الخضير",
+   "city": "رياض الخبراء",
+   "stars": 5,
+   "text": "مندوب التوصيل 🫡",
+   "text_translated": null,
+   "published_at": "2026-12-04T18:11:26.837Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJHQ-vgIU5ghUR85KEhchZuJ8",
+   "owner_reply": "مرحباً بك، مندوب التوصيل يستاهل التحية، وكلامك بيوصل له وللفريق، يومك سعيد 🩵",
+   "collected_at": "2026-12-04T19:01:52Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "stars-only",
+    "attempts": 1,
+    "v": 2
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT25keFlYVlFXR1J5T1cwdFZYWjNNRXBNY21aVGVWRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-unayzah-kingabdulaziz",
+   "brand": "رشف",
+   "branch_name": "عنيزة - طريق الملك عبدالعزيز",
+   "city": "عنيزة",
+   "stars": 5,
+   "text": "",
+   "text_translated": null,
+   "published_at": "2026-12-04T10:50:50.010Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJ7dQlfADtgRURVltPqlQdA5k",
+   "owner_reply": "يا هلا، شاكرين لك تقييمك ونجومك الخمس، وبالخدمة دايم 🩵",
+   "collected_at": "2026-12-04T19:01:52Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "stars-only",
+    "attempts": 1,
+    "v": 2
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT205M1ZEUXhNMU13ZFVWdFV6VnBkVXQ1Ym1sMlFXYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-unayzah-kingabdulaziz",
+   "brand": "رشف",
+   "branch_name": "عنيزة - طريق الملك عبدالعزيز",
+   "city": "عنيزة",
+   "stars": 5,
+   "text": "",
+   "text_translated": null,
+   "published_at": "2026-12-04T10:47:24.340Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJ7dQlfADtgRURVltPqlQdA5k",
+   "owner_reply": "يا أهلاً، شاكرين لك على النجوم الخمس، وبالخدمة دايم 🩵",
+   "collected_at": "2026-12-04T19:01:52Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "تقييم 5 نجوم بدون تعليق",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT25OVE9HOTJPVEJIVm1rMVNVVm5OMWRUUWtKd1VIYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-unayzah-kingabdulaziz",
+   "brand": "رشف",
+   "branch_name": "عنيزة - طريق الملك عبدالعزيز",
+   "city": "عنيزة",
+   "stars": 5,
+   "text": "Staff ibrahim ibne shuel is Very bad and rude",
+   "text_translated": "الموظف إبراهيم بن شويل سيء للغاية ووقح.",
+   "published_at": "2026-12-04T10:39:23.471Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJ7dQlfADtgRURVltPqlQdA5k",
+   "owner_reply": null,
+   "collected_at": "2026-12-04T19:01:52Z",
+   "analysis": {
+    "sentiment": "negative",
+    "topics": [
+     "staff"
+    ],
+    "negative_topics": [
+     "staff"
+    ],
+    "severity": "high",
+    "summary": "شكوى من تعامل فظ لموظف يُدعى إبراهيم",
+    "staff_mentions": [
+     {
+      "name": "ibrahim ibne shuel",
+      "sentiment": "negative"
+     }
+    ],
+    "products": [],
+    "action": "مراجعة الشكوى مع الموظف المذكور وتذكيره بمعايير التعامل مع العملاء.",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": true
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2xsTVNEWnlWREZZTm5sRFZFSnFYMmg0V210cE9HYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-unayzah-kingabdulaziz",
+   "brand": "رشف",
+   "branch_name": "عنيزة - طريق الملك عبدالعزيز",
+   "city": "عنيزة",
+   "stars": 5,
+   "text": "The coffee and desert is amazing the morning shift staff is humble",
+   "text_translated": "القهوة والحلوى رائعتان، وطاقم العمل في الفترة الصباحية متواضع.",
+   "published_at": "2026-12-04T10:13:49.472Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJ7dQlfADtgRURVltPqlQdA5k",
+   "owner_reply": "يسعدنا أن الحلوى نالت إعجابك! كلماتك اللطيفة عن فريقنا الصباحي ستصل إليهم، ونتطلع بشوق لرؤيتك مجدداً 🩵",
+   "collected_at": "2026-12-04T19:01:52Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "taste",
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "إشادة بالقهوة والحلويات وتواضع فريق الصباح",
+    "staff_mentions": [],
+    "products": [
+     "coffee",
+     "desert"
+    ],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT25ack1YWTJOMmRVVWpRMFpsVTFWMVpKVFVZeE5IYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-unayzah-kingabdulaziz",
+   "brand": "رشف",
+   "branch_name": "عنيزة - طريق الملك عبدالعزيز",
+   "city": "عنيزة",
+   "stars": 5,
+   "text": "ابراهيم رشف كويس جدا معامله طيبه",
+   "text_translated": null,
+   "published_at": "2026-12-04T10:01:33.961Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJ7dQlfADtgRURVltPqlQdA5k",
+   "owner_reply": "حيّاك وبيّاك عوض، طيب تعاملنا أفرحنا مره، وبنوصّل شكرك لابراهيم، الله يسعدك 🩵",
+   "collected_at": "2026-12-04T19:01:52Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "إشادة بالموظف إبراهيم وحسن معاملته",
+    "staff_mentions": [
+     {
+      "name": "ابراهيم",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT21sZldXRmxUMmhZVHpSdlpUWjFaazFsWkVOQkxVRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-riyadhalkhabra",
+   "brand": "رشف",
+   "branch_name": "رياض الخبراء - شارع محمد الخضير",
+   "city": "رياض الخبراء",
+   "stars": 5,
+   "text": "تجربة ممتازة وسيم",
+   "text_translated": null,
+   "published_at": "2026-12-04T09:43:33.710Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJHQ-vgIU5ghUR85KEhchZuJ8",
+   "owner_reply": "صباحك خير، يسعدنا إن تجربتك كانت ممتازة، وبنوصّل شكرك لوسيم، ومكانك محفوظ عندنا 🩵",
+   "collected_at": "2026-12-04T19:01:52Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "other"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "تجربة ممتازة بشكل عام",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2t3NFJUbHZlbU00VTNOV01USldRVkZtTmt3NVEyYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-unayzah-zamil",
+   "brand": "رشف",
+   "branch_name": "عنيزة - طريق زامل السليم",
+   "city": "عنيزة",
+   "stars": 5,
+   "text": "ابراهيم ممتاز",
+   "text_translated": null,
+   "published_at": "2026-12-04T09:31:28.307Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJa3D0Y1XtgRURx9pBCpvbLyo",
+   "owner_reply": "هلا والله، شكرك لإبراهيم بنوصّله له وبيفرحه مره، عساها دايم عامرة بوجودكم 🩵",
+   "collected_at": "2026-12-04T19:01:52Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "إشادة بالموظف إبراهيم",
+    "staff_mentions": [
+     {
+      "name": "ابراهيم",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2tWelNscHFPRWRPVFV0Rll5MUJiVUpRT1ZVMmVWRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-unayzah-zamil",
+   "brand": "رشف",
+   "branch_name": "عنيزة - طريق زامل السليم",
+   "city": "عنيزة",
+   "stars": 5,
+   "text": "إبراهيم ممتاز",
+   "text_translated": null,
+   "published_at": "2026-12-04T09:31:25.353Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJa3D0Y1XtgRURx9pBCpvbLyo",
+   "owner_reply": "أهلاً، إشادتك بإبراهيم فرحتنا مره، وبنوصّل شكرك له، تشرفنا بزيارتك 🩵",
+   "collected_at": "2026-12-04T19:01:52Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "العميل يثني على الموظف إبراهيم ويصفه بالممتاز.",
+    "staff_mentions": [
+     {
+      "name": "إبراهيم",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2tWM2FWcFVOR1l6V1c1Q1pURmZiMDlrT0daVlVWRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-unayzah-kingabdulaziz",
+   "brand": "رشف",
+   "branch_name": "عنيزة - طريق الملك عبدالعزيز",
+   "city": "عنيزة",
+   "stars": 5,
+   "text": "إبراهيم شخصٌ محترف، يتحدث بنبرة هادئة، وأخلاقه رفيعة، وسلوكه لطيف للغاية. لقد أعجبنا به كثيراً. كل يوم نأتي فيه، نلتقي به ونتحدث إليه، وهذا أمرٌ رائع.اليوم طلب مني أن أكتب تقييمًا على جوجل، فقلت في نفسي: لم لا؟ إنه فتى رائع، أدعو الله أن يطيل عمره. ⭐",
+   "text_translated": null,
+   "published_at": "2026-12-04T09:24:18.956Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJ7dQlfADtgRURVltPqlQdA5k",
+   "owner_reply": "أهلاً وسهلاً، كلامك الطيب عن إبراهيم أسعدنا مره، ودعوتك بتوصله إن شاء الله، عساها دايم عامرة 🩵",
+   "collected_at": "2026-12-04T19:01:52Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "إشادة بأخلاق الموظف إبراهيم وتعامله الراقي مع الزبائن.",
+    "staff_mentions": [
+     {
+      "name": "إبراهيم",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
   {
    "id": "Ci9DQUlRQUNvZENodHljRjlvT25SSFJtNXBiRkYwYkdzemNXZHpXbFZ4TTNoV2RWRRAB",
    "source": "apify",
@@ -186,16 +505,24 @@
    "collected_at": "2026-12-04T08:55:53Z",
    "analysis": {
     "sentiment": "positive",
-    "topics": [],
+    "topics": [
+     "staff",
+     "taste"
+    ],
     "negative_topics": [],
     "severity": "none",
-    "summary": "",
-    "staff_mentions": [],
-    "products": [],
+    "summary": "إشادة بالموظف Ibrahim وبجودة القهوة.",
+    "staff_mentions": [
+     {
+      "name": "Ibrahim",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [
+     "قهوة"
+    ],
     "action": "",
-    "model": "stars-only",
-    "attempts": 1,
-    "v": 2
+    "model": "claude-haiku-5-5"
    },
    "alerted": "skip"
   },
