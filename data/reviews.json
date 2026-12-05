@@ -1,6 +1,67 @@
 {
- "updated_at": "2026-12-05T00:34:53Z",
+ "updated_at": "2026-12-05T02:26:12Z",
  "reviews": [
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2taU1pISXpiM1JtYzNWcmJHMUxMVFpSWnpGSFRWRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-unayzah-kingabdulaziz",
+   "brand": "رشف",
+   "branch_name": "عنيزة - طريق الملك عبدالعزيز",
+   "city": "عنيزة",
+   "stars": 5,
+   "text": "Ibrahim all the best",
+   "text_translated": "إبراهيم، كل التوفيق",
+   "published_at": "2026-12-05T02:11:53.113Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJ7dQlfADtgRURVltPqlQdA5k",
+   "owner_reply": "شكرًا جزيلًا على الخمس نجوم! سيصل إبراهيم بالتأكيد تمنياتك الطيبة، وبابنا مفتوح لك دائمًا 🩵",
+   "collected_at": "2026-12-05T02:25:21Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "تمنيات طيبة للموظف إبراهيم",
+    "staff_mentions": [
+     {
+      "name": "Ibrahim",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2tWdmIyOTJZMm8yT0dwWGRXUnVlV1pZZVdjeFMzYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-unayzah-kingabdulaziz",
+   "brand": "رشف",
+   "branch_name": "عنيزة - طريق الملك عبدالعزيز",
+   "city": "عنيزة",
+   "stars": 5,
+   "text": "",
+   "text_translated": null,
+   "published_at": "2026-12-05T01:06:50.353Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJ7dQlfADtgRURVltPqlQdA5k",
+   "owner_reply": "وصلنا تقييمك وفرحنا فيه مره، تشرفنا بزيارتك وبابنا مفتوح لك دايم 🩵",
+   "collected_at": "2026-12-05T02:25:21Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "تقييم خماسي بدون تعليق نصي",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
   {
    "id": "Ci9DQUlRQUNvZENodHljRjlvT2pkMmVUSTBhVUpUV0cxWFppMWpVMnRSUnpsdGMzYxAB",
    "source": "apify",
@@ -32,6 +93,44 @@
     ],
     "products": [
      "قهوة"
+    ],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2tkeGFFTkNZVjlSZEVGVVIyaENiRkZmZEcxTGFuYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-riyadhalkhabra",
+   "brand": "رشف",
+   "branch_name": "رياض الخبراء - شارع محمد الخضير",
+   "city": "رياض الخبراء",
+   "stars": 5,
+   "text": "Cake and coffee is testy morning shift staff Mr Waseem is good barista",
+   "text_translated": "الكعك والقهوة لذيذان، وموظفو وردية الصباح السيد وسيم باريستا جيد.",
+   "published_at": "2026-12-04T23:09:13.881Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJHQ-vgIU5ghUR85KEhchZuJ8",
+   "owner_reply": "شكرًا لك على كلماتك اللطيفة! يسعدنا أن القهوة أسعدت صباحك، وسننقل شكرك إلى وسيم 🩵",
+   "collected_at": "2026-12-05T02:25:21Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "taste",
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "الكيك والقهوة لذيذان، والباريستا وسيم متميز",
+    "staff_mentions": [
+     {
+      "name": "Waseem",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [
+     "Cake",
+     "coffee"
     ],
     "action": "",
     "model": "claude-haiku-5-5"
