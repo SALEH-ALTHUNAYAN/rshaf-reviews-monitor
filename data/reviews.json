@@ -1,6 +1,70 @@
 {
- "updated_at": "2026-12-05T21:53:36Z",
+ "updated_at": "2026-12-05T23:47:08Z",
  "reviews": [
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2xSSk0xTlFWRk50V205aU9VUm5WWFJwTmtaSWFGRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-unayzah-kingabdulaziz",
+   "brand": "رشف",
+   "branch_name": "عنيزة - طريق الملك عبدالعزيز",
+   "city": "عنيزة",
+   "stars": 5,
+   "text": "Rshaf is the bast coffee shop ever ❤️",
+   "text_translated": "مقهى رشاف هو أفضل مقهى على الإطلاق ❤️",
+   "published_at": "2026-12-05T23:44:34.725Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJ7dQlfADtgRURVltPqlQdA5k",
+   "owner_reply": null,
+   "collected_at": "2026-12-05T23:46:32Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "إشادة عامة بالمقهى ووصفه بأفضل مقهى",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2pCbE1uTldUMWszWTNodmNGQkRVbTVNU21SRldVRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-unayzah-kingabdulaziz",
+   "brand": "رشف",
+   "branch_name": "عنيزة - طريق الملك عبدالعزيز",
+   "city": "عنيزة",
+   "stars": 5,
+   "text": "The Dolce tart is delicious and the staff too Ibrahim",
+   "text_translated": "فطيرة دولتشي لذيذة، وكذلك الموظفون، إبراهيم",
+   "published_at": "2026-12-05T23:39:03.712Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJ7dQlfADtgRURVltPqlQdA5k",
+   "owner_reply": "أهلاً وسهلاً! يسعدنا أن فطيرة دولتشي قد نالت إعجابك، وسيسعد إبراهيم بالتأكيد بسماع كلماتك اللطيفة. من دواعي سرورنا دائماً وجودك معنا 🩵",
+   "collected_at": "2026-12-05T23:46:32Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "taste",
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "تارت دولتشي لذيذ والموظف إبراهيم مميز",
+    "staff_mentions": [
+     {
+      "name": "Ibrahim",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [
+     "Dolce tart"
+    ],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
   {
    "id": "Ci9DQUlRQUNvZENodHljRjlvT2t0SFYxUkZkbWhyUkZBNGRUWlVXSEI0TVdoamIyYxAB",
    "source": "apify",
