@@ -1,6 +1,137 @@
 {
- "updated_at": "2026-12-04T19:03:09Z",
+ "updated_at": "2026-12-05T00:34:53Z",
  "reviews": [
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2pkMmVUSTBhVUpUV0cxWFppMWpVMnRSUnpsdGMzYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-unayzah-kingabdulaziz",
+   "brand": "رشف",
+   "branch_name": "عنيزة - طريق الملك عبدالعزيز",
+   "city": "عنيزة",
+   "stars": 5,
+   "text": "إبراهيم كان مهذباً للغاية، وقد أعدّ لنا قهوة ممتازة، شكراً لك.",
+   "text_translated": null,
+   "published_at": "2026-12-04T23:48:14.453Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJ7dQlfADtgRURVltPqlQdA5k",
+   "owner_reply": "يا مرحبا، دام القهوة عجبتكم فهذا يفرحنا، وبنوصّل شكرك لإبراهيم، تنوّرنا دايم 🩵",
+   "collected_at": "2026-12-05T00:34:00Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff",
+     "taste"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "موظف مهذب وقهوة ممتازة",
+    "staff_mentions": [
+     {
+      "name": "إبراهيم",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [
+     "قهوة"
+    ],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2xwa1preEtXWGswZG1sRGJIaDRXVFJyWW5GMFVGRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-unayzah-kingabdulaziz",
+   "brand": "رشف",
+   "branch_name": "عنيزة - طريق الملك عبدالعزيز",
+   "city": "عنيزة",
+   "stars": 5,
+   "text": "Ibrahim good 👍🏻",
+   "text_translated": "إبراهيم جيد 👍🏻",
+   "published_at": "2026-12-04T22:05:24.390Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJ7dQlfADtgRURVltPqlQdA5k",
+   "owner_reply": "سعدنا بنجاح زيارتك! سنحرص على إيصال هذا الكلام إلى إبراهيم، ونتطلع إلى عودتك مجدداً 🩵",
+   "collected_at": "2026-12-05T00:34:00Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "إشادة بالموظف إبراهيم",
+    "staff_mentions": [
+     {
+      "name": "Ibrahim",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT25wYVNXTTJTM0poTldwelVVdGlYMTl1V0VOV1QxRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-buraydah-aliibnabitalib",
+   "brand": "رشف",
+   "branch_name": "بريدة - طريق علي بن أبي طالب",
+   "city": "بريدة",
+   "stars": 3,
+   "text": "جيد جدا انصح به",
+   "text_translated": null,
+   "published_at": "2026-12-04T20:12:18.539Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJZ_1jIQBXfxUR7NZU6LCPplk",
+   "owner_reply": "مساك الله بالخير، شاكرين لك كلامك وتوصيتك، وإذا فيه شي نقدر نحسّنه تواصل معنا واتساب 0502041122، الله يحفظك 🩵",
+   "collected_at": "2026-12-05T00:34:00Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "تقييم عام إيجابي وتوصية بالمقهى",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": true
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT21OQlduZHVRM0J0V1daaGFGQmtVbXhtU1RWNFJtYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-uyunaljawa",
+   "brand": "رشف",
+   "branch_name": "عيون الجواء - طريق الملك فهد",
+   "city": "عيون الجواء",
+   "stars": 5,
+   "text": "الحقيقة ان رشف قهوتهم جداً لذيذة الباردة او الحارة واللي يبي ياخذ منهم متاكد يبي يرجع لهم مره و مرتين و عشر بس اتمنى يكون فيه عروض ع القهوة خصوصاً ان لهم زبائن خاصين 🫡😍",
+   "text_translated": null,
+   "published_at": "2026-12-04T19:28:07.623Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJuVnVa6CneBURXAxeZAEW-mk",
+   "owner_reply": "هلا وغلا، قهوتنا باردة وحارة عجبتكم مره وهذا يفرحنا، واقتراحك عن العروض وصل للإدارة، بالعافية 🩵",
+   "collected_at": "2026-12-05T00:34:00Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "taste",
+     "price"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "قهوة لذيذة باردة وساخنة، ويطلب عروضاً عليها",
+    "staff_mentions": [],
+    "products": [
+     "قهوة باردة",
+     "قهوة حارة"
+    ],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
   {
    "id": "Ci9DQUlRQUNvZENodHljRjlvT200M1dVNW1lRmhDU1hGelNYVnhWRjlCU2pkU1VIYxAB",
    "source": "apify",
@@ -17,16 +148,16 @@
    "collected_at": "2026-12-04T19:01:52Z",
    "analysis": {
     "sentiment": "positive",
-    "topics": [],
+    "topics": [
+     "staff"
+    ],
     "negative_topics": [],
     "severity": "none",
-    "summary": "",
+    "summary": "إشادة بمندوب التوصيل",
     "staff_mentions": [],
     "products": [],
     "action": "",
-    "model": "stars-only",
-    "attempts": 1,
-    "v": 2
+    "model": "claude-haiku-5-5"
    },
    "alerted": "skip"
   },
@@ -49,13 +180,11 @@
     "topics": [],
     "negative_topics": [],
     "severity": "none",
-    "summary": "",
+    "summary": "تقييم خماسي بدون تعليق نصي",
     "staff_mentions": [],
     "products": [],
     "action": "",
-    "model": "stars-only",
-    "attempts": 1,
-    "v": 2
+    "model": "claude-haiku-5-5"
    },
    "alerted": "skip"
   },
