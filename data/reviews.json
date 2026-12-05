@@ -1,6 +1,214 @@
 {
- "updated_at": "2026-12-05T15:30:56Z",
+ "updated_at": "2026-12-05T21:53:36Z",
  "reviews": [
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2t0SFYxUkZkbWhyUkZBNGRUWlVXSEI0TVdoamIyYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-shananah",
+   "brand": "رشف",
+   "branch_name": "الرس - شارع الشنانة",
+   "city": "الرس",
+   "stars": 5,
+   "text": "افضل مواظفين رمضان ومحمد❤️",
+   "text_translated": null,
+   "published_at": "2026-12-05T21:41:36.693Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20%D9%83%D8%A7%D9%81%D9%8A%D9%87&query_place_id=ChIJK0_hObDLgxUR1aGuGOiI7tc",
+   "owner_reply": "يا مرحبا، فرحنا بكلامك الحلو، ورمضان ومحمد بيوصلهم شكرك أكيد، ننتظرك دايم 🩵",
+   "collected_at": "2026-12-05T21:52:49Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "إشادة بالموظفين رمضان ومحمد",
+    "staff_mentions": [
+     {
+      "name": "رمضان",
+      "sentiment": "positive"
+     },
+     {
+      "name": "محمد",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT20xcFgzUmxlUzAzYzNoNGNVSXpVSEIwV0dGc05VRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-riyadhalkhabra",
+   "brand": "رشف",
+   "branch_name": "رياض الخبراء - شارع محمد الخضير",
+   "city": "رياض الخبراء",
+   "stars": 5,
+   "text": "محمد غلام افضل واحد",
+   "text_translated": null,
+   "published_at": "2026-12-05T21:29:02.279Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJHQ-vgIU5ghUR85KEhchZuJ8",
+   "owner_reply": "صباح الخير، شاكرين لك إشادتك، وبنوصّل لمحمد غلام كلامك الطيب، بالعافية 🩵",
+   "collected_at": "2026-12-05T21:52:49Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "إشادة بالموظف محمد",
+    "staff_mentions": [
+     {
+      "name": "محمد",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT205QlFteG5TMk5FZGs5SFRGWkRObFJ4V0RGdlpsRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-riyadhalkhabra",
+   "brand": "رشف",
+   "branch_name": "رياض الخبراء - شارع محمد الخضير",
+   "city": "رياض الخبراء",
+   "stars": 5,
+   "text": "المكان جميل وكويس\nوطاقم العمل جدا محترمين في الشفت اليلي",
+   "text_translated": null,
+   "published_at": "2026-12-05T21:22:49.906Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJHQ-vgIU5ghUR85KEhchZuJ8",
+   "owner_reply": "حيّاكِ وبيّاكِ بيان، شكراً لك على كلمتك الحلوة عن المكان والطاقم، وبنوصّل كلامك للفريق، الله يحفظكِ 🩵",
+   "collected_at": "2026-12-05T21:52:49Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "facility",
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "إشادة بجمال المكان واحترام طاقم الشفت الليلي",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT21vemFqaG5kRXBYWkhGeFdrbG5TMVJVTkhFNGVXYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-shananah",
+   "brand": "رشف",
+   "branch_name": "الرس - شارع الشنانة",
+   "city": "الرس",
+   "stars": 5,
+   "text": "رمضان ومحمد شميم محترمين مره وذوق اسلوبهم مره عسل وماقصرو شكرا لكم مره",
+   "text_translated": null,
+   "published_at": "2026-12-05T19:37:34.741Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20%D9%83%D8%A7%D9%81%D9%8A%D9%87&query_place_id=ChIJK0_hObDLgxUR1aGuGOiI7tc",
+   "owner_reply": "هلا وغلا، كلامك عن رمضان ومحمد شميم وصل، وبنوصّل لهم شكرك، شاكرين لك ذوقك، بالعافية 🩵",
+   "collected_at": "2026-12-05T21:52:49Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "إشادة بأسلوب رمضان ومحمد شميم المحترم",
+    "staff_mentions": [
+     {
+      "name": "رمضان",
+      "sentiment": "positive"
+     },
+     {
+      "name": "محمد شميم",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2s1WlFqQjFOVkl0UkhGTVUxUm9WRU5TVDFsd1dXYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-hazm",
+   "brand": "رشف",
+   "branch_name": "الرس - الحزم (شارع الجريف)",
+   "city": "الرس",
+   "stars": 5,
+   "text": "كافي جميل جداً وتعامل راقي وافضل موظف عندهم رمضان تعامله جداً راقي 🤍🤍",
+   "text_translated": null,
+   "published_at": "2026-12-05T16:22:44.023Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJM1scVFrLgxURrgNoyU5fHDk",
+   "owner_reply": "مساك الله بالخير نواف، أسعدنا كلامك عن المكان والخدمة، وبنوصّل شكرك لرمضان، نشوفك على خير 🩵",
+   "collected_at": "2026-12-05T21:52:49Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "إشادة بتعامل راقٍ من الموظف رمضان",
+    "staff_mentions": [
+     {
+      "name": "رمضان",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT21WRGNXMUNVVEZ4VVdaRFlURlVkMk5KV0ZwYWQzYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-shananah",
+   "brand": "رشف",
+   "branch_name": "الرس - شارع الشنانة",
+   "city": "الرس",
+   "stars": 5,
+   "text": "افضل موظف رمضان تعامله كيوت ومحتررم مره",
+   "text_translated": null,
+   "published_at": "2026-12-05T16:09:05.581Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20%D9%83%D8%A7%D9%81%D9%8A%D9%87&query_place_id=ChIJK0_hObDLgxUR1aGuGOiI7tc",
+   "owner_reply": "هلا والله، أسعدنا كلامك الحلو عن رمضان، وبنوصّل له شكرك، تشرفنا بزيارتك 🩵",
+   "collected_at": "2026-12-05T21:52:49Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "إشادة بتعامل الموظف رمضان المحترم",
+    "staff_mentions": [
+     {
+      "name": "رمضان",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
   {
    "id": "Ci9DQUlRQUNvZENodHljRjlvT2taUlZ6RTFTbmQ0T1cwemNtSmlaMVUyUVRGR1VHYxAB",
    "source": "apify",
@@ -26,6 +234,41 @@
     "staff_mentions": [
      {
       "name": "محمد شجيب",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2xBMk5GSkdYMDVUVVhOb2RqYzBNMlJCV0RWRlYwRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-bukayriyah",
+   "brand": "رشف",
+   "branch_name": "البكيرية - طريق الملك عبدالعزيز",
+   "city": "البكيرية",
+   "stars": 5,
+   "text": "محمد سجيب خدمة سريعه",
+   "text_translated": null,
+   "published_at": "2026-12-05T14:48:54.436Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJQxBHFQAZghURcfhIamLDdPM",
+   "owner_reply": "هلا والله، شاكرين لك على كلامك عن السرعة، وبنوصّل شكرك لمحمد سجيب، بالعافية 🩵",
+   "collected_at": "2026-12-05T21:52:49Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff",
+     "speed"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "خدمة سريعة من الموظف محمد",
+    "staff_mentions": [
+     {
+      "name": "محمد",
       "sentiment": "positive"
      }
     ],
@@ -325,16 +568,21 @@
    "collected_at": "2026-12-05T13:17:14Z",
    "analysis": {
     "sentiment": "positive",
-    "topics": [],
+    "topics": [
+     "staff"
+    ],
     "negative_topics": [],
     "severity": "none",
-    "summary": "",
-    "staff_mentions": [],
+    "summary": "إشادة بموظفي المقهى وبخاصة إبراهيم",
+    "staff_mentions": [
+     {
+      "name": "إبراهيم",
+      "sentiment": "positive"
+     }
+    ],
     "products": [],
     "action": "",
-    "model": "stars-only",
-    "attempts": 2,
-    "v": 2
+    "model": "claude-haiku-5-5"
    },
    "alerted": "skip"
   },
