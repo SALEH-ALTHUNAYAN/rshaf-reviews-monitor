@@ -1,6 +1,40 @@
 {
- "updated_at": "2026-12-05T13:18:05Z",
+ "updated_at": "2026-12-05T15:30:56Z",
  "reviews": [
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2taUlZ6RTFTbmQ0T1cwemNtSmlaMVUyUVRGR1VHYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-bukayriyah",
+   "brand": "رشف",
+   "branch_name": "البكيرية - طريق الملك عبدالعزيز",
+   "city": "البكيرية",
+   "stars": 5,
+   "text": "شكرا محمد شجيب",
+   "text_translated": null,
+   "published_at": "2026-12-05T15:06:13.797Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJQxBHFQAZghURcfhIamLDdPM",
+   "owner_reply": "أهلاً وسهلاً فيصل، يعطيك العافية على كلمتك، وبنوصّل شكرك لمحمد شجيب، لا تطوّل علينا 🩵",
+   "collected_at": "2026-12-05T15:30:02Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "شكر للموظف محمد شجيب",
+    "staff_mentions": [
+     {
+      "name": "محمد شجيب",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
   {
    "id": "Ci9DQUlRQUNvZENodHljRjlvT25sMFdHOHRkRko0U25aRVJIbDFTVUpUWkRsd2JFRRAB",
    "source": "apify",
@@ -299,7 +333,7 @@
     "products": [],
     "action": "",
     "model": "stars-only",
-    "attempts": 1,
+    "attempts": 2,
     "v": 2
    },
    "alerted": "skip"
@@ -320,16 +354,21 @@
    "collected_at": "2026-12-05T13:17:14Z",
    "analysis": {
     "sentiment": "positive",
-    "topics": [],
+    "topics": [
+     "staff"
+    ],
     "negative_topics": [],
     "severity": "none",
-    "summary": "",
-    "staff_mentions": [],
+    "summary": "خدمة جيدة من الموظف Ibrahim",
+    "staff_mentions": [
+     {
+      "name": "Ibrahim",
+      "sentiment": "positive"
+     }
+    ],
     "products": [],
     "action": "",
-    "model": "stars-only",
-    "attempts": 1,
-    "v": 2
+    "model": "claude-haiku-5-5"
    },
    "alerted": "skip"
   },
@@ -349,16 +388,23 @@
    "collected_at": "2026-12-05T13:17:14Z",
    "analysis": {
     "sentiment": "positive",
-    "topics": [],
+    "topics": [
+     "staff"
+    ],
     "negative_topics": [],
     "severity": "none",
-    "summary": "",
-    "staff_mentions": [],
-    "products": [],
+    "summary": "الموظف Sanjeep متعاون وخدمته ممتازة",
+    "staff_mentions": [
+     {
+      "name": "Sanjeep",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [
+     "قهوة"
+    ],
     "action": "",
-    "model": "stars-only",
-    "attempts": 1,
-    "v": 2
+    "model": "claude-haiku-5-5"
    },
    "alerted": "skip"
   },
@@ -378,16 +424,22 @@
    "collected_at": "2026-12-05T13:17:14Z",
    "analysis": {
     "sentiment": "positive",
-    "topics": [],
+    "topics": [
+     "staff",
+     "speed"
+    ],
     "negative_topics": [],
     "severity": "none",
-    "summary": "",
-    "staff_mentions": [],
+    "summary": "خدمة مميزة وسريعة من العامل سانجيب",
+    "staff_mentions": [
+     {
+      "name": "سانجيب",
+      "sentiment": "positive"
+     }
+    ],
     "products": [],
     "action": "",
-    "model": "stars-only",
-    "attempts": 1,
-    "v": 2
+    "model": "claude-haiku-5-5"
    },
    "alerted": "skip"
   },
@@ -407,16 +459,21 @@
    "collected_at": "2026-12-05T13:17:14Z",
    "analysis": {
     "sentiment": "positive",
-    "topics": [],
+    "topics": [
+     "staff"
+    ],
     "negative_topics": [],
     "severity": "none",
-    "summary": "",
-    "staff_mentions": [],
+    "summary": "خدمة جيدة من الموظف Ibrahim",
+    "staff_mentions": [
+     {
+      "name": "Ibrahim",
+      "sentiment": "positive"
+     }
+    ],
     "products": [],
     "action": "",
-    "model": "stars-only",
-    "attempts": 1,
-    "v": 2
+    "model": "claude-haiku-5-5"
    },
    "alerted": "skip"
   },
@@ -436,16 +493,24 @@
    "collected_at": "2026-12-05T13:17:14Z",
    "analysis": {
     "sentiment": "positive",
-    "topics": [],
+    "topics": [
+     "taste",
+     "staff"
+    ],
     "negative_topics": [],
     "severity": "none",
-    "summary": "",
-    "staff_mentions": [],
-    "products": [],
+    "summary": "أفضل قهوة في الرس والموظف سونجيب مميز",
+    "staff_mentions": [
+     {
+      "name": "سونجيب",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [
+     "قهوة"
+    ],
     "action": "",
-    "model": "stars-only",
-    "attempts": 1,
-    "v": 2
+    "model": "claude-haiku-5-5"
    },
    "alerted": "skip"
   },
@@ -465,16 +530,22 @@
    "collected_at": "2026-12-05T13:17:14Z",
    "analysis": {
     "sentiment": "positive",
-    "topics": [],
+    "topics": [
+     "speed",
+     "staff"
+    ],
     "negative_topics": [],
     "severity": "none",
-    "summary": "",
-    "staff_mentions": [],
+    "summary": "فرع ممتاز وسريع وشكر للموظف سنجيب",
+    "staff_mentions": [
+     {
+      "name": "سنجيب",
+      "sentiment": "positive"
+     }
+    ],
     "products": [],
     "action": "",
-    "model": "stars-only",
-    "attempts": 1,
-    "v": 2
+    "model": "claude-haiku-5-5"
    },
    "alerted": "skip"
   },
@@ -494,16 +565,24 @@
    "collected_at": "2026-12-05T13:17:14Z",
    "analysis": {
     "sentiment": "positive",
-    "topics": [],
+    "topics": [
+     "taste",
+     "staff"
+    ],
     "negative_topics": [],
     "severity": "none",
-    "summary": "",
-    "staff_mentions": [],
-    "products": [],
+    "summary": "قهوة لذيذة وموظفين لطفاء، وتمييز للأستاذ وسيم",
+    "staff_mentions": [
+     {
+      "name": "Mr waseem",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [
+     "قهوة"
+    ],
     "action": "",
-    "model": "stars-only",
-    "attempts": 1,
-    "v": 2
+    "model": "claude-haiku-5-5"
    },
    "alerted": "skip"
   },
