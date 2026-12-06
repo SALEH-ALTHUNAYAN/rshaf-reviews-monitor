@@ -1,6 +1,40 @@
 {
- "updated_at": "2026-12-06T21:51:22Z",
+ "updated_at": "2026-12-06T23:52:27Z",
  "reviews": [
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2tOc1V6WXdOblU1Y25KU1gzWk1hRk5zVm14VGEyYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-shananah",
+   "brand": "رشف",
+   "branch_name": "الرس - شارع الشنانة",
+   "city": "الرس",
+   "stars": 5,
+   "text": "سنجيب قمه في الاخلاق والتعامل🌹",
+   "text_translated": null,
+   "published_at": "2026-12-06T23:04:36.442Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20%D9%83%D8%A7%D9%81%D9%8A%D9%87&query_place_id=ChIJK0_hObDLgxUR1aGuGOiI7tc",
+   "owner_reply": "مساك الله بالخير، الأخلاق والتعامل هذا اللي نعتز فيه، وبنوصّل شكرك لسنجيب، وبالخدمة دايم 🩵",
+   "collected_at": "2026-12-06T23:51:51Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "إشادة بأخلاق الموظف سنجيب وحسن تعامله",
+    "staff_mentions": [
+     {
+      "name": "سنجيب",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
   {
    "id": "Ci9DQUlRQUNvZENodHljRjlvT2t0bU1raEVMV2d6ZVRGaVRXWTRRMlI1WkdkSVoxRRAB",
    "source": "apify",
