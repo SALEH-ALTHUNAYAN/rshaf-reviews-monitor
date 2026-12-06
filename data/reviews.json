@@ -1,6 +1,278 @@
 {
- "updated_at": "2026-12-06T13:27:04Z",
+ "updated_at": "2026-12-06T21:51:22Z",
  "reviews": [
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2t0bU1raEVMV2d6ZVRGaVRXWTRRMlI1WkdkSVoxRRAB",
+   "source": "apify",
+   "branch_id": "armeema-rass",
+   "brand": "ارميما",
+   "branch_name": "الرس - مجمع روسيل",
+   "city": "الرس",
+   "stars": 5,
+   "text": "",
+   "text_translated": null,
+   "published_at": "2026-12-06T21:48:59.846Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%A2%D8%B1%D9%85%D9%8A%D9%85%D8%A7&query_place_id=ChIJsXj4-w_LgxURfsDL8l_g_3c",
+   "owner_reply": null,
+   "collected_at": "2026-12-06T21:50:37Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "تقييم 5 نجوم بدون نص",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT21sQ1RsOWFVbE51VVU5eU1sYzBjVTl6VDFjeGJYYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-riyadhalkhabra",
+   "brand": "رشف",
+   "branch_name": "رياض الخبراء - شارع محمد الخضير",
+   "city": "رياض الخبراء",
+   "stars": 5,
+   "text": "Riyad AL khabra tamim Is good Barista is good vehiver tnx tamim",
+   "text_translated": "رياض الخبراء تميم جيد باريستا سيارة جيدة tnx تميم",
+   "published_at": "2026-12-06T21:02:58.367Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJHQ-vgIU5ghUR85KEhchZuJ8",
+   "owner_reply": "أهلاً وسهلاً، وشكراً جزيلاً على التقييم الرائع! سننقل كلماتك الطيبة إلى تميم، ونتطلع إلى رؤيتك مجدداً قريباً 🩵",
+   "collected_at": "2026-12-06T21:50:37Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "إشادة بالباريستا وجودة الخدمة من تميم",
+    "staff_mentions": [
+     {
+      "name": "tamim",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT25VMmQwOTVZelF3U25KUlRGSmtUelZOT0VrdE1IYxAB",
+   "source": "apify",
+   "branch_id": "armeema-rass",
+   "brand": "ارميما",
+   "branch_name": "الرس - مجمع روسيل",
+   "city": "الرس",
+   "stars": 5,
+   "text": "",
+   "text_translated": null,
+   "published_at": "2026-12-06T19:11:28.991Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%A2%D8%B1%D9%85%D9%8A%D9%85%D8%A7&query_place_id=ChIJsXj4-w_LgxURfsDL8l_g_3c",
+   "owner_reply": "منوّر يا قتيبه، شاكرين لك تقييمك، حياك في أي وقت 🧡 🍔",
+   "collected_at": "2026-12-06T21:50:37Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "تقييم 5 نجوم بدون نص",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT25kU2N6aHpYM1JCVVZKelFrTlNlVkkxV0ROa2RHYxAB",
+   "source": "apify",
+   "branch_id": "armeema-rass",
+   "brand": "ارميما",
+   "branch_name": "الرس - مجمع روسيل",
+   "city": "الرس",
+   "stars": 3,
+   "text": "",
+   "text_translated": null,
+   "published_at": "2026-12-06T17:56:45.428Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%A2%D8%B1%D9%85%D9%8A%D9%85%D8%A7&query_place_id=ChIJsXj4-w_LgxURfsDL8l_g_3c",
+   "owner_reply": "شاكرين لك وقتك وتقييمك، ونعتذر إن الزيارة ما كانت بمستوى طموحك. إذا ممكن التواصل عبر الواتساب على الرقم 0503579222 لمعرفة تفاصيل المشكلة 🧡",
+   "collected_at": "2026-12-06T21:50:37Z",
+   "analysis": {
+    "sentiment": "neutral",
+    "topics": [],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "تقييم 3 نجوم بدون نص ولا توجد شكوى محددة",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": true
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT210SWJIVnRhMG80VFhseU0ySkNSWFIyYlc4MlFYYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-riyadhalkhabra",
+   "brand": "رشف",
+   "branch_name": "رياض الخبراء - شارع محمد الخضير",
+   "city": "رياض الخبراء",
+   "stars": 5,
+   "text": "محمد يوسف وتميم محترمين",
+   "text_translated": null,
+   "published_at": "2026-12-06T17:43:33.674Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJHQ-vgIU5ghUR85KEhchZuJ8",
+   "owner_reply": "حياك الله عبدالرحمن، تسلم على شهادتك، وبنوصّل شكرك لمحمد يوسف وتميم، وننتظر زيارتك الجاية 🩵",
+   "collected_at": "2026-12-06T21:50:37Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "إشادة بأدب محمد يوسف وتميم",
+    "staff_mentions": [
+     {
+      "name": "محمد يوسف",
+      "sentiment": "positive"
+     },
+     {
+      "name": "تميم",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2t0cGJtOUVlSGhoUWtFdGNHWkpSSEJ0V1RGWWJtYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-riyadhalkhabra",
+   "brand": "رشف",
+   "branch_name": "رياض الخبراء - شارع محمد الخضير",
+   "city": "رياض الخبراء",
+   "stars": 5,
+   "text": "",
+   "text_translated": null,
+   "published_at": "2026-12-06T17:03:39.736Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJHQ-vgIU5ghUR85KEhchZuJ8",
+   "owner_reply": "يا مرحبا، شكراً لك على تقييمك الطيب، عساها دايم عامرة 🩵",
+   "collected_at": "2026-12-06T21:50:37Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "تقييم 5 نجوم بدون نص",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT25kMVJsbGhkVGhEVGxaWWFsRTBiMm80TFVOR1JYYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-riyadhalkhabra",
+   "brand": "رشف",
+   "branch_name": "رياض الخبراء - شارع محمد الخضير",
+   "city": "رياض الخبراء",
+   "stars": 5,
+   "text": "وقت الليل شغلهم تمام تميم ويوسف شغلهم 👍",
+   "text_translated": null,
+   "published_at": "2026-12-06T15:23:33.962Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJHQ-vgIU5ghUR85KEhchZuJ8",
+   "owner_reply": "حياك الله ، يعطيك العافية على كلامك عن شغل الليل، وبنوصّل شكرك لتميم ويوسف، ننتظرك دايم 🩵",
+   "collected_at": "2026-12-06T21:50:37Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "إشادة بأداء تميم ويوسف في وقت الليل",
+    "staff_mentions": [
+     {
+      "name": "تميم",
+      "sentiment": "positive"
+     },
+     {
+      "name": "يوسف",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT25sQ1dXZ3dhRlZrTjBVeVVXcGxibkZMVDI1U09VRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-shananah",
+   "brand": "رشف",
+   "branch_name": "الرس - شارع الشنانة",
+   "city": "الرس",
+   "stars": 5,
+   "text": "رشف في كل وقت",
+   "text_translated": null,
+   "published_at": "2026-12-06T13:55:26.058Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20%D9%83%D8%A7%D9%81%D9%8A%D9%87&query_place_id=ChIJK0_hObDLgxUR1aGuGOiI7tc",
+   "owner_reply": "رشف معك في كل وقت وعلى كل حال، وتقييمك الخمس نجوم غالي علينا، نشوفك قريب 🩵",
+   "collected_at": "2026-12-06T21:50:37Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "إشادة عامة بالمقهى في كل وقت",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT205NWEyMUJTR0ZDTVRKRVdFbHBUSGxSYWpCVk9YYxAB",
+   "source": "apify",
+   "branch_id": "armeema-rass",
+   "brand": "ارميما",
+   "branch_name": "الرس - مجمع روسيل",
+   "city": "الرس",
+   "stars": 5,
+   "text": "",
+   "text_translated": null,
+   "published_at": "2026-12-06T12:16:14.316Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%A2%D8%B1%D9%85%D9%8A%D9%85%D8%A7&query_place_id=ChIJsXj4-w_LgxURfsDL8l_g_3c",
+   "owner_reply": "هلا والله، شاكرين لك نجومك الخمس، ويومك سعيد 🧡 🍔",
+   "collected_at": "2026-12-06T21:50:37Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "تقييم 5 نجوم بدون تعليق نصي",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
   {
    "id": "Ci9DQUlRQUNvZENodHljRjlvT21oRmEzazRNMWxwZUdGelQydEtMWEJ3U25GNUxYYxAB",
    "source": "apify",
@@ -17,16 +289,16 @@
    "collected_at": "2026-12-06T13:25:50Z",
    "analysis": {
     "sentiment": "positive",
-    "topics": [],
+    "topics": [
+     "staff"
+    ],
     "negative_topics": [],
     "severity": "none",
-    "summary": "",
+    "summary": "الموظفون محترمون ولطفاء في التعامل",
     "staff_mentions": [],
     "products": [],
     "action": "",
-    "model": "stars-only",
-    "attempts": 1,
-    "v": 2
+    "model": "claude-haiku-5-5"
    },
    "alerted": "skip"
   },
@@ -139,7 +411,7 @@
    "text_translated": "وسيم ١٠٠/١٠٠",
    "published_at": "2026-12-06T08:45:34.206Z",
    "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJHQ-vgIU5ghUR85KEhchZuJ8",
-   "owner_reply": null,
+   "owner_reply": "شكرًا لك",
    "collected_at": "2026-12-06T13:25:50Z",
    "analysis": {
     "sentiment": "positive",
