@@ -1,6 +1,43 @@
 {
- "updated_at": "2026-12-06T23:52:27Z",
+ "updated_at": "2026-12-07T03:27:23Z",
  "reviews": [
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT21aclV6Vm1aM05WUmprMFozRXRTRkZCWHpaUFMzYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-shananah",
+   "brand": "رشف",
+   "branch_name": "الرس - شارع الشنانة",
+   "city": "الرس",
+   "stars": 5,
+   "text": "سان جيب يسوي لكم افضل هوت تشوكلت",
+   "text_translated": null,
+   "published_at": "2026-12-06T23:56:36.033Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20%D9%83%D8%A7%D9%81%D9%8A%D9%87&query_place_id=ChIJK0_hObDLgxUR1aGuGOiI7tc",
+   "owner_reply": "هلا بك، شهادتك في الهوت تشوكلت غالية علينا، وبنوصّل شكرك لسان جيب، يومك سعيد 🩵",
+   "collected_at": "2026-12-07T03:26:46Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "taste",
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "العميل يمدح هوت تشوكلت الذي يحضره سان جيب",
+    "staff_mentions": [
+     {
+      "name": "سان جيب",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [
+     "هوت تشوكلت"
+    ],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
   {
    "id": "Ci9DQUlRQUNvZENodHljRjlvT2tOc1V6WXdOblU1Y25KU1gzWk1hRk5zVm14VGEyYxAB",
    "source": "apify",
@@ -47,7 +84,7 @@
    "text_translated": null,
    "published_at": "2026-12-06T21:48:59.846Z",
    "url": "https://www.google.com/maps/search/?api=1&query=%D8%A2%D8%B1%D9%85%D9%8A%D9%85%D8%A7&query_place_id=ChIJsXj4-w_LgxURfsDL8l_g_3c",
-   "owner_reply": null,
+   "owner_reply": "حيّاك وبيّاك نواف، يعطيك العافية على تقييمك الحلو، الله يحفظك 🧡 🍔",
    "collected_at": "2026-12-06T21:50:37Z",
    "analysis": {
     "sentiment": "positive",
