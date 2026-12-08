@@ -1,6 +1,330 @@
 {
- "updated_at": "2026-12-08T05:58:29Z",
+ "updated_at": "2026-12-08T18:18:12Z",
  "reviews": [
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2tReVNXdExaVWxQZVZOWE4xcDBiMFk1TjBwa2QxRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-hazm",
+   "brand": "رشف",
+   "branch_name": "الرس - الحزم (شارع الجريف)",
+   "city": "الرس",
+   "stars": 5,
+   "text": "ألذ هوت تشوكلت مع شوت اسبريسو بالعااااااالم ⭐️\nشكرًا للموظفين وخصوصاً رمضان-Ramdan",
+   "text_translated": null,
+   "published_at": "2026-12-08T17:43:06.161Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJM1scVFrLgxURrgNoyU5fHDk",
+   "owner_reply": "صباحك خير، الهوت تشوكلت وصل صداها لنا من كلامك الحلو، وبنوصّل شكرك لرمضان، مكانك محفوظ عندنا 🩵",
+   "collected_at": "2026-12-08T18:16:32Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "taste",
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "إشادة بطعم الهوت تشوكلت مع شوت الإسبريسو وشكر للموظفين",
+    "staff_mentions": [
+     {
+      "name": "رمضان-Ramdan",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [
+     "هوت تشوكلت",
+     "شوت إسبريسو"
+    ],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT214RlJqRnJURUpHVTNSbFRrY3hMVk50TTNneFNHYxAB",
+   "source": "apify",
+   "branch_id": "armeema-riyadhalkhabra",
+   "brand": "ارميما",
+   "branch_name": "رياض الخبراء",
+   "city": "رياض الخبراء",
+   "stars": 5,
+   "text": "",
+   "text_translated": null,
+   "published_at": "2026-12-08T17:39:56.066Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%A2%D8%B1%D9%85%D9%8A%D9%85%D8%A7&query_place_id=ChIJZfrLTwA5ghURLsY5s7dTucY",
+   "owner_reply": "هلا بك عثمان، تقييمك الحلو سعّدنا، بالعافية عليك 🧡 🍔",
+   "collected_at": "2026-12-08T18:16:32Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "تقييم خماسي النجوم بدون تعليق نصي",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT25KMmFIUk5XVkJmVEVwb01Ga3hRVWxzYTFKSFduYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-shananah",
+   "brand": "رشف",
+   "branch_name": "الرس - شارع الشنانة",
+   "city": "الرس",
+   "stars": 1,
+   "text": "طلبت فطور والصراحه انصدمت كانت ريحة حلومي بس وبطرف الساندوتش 🤬",
+   "text_translated": null,
+   "published_at": "2026-12-08T16:14:06.109Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20%D9%83%D8%A7%D9%81%D9%8A%D9%87&query_place_id=ChIJK0_hObDLgxUR1aGuGOiI7tc",
+   "owner_reply": "يا أهلاً، نعتذر على الطلب اللي ما جاء مثل ما نرضاه، وملاحظتك وصلت لإدارة الفرع، ويسعدنا تواصلك معنا واتساب 0502041122 مع وقت الزيارة أو رقم الطلب 🩵",
+   "collected_at": "2026-12-08T18:16:32Z",
+   "analysis": {
+    "sentiment": "negative",
+    "topics": [
+     "taste"
+    ],
+    "negative_topics": [
+     "taste"
+    ],
+    "severity": "medium",
+    "summary": "شكوى من رائحة غير مقبولة في ساندويتش الفطور",
+    "staff_mentions": [],
+    "products": [
+     "فطور",
+     "ساندويتش حلومي"
+    ],
+    "action": "مراجعة جودة تحضير ساندويتشات الفطور وفحص مكوناتها وطريقة تخزينها في فرع الشنانة.",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": true
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2tOblJtdEhhV2d5VjJFM1lreGlibXRHWHpVeFlVRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-unayzah-kingabdulaziz",
+   "brand": "رشف",
+   "branch_name": "عنيزة - طريق الملك عبدالعزيز",
+   "city": "عنيزة",
+   "stars": 5,
+   "text": "",
+   "text_translated": null,
+   "published_at": "2026-12-08T13:48:56.098Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJ7dQlfADtgRURVltPqlQdA5k",
+   "owner_reply": "سعدنا بتقييمك الطيب، شاكرين لك، وبالخدمة دايم 🩵",
+   "collected_at": "2026-12-08T18:16:32Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "تقييم خماسي النجوم بدون تعليق نصي",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2xSWE5UaFJPWHBOZURKdVJGaEZTbko0ZWpSVlpGRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-unayzah-kingabdulaziz",
+   "brand": "رشف",
+   "branch_name": "عنيزة - طريق الملك عبدالعزيز",
+   "city": "عنيزة",
+   "stars": 5,
+   "text": "الموظف ايمن ابراهيم جدا ممتاز 🤩",
+   "text_translated": null,
+   "published_at": "2026-12-08T13:47:28.635Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJ7dQlfADtgRURVltPqlQdA5k",
+   "owner_reply": "هلا وغلا أحمد، تسلم على كلامك الحلو، وبنوصّل شكرك لأيمن إبراهيم، تشرفنا بزيارتك 🩵",
+   "collected_at": "2026-12-08T18:16:32Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "إشادة بالموظف ايمن ابراهيم",
+    "staff_mentions": [
+     {
+      "name": "ايمن ابراهيم",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT21vMGFIaHVkMUpEVWpOV2NubEtYMDFJTUZKNVZuYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-bukayriyah",
+   "brand": "رشف",
+   "branch_name": "البكيرية - طريق الملك عبدالعزيز",
+   "city": "البكيرية",
+   "stars": 5,
+   "text": "الموظف محمد تعاملة جميل",
+   "text_translated": null,
+   "published_at": "2026-12-08T12:40:55.745Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJQxBHFQAZghURcfhIamLDdPM",
+   "owner_reply": "الله يسعد أوقاتك، حلو منك هالكلام عن محمد وبنوصّل له شكرك، بالعافية 🩵",
+   "collected_at": "2026-12-08T18:16:32Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "إشادة بتعامل الموظف محمد",
+    "staff_mentions": [
+     {
+      "name": "محمد",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2kxSlRUUklkbkl0TVhWVVozWklSaTFFTTNwamJuYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-unayzah-kingabdulaziz",
+   "brand": "رشف",
+   "branch_name": "عنيزة - طريق الملك عبدالعزيز",
+   "city": "عنيزة",
+   "stars": 5,
+   "text": "Ibrahim and emon take love good service ♥️",
+   "text_translated": "إبراهيم وإيمون يقدمان خدمة رائعة بكل حب ♥️",
+   "published_at": "2026-12-08T12:39:04.865Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJ7dQlfADtgRURVltPqlQdA5k",
+   "owner_reply": "أهلاً وسهلاً! كلماتك الطيبة تعني لنا الكثير، وسننقل شكرك إلى إبراهيم وإيمون. نراك قريباً 🩵",
+   "collected_at": "2026-12-08T18:16:32Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "إشادة بحسن الخدمة من الموظفين إبراهيم وإيمن",
+    "staff_mentions": [
+     {
+      "name": "Ibrahim",
+      "sentiment": "positive"
+     },
+     {
+      "name": "emon",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2paSVF6RlBibXhEZFdwWk5HSmtkM1ZyY25SaFRWRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-unayzah-kingabdulaziz",
+   "brand": "رشف",
+   "branch_name": "عنيزة - طريق الملك عبدالعزيز",
+   "city": "عنيزة",
+   "stars": 5,
+   "text": "تحيه للموضفين ايمن وابراهيم خدومين",
+   "text_translated": null,
+   "published_at": "2026-12-08T12:05:37.743Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJ7dQlfADtgRURVltPqlQdA5k",
+   "owner_reply": "مرحباً، تحيتك لأيمن وإبراهيم غالية علينا وبنوصّل شكرك لهم، وننتظر زيارتك الجاية 🩵",
+   "collected_at": "2026-12-08T18:16:32Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "شكر للموظفين أيمن وإبراهيم على خدمتهم",
+    "staff_mentions": [
+     {
+      "name": "ايمن",
+      "sentiment": "positive"
+     },
+     {
+      "name": "ابراهيم",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2sxVGNtbDBTMGxhUjJ0MU1FUkJNSFJEY21RMk5WRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-shananah",
+   "brand": "رشف",
+   "branch_name": "الرس - شارع الشنانة",
+   "city": "الرس",
+   "stars": 5,
+   "text": "",
+   "text_translated": null,
+   "published_at": "2026-12-08T08:20:26.714Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20%D9%83%D8%A7%D9%81%D9%8A%D9%87&query_place_id=ChIJK0_hObDLgxUR1aGuGOiI7tc",
+   "owner_reply": "وصلتنا نجومك الخمس وفرحتنا مره، تنوّرنا دايم 🩵",
+   "collected_at": "2026-12-08T18:16:32Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "تقييم خماسي النجوم بدون تعليق نصي",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2tFdGFtRktja1o0ZG5odlgyMUlaekpIUTJkMmVuYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-buraydah-naziyah",
+   "brand": "رشف",
+   "branch_name": "بريدة - النازية (طريق الملك خالد)",
+   "city": "بريدة",
+   "stars": 2,
+   "text": "",
+   "text_translated": null,
+   "published_at": "2026-12-08T07:07:37.722Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJKx-2PtpZfxURLHd-NlnOqSA",
+   "owner_reply": "الله يحييك، يهمنا نعرف وش اللي ما عجب في زيارتك عشان نحسّنه، وتواصلك معنا واتساب 0502041122 يسعدنا 🩵",
+   "collected_at": "2026-12-08T18:16:32Z",
+   "analysis": {
+    "sentiment": "negative",
+    "topics": [],
+    "negative_topics": [],
+    "severity": "medium",
+    "summary": "تقييم نجمتين بدون تعليق نصي يوضح السبب",
+    "staff_mentions": [],
+    "products": [],
+    "action": "مراجعة سجل الفرع في الوقت نفسه والتواصل مع العميل لمعرفة سبب التقييم المنخفض",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": true
+  },
   {
    "id": "Ci9DQUlRQUNvZENodHljRjlvT2sxbFZrNUlhR3RHWkc5cFkwdHpkalEyUnprdFYwRRAB",
    "source": "apify",
