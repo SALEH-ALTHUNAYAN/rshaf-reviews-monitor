@@ -1,6 +1,43 @@
 {
- "updated_at": "2026-12-08T05:00:30Z",
+ "updated_at": "2026-12-08T05:58:29Z",
  "reviews": [
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2sxbFZrNUlhR3RHWkc5cFkwdHpkalEyUnprdFYwRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-riyadhalkhabra",
+   "brand": "رشف",
+   "branch_name": "رياض الخبراء - شارع محمد الخضير",
+   "city": "رياض الخبراء",
+   "stars": 5,
+   "text": "الموظف وسيم ممتاز واسلوبه كويس جدا وبيسوي مشروبات ممتازه",
+   "text_translated": null,
+   "published_at": "2026-12-08T05:49:21.339Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJHQ-vgIU5ghUR85KEhchZuJ8",
+   "owner_reply": "حيّاكم الله، شهادتك في وسيم وأسلوبه فرحتنا، وبنوصّل له شكرك، بالخدمة دايم 🩵",
+   "collected_at": "2026-12-08T05:57:13Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff",
+     "taste"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "موظف وسيم بأسلوب ممتاز ويحضر مشروبات ممتازة",
+    "staff_mentions": [
+     {
+      "name": "وسيم",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [
+     "مشروبات"
+    ],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
   {
    "id": "Ci9DQUlRQUNvZENodHljRjlvT2pWMFEySnRkalUyVlZCWGJUTTVSR05OZDJKVVlrRRAB",
    "source": "apify",
