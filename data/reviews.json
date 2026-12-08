@@ -1,6 +1,159 @@
 {
- "updated_at": "2026-12-07T15:14:20Z",
+ "updated_at": "2026-12-08T05:00:30Z",
  "reviews": [
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2pWMFEySnRkalUyVlZCWGJUTTVSR05OZDJKVVlrRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-riyadhalkhabra",
+   "brand": "رشف",
+   "branch_name": "رياض الخبراء - شارع محمد الخضير",
+   "city": "رياض الخبراء",
+   "stars": 5,
+   "text": "Coffee and sweet are delicious Mr Waseem is nicely handle",
+   "text_translated": "القهوة والحلوى لذيذة، والسيد وسيم تعامل معه بلطف.",
+   "published_at": "2026-12-08T01:56:01.954Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJHQ-vgIU5ghUR85KEhchZuJ8",
+   "owner_reply": "شكرًا جزيلًا على زيارتكم! يسعدنا أن القهوة نالت إعجابكم، وسنحرص على أن يسمع السيد وسيم كلماتكم الطيبة 🩵",
+   "collected_at": "2026-12-08T04:59:44Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "taste",
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "القهوة والحلويات لذيذة وتعامل الموظف لطيف",
+    "staff_mentions": [
+     {
+      "name": "Waseem",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [
+     "قهوة",
+     "حلويات"
+    ],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2xCTldUbERabXN3VEVkV1JWZFVkMDVaU21wTlVIYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-kingfahd",
+   "brand": "رشف",
+   "branch_name": "الرس - طريق الملك فهد",
+   "city": "الرس",
+   "stars": 5,
+   "text": "",
+   "text_translated": null,
+   "published_at": "2026-12-08T01:44:52.149Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJsXOFxN_LgxURBC_JSCvJdu4",
+   "owner_reply": "يا هلا ومرحبا طاهر، نجومك الخمس غالية علينا، بالعافية عليك 🩵",
+   "collected_at": "2026-12-08T04:59:44Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "تقييم 5 نجوم بدون تعليق نصي",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT25OcVdtMWphVnA2ZEZGaGJWWnJjbTFpTlZwdFYwRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-shananah",
+   "brand": "رشف",
+   "branch_name": "الرس - شارع الشنانة",
+   "city": "الرس",
+   "stars": 5,
+   "text": "",
+   "text_translated": null,
+   "published_at": "2026-12-08T01:20:22.947Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20%D9%83%D8%A7%D9%81%D9%8A%D9%87&query_place_id=ChIJK0_hObDLgxUR1aGuGOiI7tc",
+   "owner_reply": "منوّر يا عبدالله، شاكرين لك تقييمك الغالي، ويسعدنا نشوفك مرة ثانية 🩵",
+   "collected_at": "2026-12-08T04:59:44Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "تقييم 5 نجوم بدون تعليق نصي",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT25Kc1RYSTNXbWxRTFd4NmJUZG1VaTB4ZWxSMWNYYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-riyadhalkhabra",
+   "brand": "رشف",
+   "branch_name": "رياض الخبراء - شارع محمد الخضير",
+   "city": "رياض الخبراء",
+   "stars": 5,
+   "text": "",
+   "text_translated": null,
+   "published_at": "2026-12-07T20:55:34.922Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJHQ-vgIU5ghUR85KEhchZuJ8",
+   "owner_reply": "حيّاكم الله وبيّاكم، شاكرين لكم تقييمكم، ولا تطوّلون علينا 🩵",
+   "collected_at": "2026-12-08T04:59:44Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "تقييم 5 نجوم بدون تعليق نصي",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2pWWmMyUTFVMVpGVVRWSVRETTFja2RNZEZOc1JFRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-riyadhalkhabra",
+   "brand": "رشف",
+   "branch_name": "رياض الخبراء - شارع محمد الخضير",
+   "city": "رياض الخبراء",
+   "stars": 5,
+   "text": "Md Tamim has a beautiful spirit and his manners are very pleasent 💗",
+   "text_translated": "يتمتع محمد تميم بروح جميلة وأخلاقه رائعة للغاية 💗",
+   "published_at": "2026-12-07T13:50:28.029Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJHQ-vgIU5ghUR85KEhchZuJ8",
+   "owner_reply": "شكرًا جزيلًا على كلماتك الرقيقة! يسعدنا أن السيد تميم جعل زيارتك مميزة، وسنبلغه لطفك 🩵",
+   "collected_at": "2026-12-08T04:59:44Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "أخلاق الموظف طيبة وتعامله لطيف جداً",
+    "staff_mentions": [
+     {
+      "name": "Md Tamim",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
   {
    "id": "Ci9DQUlRQUNvZENodHljRjlvT25ReWNXaHFhMjlKUlVGTFMwa3lhRWxLU1ZNM2FWRRAB",
    "source": "apify",
@@ -13,7 +166,7 @@
    "text_translated": null,
    "published_at": "2026-12-07T13:35:26.609Z",
    "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJHQ-vgIU5ghUR85KEhchZuJ8",
-   "owner_reply": null,
+   "owner_reply": "يا مرحبا، شاكرين لك وقتك وتقييمك، ونتمنى نكسب النجمة الخامسة الزيارة الجاية 🩵",
    "collected_at": "2026-12-07T15:13:15Z",
    "analysis": {
     "sentiment": "positive",
