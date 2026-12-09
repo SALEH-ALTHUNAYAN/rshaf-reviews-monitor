@@ -1,6 +1,116 @@
 {
- "updated_at": "2026-12-08T18:18:12Z",
+ "updated_at": "2026-12-09T03:10:47Z",
  "reviews": [
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2xSV1YzWnJNamt4VkVVM1JWQjJUeTFLYjBsVlgzYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-shananah",
+   "brand": "رشف",
+   "branch_name": "الرس - شارع الشنانة",
+   "city": "الرس",
+   "stars": 5,
+   "text": "العامل سانجيد مشاءالله قمة فالاخلاق وعسل وطيب",
+   "text_translated": null,
+   "published_at": "2026-12-08T23:28:10.601Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20%D9%83%D8%A7%D9%81%D9%8A%D9%87&query_place_id=ChIJK0_hObDLgxUR1aGuGOiI7tc",
+   "owner_reply": "يا أهلاً ميي، سانجيد عسل بشهادتك، وبنوصّل له كلامك الطيب، نورتينا دايم 🩵",
+   "collected_at": "2026-12-09T03:09:44Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "إشادة بأخلاق العامل وحسن تعامله",
+    "staff_mentions": [
+     {
+      "name": "سانجيد",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT25adE1WUk5iVEF5T0ZNd1FUUlBjMlowVmxOTFRYYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-riyadhalkhabra",
+   "brand": "رشف",
+   "branch_name": "رياض الخبراء - شارع محمد الخضير",
+   "city": "رياض الخبراء",
+   "stars": 5,
+   "text": "Dessert and coffee is amazing the night sift especially Tamim is professional and respectful 100✅",
+   "text_translated": "الحلويات والقهوة رائعة، والخدمة الليلية مميزة، وخاصةً خدمة تميم الاحترافية والاحترام. ١٠٠٪ ✅",
+   "published_at": "2026-12-08T19:27:07.585Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJHQ-vgIU5ghUR85KEhchZuJ8",
+   "owner_reply": "كلماتك اللطيفة أسعدتنا كثيراً، ويسعدنا أن القهوة نالت إعجابنا! سننقل شكرك إلى تميم، ونرحب بك دائماً في زيارتك القادمة 🩵",
+   "collected_at": "2026-12-09T03:09:44Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "taste",
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "إعجاب بالحلويات والقهوة وباحترافية تميم",
+    "staff_mentions": [
+     {
+      "name": "Tamim",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [
+     "Dessert",
+     "coffee"
+    ],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT25wMWR6ZENRVEJOTmxGSmFFUlVkbTVVUzI5dlpXYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-riyadhalkhabra",
+   "brand": "رشف",
+   "branch_name": "رياض الخبراء - شارع محمد الخضير",
+   "city": "رياض الخبراء",
+   "stars": 5,
+   "text": "Coffee and sweet is nice specialy MD : Tamim is respectful 🌹",
+   "text_translated": "القهوة والحلوى لذيذة، وخاصةً مع الطبيب: تميم شخص محترم 🌹",
+   "published_at": "2026-12-08T19:11:35.903Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJHQ-vgIU5ghUR85KEhchZuJ8",
+   "owner_reply": "يسعدنا أن القهوة نالت إعجابك، وسنحرص على أن يسمع تميم كلماتك الطيبة. أنت مرحب بك دائمًا هنا 🩵",
+   "collected_at": "2026-12-09T03:09:44Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "taste",
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "إعجاب بالقهوة والحلويات وباحترام تميم",
+    "staff_mentions": [
+     {
+      "name": "Tamim",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [
+     "Coffee",
+     "sweet"
+    ],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
   {
    "id": "Ci9DQUlRQUNvZENodHljRjlvT2tReVNXdExaVWxQZVZOWE4xcDBiMFk1TjBwa2QxRRAB",
    "source": "apify",
