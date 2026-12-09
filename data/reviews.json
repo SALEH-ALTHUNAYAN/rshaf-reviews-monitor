@@ -1,6 +1,298 @@
 {
- "updated_at": "2026-12-09T03:48:54Z",
+ "updated_at": "2026-12-09T17:55:11Z",
  "reviews": [
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT25wcVJWRjRSM05sVTNOSmNVUkdlRTFSU1RCMGJrRRAB",
+   "source": "apify",
+   "branch_id": "armeema-rass",
+   "brand": "ارميما",
+   "branch_name": "الرس - مجمع روسيل",
+   "city": "الرس",
+   "stars": 5,
+   "text": "",
+   "text_translated": null,
+   "published_at": "2026-12-09T17:26:24.784Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%A2%D8%B1%D9%85%D9%8A%D9%85%D8%A7&query_place_id=ChIJsXj4-w_LgxURfsDL8l_g_3c",
+   "owner_reply": "الله يحييك أميرة، نجومك الخمس نورتنا، ما قصرتي 🧡 🍔",
+   "collected_at": "2026-12-09T17:53:59Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "تقييم 5 نجوم بدون تعليق",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT21GVmJXVnVkSEJqYVhCMk9WTktUMHBLTWtSeGMwRRAB",
+   "source": "apify",
+   "branch_id": "armeema-rass",
+   "brand": "ارميما",
+   "branch_name": "الرس - مجمع روسيل",
+   "city": "الرس",
+   "stars": 5,
+   "text": "",
+   "text_translated": null,
+   "published_at": "2026-12-09T16:21:09.078Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%A2%D8%B1%D9%85%D9%8A%D9%85%D8%A7&query_place_id=ChIJsXj4-w_LgxURfsDL8l_g_3c",
+   "owner_reply": "هلا وغلا، تقييمك الحلو وصلنا وفرّحنا، تنوّرنا دايم 🧡 🍔",
+   "collected_at": "2026-12-09T17:53:59Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "تقييم 5 نجوم بدون تعليق",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT21SeVEzTkRPRVprZFZoc2VVOUZRME52ZERoc1EyYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-hazm",
+   "brand": "رشف",
+   "branch_name": "الرس - الحزم (شارع الجريف)",
+   "city": "الرس",
+   "stars": 5,
+   "text": "Md Tamim is the best one 100/100",
+   "text_translated": "محمد تميم هو الأفضل، ١٠٠/١٠٠",
+   "published_at": "2026-12-09T16:16:16.538Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJM1scVFrLgxURrgNoyU5fHDk",
+   "owner_reply": null,
+   "collected_at": "2026-12-09T17:53:59Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "إشادة قوية بالموظف Md Tamim",
+    "staff_mentions": [
+     {
+      "name": "Md Tamim",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2poU1NqWlFPRXRVVFZBeFVqbDZXVUp3Y1ZkQmVFRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-unayzah-kingabdulaziz",
+   "brand": "رشف",
+   "branch_name": "عنيزة - طريق الملك عبدالعزيز",
+   "city": "عنيزة",
+   "stars": 5,
+   "text": "ما شاء الله السعر مناسب والقهوه جميل والموظف ابراهيم   ما شاء الله اخلاقه مره جميل",
+   "text_translated": null,
+   "published_at": "2026-12-09T13:42:14.442Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJ7dQlfADtgRURVltPqlQdA5k",
+   "owner_reply": "يا هلا عبدالرحمن، فرحنا إن القهوة جميلة عندك، وشكرك لإبراهيم بيوصله، الله يسعدك 🩵",
+   "collected_at": "2026-12-09T17:53:59Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "price",
+     "taste",
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "إشادة بالسعر المناسب والقهوة وأخلاق الموظف إبراهيم",
+    "staff_mentions": [
+     {
+      "name": "ابراهيم",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [
+     "قهوة"
+    ],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2xSTk1uRklOa0k1YTJSWWNrSlBaM2w2VjBsM1JsRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-shananah",
+   "brand": "رشف",
+   "branch_name": "الرس - شارع الشنانة",
+   "city": "الرس",
+   "stars": 5,
+   "text": "",
+   "text_translated": null,
+   "published_at": "2026-12-09T10:18:00.213Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20%D9%83%D8%A7%D9%81%D9%8A%D9%87&query_place_id=ChIJK0_hObDLgxUR1aGuGOiI7tc",
+   "owner_reply": "هلا والله، شاكرين لك تقييمك، وعساها زيارة ثانية قريبة 🩵",
+   "collected_at": "2026-12-09T17:53:59Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "تقييم 5 نجوم بدون تعليق",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2xWVFUxWTBVMkZNUWtkeVZqTTRNMGwyVVRsR1NGRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-shananah",
+   "brand": "رشف",
+   "branch_name": "الرس - شارع الشنانة",
+   "city": "الرس",
+   "stars": 5,
+   "text": "قهوته ممتازه وانصحكم خلو سانجيه هو اللي يسويها",
+   "text_translated": null,
+   "published_at": "2026-12-09T10:04:11.826Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20%D9%83%D8%A7%D9%81%D9%8A%D9%87&query_place_id=ChIJK0_hObDLgxUR1aGuGOiI7tc",
+   "owner_reply": "مساك الله بالخير أحمد، فرحنا إن القهوة ممتازة عندك مره، وبنوصّل توصيتك وشكرك لسانجيه، حياك في أي وقت 🩵",
+   "collected_at": "2026-12-09T17:53:59Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "taste",
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "قهوة ممتازة مع توصية بالموظف سانجيه",
+    "staff_mentions": [
+     {
+      "name": "سانجيه",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [
+     "قهوة"
+    ],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2pFMWRHaFlPSFJLVW05bmVYaExWekp0ZGtab1JsRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-riyadhalkhabra",
+   "brand": "رشف",
+   "branch_name": "رياض الخبراء - شارع محمد الخضير",
+   "city": "رياض الخبراء",
+   "stars": 5,
+   "text": "Coffee and sweet are delicious morning shift staff is absolutely beautiful and humble",
+   "text_translated": "القهوة والحلويات لذيذة، وفريق العمل في الفترة الصباحية جميل ومتواضع للغاية.",
+   "published_at": "2026-12-09T05:50:36.256Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJHQ-vgIU5ghUR85KEhchZuJ8",
+   "owner_reply": "يسعدنا أن القهوة نالت إعجابك! سننقل كلماتك اللطيفة إلى فريقنا الصباحي، وسيسعدون بها طوال اليوم 🩵",
+   "collected_at": "2026-12-09T17:53:59Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "taste",
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "إشادة بالقهوة والحلويات وفريق الوردية الصباحية",
+    "staff_mentions": [],
+    "products": [
+     "قهوة",
+     "حلويات"
+    ],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2pWRk0ybzFOMFpLWDJoamFFVktWM0pEZDFOVmJFRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-shananah",
+   "brand": "رشف",
+   "branch_name": "الرس - شارع الشنانة",
+   "city": "الرس",
+   "stars": 5,
+   "text": "القهوه ممتازه والهوت شوكولاته 👌",
+   "text_translated": null,
+   "published_at": "2026-12-09T05:32:37.348Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20%D9%83%D8%A7%D9%81%D9%8A%D9%87&query_place_id=ChIJK0_hObDLgxUR1aGuGOiI7tc",
+   "owner_reply": "أهلاً وسهلاً خالد، تسلم على كلامك الحلو، والهوت شوكولاته تنبسط إنها عجبتك، الله يحفظك 🩵",
+   "collected_at": "2026-12-09T17:53:59Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "taste"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "إشادة بجودة القهوة والهوت شوكولاته",
+    "staff_mentions": [],
+    "products": [
+     "قهوة",
+     "هوت شوكولاته"
+    ],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2xwRWVWcEhMVWhIY205WWFsRjNkVlZDZDFvMGRIYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-riyadhalkhabra",
+   "brand": "رشف",
+   "branch_name": "رياض الخبراء - شارع محمد الخضير",
+   "city": "رياض الخبراء",
+   "stars": 5,
+   "text": "Nice coffee and sweet specialy waseem",
+   "text_translated": "قهوة لذيذة وحلوى خاصة من وسيم",
+   "published_at": "2026-12-09T04:00:36.695Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJHQ-vgIU5ghUR85KEhchZuJ8",
+   "owner_reply": "مرحباً، يسعدنا أن القهوة نالت إعجابك! سننقل شكرك إلى وسيم، ونتطلع إلى رؤيتك مجدداً قريباً 🩵",
+   "collected_at": "2026-12-09T17:53:59Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "taste",
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "إعجاب بالقهوة والحلويات مع الإشادة بالموظف وسيم",
+    "staff_mentions": [
+     {
+      "name": "waseem",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [
+     "قهوة"
+    ],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
   {
    "id": "Ci9DQUlRQUNvZENodHljRjlvT2xSV1YzWnJNamt4VkVVM1JWQjJUeTFLYjBsVlgzYxAB",
    "source": "apify",
