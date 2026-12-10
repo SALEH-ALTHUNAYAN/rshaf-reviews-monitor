@@ -1,6 +1,164 @@
 {
- "updated_at": "2026-12-09T17:55:11Z",
+ "updated_at": "2026-12-10T07:20:07Z",
  "reviews": [
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2pKdWFuTnlOalJ5UlU4d2QxbGtjRUk1T0hwWldFRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-shananah",
+   "brand": "رشف",
+   "branch_name": "الرس - شارع الشنانة",
+   "city": "الرس",
+   "stars": 5,
+   "text": "من افضل القهاوي بالرس جوده واستمراريه واخلاق الموظفين دايم عاليه خصوصا الموظف سانجيب",
+   "text_translated": null,
+   "published_at": "2026-12-10T06:37:29.297Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20%D9%83%D8%A7%D9%81%D9%8A%D9%87&query_place_id=ChIJK0_hObDLgxUR1aGuGOiI7tc",
+   "owner_reply": "الله يحييك، الجودة والاستمرارية عجبتك وهذا يفرحنا، وسانجيب أدى اللي عليه، نشوفك قريب 🩵",
+   "collected_at": "2026-12-10T07:19:04Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "taste",
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "إشادة بجودة المقهى واستمراريتها وأخلاق الموظفين، خاصة سانجيب",
+    "staff_mentions": [
+     {
+      "name": "سانجيب",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT25sTFNVWnJNM3BqTkZOek1GRmtRVTlSUlRORE1WRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-shananah",
+   "brand": "رشف",
+   "branch_name": "الرس - شارع الشنانة",
+   "city": "الرس",
+   "stars": 5,
+   "text": "",
+   "text_translated": null,
+   "published_at": "2026-12-10T06:17:55.065Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20%D9%83%D8%A7%D9%81%D9%8A%D9%87&query_place_id=ChIJK0_hObDLgxUR1aGuGOiI7tc",
+   "owner_reply": "الله يحييك، نشوفك قريب 🩵",
+   "collected_at": "2026-12-10T07:19:04Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "تقييم خماسي بدون تعليق نصي",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT25ac2FISkNURU5LYWpVM1dsZG1XazVvV1VJd2MxRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-shananah",
+   "brand": "رشف",
+   "branch_name": "الرس - شارع الشنانة",
+   "city": "الرس",
+   "stars": 5,
+   "text": "الموظف سان جيب اخلاقه عاليه",
+   "text_translated": null,
+   "published_at": "2026-12-10T05:17:57.245Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20%D9%83%D8%A7%D9%81%D9%8A%D9%87&query_place_id=ChIJK0_hObDLgxUR1aGuGOiI7tc",
+   "owner_reply": null,
+   "collected_at": "2026-12-10T07:19:04Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "إشادة بأخلاق الموظف سان جيب",
+    "staff_mentions": [
+     {
+      "name": "سان جيب",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2t0NGRIbGpWRE55VmpNeVRHRlJhRmRpYVZaSGVsRRAB",
+   "source": "apify",
+   "branch_id": "armeema-rass",
+   "brand": "ارميما",
+   "branch_name": "الرس - مجمع روسيل",
+   "city": "الرس",
+   "stars": 5,
+   "text": "",
+   "text_translated": null,
+   "published_at": "2026-12-10T02:43:49.956Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%A2%D8%B1%D9%85%D9%8A%D9%85%D8%A7&query_place_id=ChIJsXj4-w_LgxURfsDL8l_g_3c",
+   "owner_reply": "بالعافية، وفي الخدمة دايم 🍔🧡",
+   "collected_at": "2026-12-10T07:19:04Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "تقييم خماسي بدون تعليق نصي",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2poV1JYTktNa0ZRWDFoa01rUkdWRGRzU0hablQzYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-hazm",
+   "brand": "رشف",
+   "branch_name": "الرس - الحزم (شارع الجريف)",
+   "city": "الرس",
+   "stars": 5,
+   "text": "الموظف اللي اسمه رمضان رهييييب وسريع جدًا بالشغل ومؤدب 🌟",
+   "text_translated": null,
+   "published_at": "2026-12-09T19:26:02.319Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJM1scVFrLgxURrgNoyU5fHDk",
+   "owner_reply": "رمضان أدى اللي عليه وزيادة، رهيب وسريع ومؤدب بشهادة الجميع 🩵",
+   "collected_at": "2026-12-10T07:19:04Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "speed",
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "إشادة بسرعة وأدب الموظف رمضان في العمل",
+    "staff_mentions": [
+     {
+      "name": "رمضان",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
   {
    "id": "Ci9DQUlRQUNvZENodHljRjlvT25wcVJWRjRSM05sVTNOSmNVUkdlRTFSU1RCMGJrRRAB",
    "source": "apify",
@@ -67,7 +225,7 @@
    "text_translated": "محمد تميم هو الأفضل، ١٠٠/١٠٠",
    "published_at": "2026-12-09T16:16:16.538Z",
    "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJM1scVFrLgxURrgNoyU5fHDk",
-   "owner_reply": null,
+   "owner_reply": "يا له من تقييم سخي للسيد تميم، شكرًا جزيلًا! سنحرص على أن يسمعه، ونتطلع إلى رؤيتك مجددًا 🩵",
    "collected_at": "2026-12-09T17:53:59Z",
    "analysis": {
     "sentiment": "positive",
