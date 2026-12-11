@@ -1,6 +1,204 @@
 {
- "updated_at": "2026-12-10T07:37:29Z",
+ "updated_at": "2026-12-11T01:32:57Z",
  "reviews": [
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2pCRFJHZFNlVEV4TFVwZmFHZG1jMXBHYUdWbFdIYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-unayzah-kingabdulaziz",
+   "brand": "رشف",
+   "branch_name": "عنيزة - طريق الملك عبدالعزيز",
+   "city": "عنيزة",
+   "stars": 5,
+   "text": "من اجمل واطعم الكافيات",
+   "text_translated": null,
+   "published_at": "2026-12-10T19:02:17.941Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJ7dQlfADtgRURVltPqlQdA5k",
+   "owner_reply": "أجمل وأطعم؟ كلمتين كبار علينا، الله يسعدك 🩵",
+   "collected_at": "2026-12-11T01:31:33Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "taste"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "يصف الكافيه بأنه من أجمل الأماكن وألذها",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2xwb1NUbHVUMloyZWtoNE5qbDViRmRDTjFVM1VYYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-bukayriyah",
+   "brand": "رشف",
+   "branch_name": "البكيرية - طريق الملك عبدالعزيز",
+   "city": "البكيرية",
+   "stars": 5,
+   "text": "افضل بارستا محمد شوجيب\nمبدع في الاسبرسو 👌",
+   "text_translated": null,
+   "published_at": "2026-12-10T16:50:58.442Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJQxBHFQAZghURcfhIamLDdPM",
+   "owner_reply": "الاسبرسو مبدع على يد محمد شوجيب، تسلم يا سلمان، وننتظرك عليه 🩵",
+   "collected_at": "2026-12-11T01:31:33Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff",
+     "taste"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "يشيد بمحمد شوجيب وإتقانه للإسبريسو",
+    "staff_mentions": [
+     {
+      "name": "محمد شوجيب",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [
+     "اسبرسو"
+    ],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2xsYU1HNHpURnBHTVdZMlpXMXphVFpzVVc5eldtYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-unayzah-kingabdulaziz",
+   "brand": "رشف",
+   "branch_name": "عنيزة - طريق الملك عبدالعزيز",
+   "city": "عنيزة",
+   "stars": 5,
+   "text": "ممتاز وابراهيم عامل رائع",
+   "text_translated": null,
+   "published_at": "2026-12-10T11:59:07.819Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJ7dQlfADtgRURVltPqlQdA5k",
+   "owner_reply": "حيّاك وبيّاك، ابراهيم أدى اللي عليه وبيفرح بهالكلمة، نورتنا 🩵",
+   "collected_at": "2026-12-11T01:31:33Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "تقييم ممتاز مع إشادة بالعامل إبراهيم",
+    "staff_mentions": [
+     {
+      "name": "ابراهيم",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2xOcVVHaEtRVWhIT0hGTFdWZDBPRVpuV21scFYxRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-riyadhalkhabra",
+   "brand": "رشف",
+   "branch_name": "رياض الخبراء - شارع محمد الخضير",
+   "city": "رياض الخبراء",
+   "stars": 5,
+   "text": "مالك افضل واحد محترم جداا",
+   "text_translated": null,
+   "published_at": "2026-12-10T09:56:16.724Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJHQ-vgIU5ghUR85KEhchZuJ8",
+   "owner_reply": "مرحبا، الاحترام اللي كتبته بيوصل للفريق ويفرحهم مره 🩵",
+   "collected_at": "2026-12-11T01:31:33Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "يصف مالك بأنه محترم جداً ويشيد به",
+    "staff_mentions": [
+     {
+      "name": "مالك",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2pocmRERlpiVGhMTXpSUVpUZzJRM1ozTlhKTFowRRAB",
+   "source": "apify",
+   "branch_id": "armeema-rass",
+   "brand": "ارميما",
+   "branch_name": "الرس - مجمع روسيل",
+   "city": "الرس",
+   "stars": 3,
+   "text": "جيد",
+   "text_translated": null,
+   "published_at": "2026-12-10T09:05:56.069Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%A2%D8%B1%D9%85%D9%8A%D9%85%D8%A7&query_place_id=ChIJsXj4-w_LgxURfsDL8l_g_3c",
+   "owner_reply": "حقك علينا إن التجربة ما كانت كاملة، ورأيك وصل لإدارة الفرع. نرحب بتفاصيلك على واتساب 0503579222 عشان نتابع مع الفرع 🧡",
+   "collected_at": "2026-12-11T01:31:33Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "تقييم عام: جيد",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": true
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT205bGFEaENVMUZQTkVRNFRYcDJMV3RZVmpGUVMyYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-shananah",
+   "brand": "رشف",
+   "branch_name": "الرس - شارع الشنانة",
+   "city": "الرس",
+   "stars": 5,
+   "text": "Best coffee thanks for sanjib for service",
+   "text_translated": "أفضل قهوة، شكرًا لسانجيب على الخدمة.",
+   "published_at": "2026-12-10T07:41:23.834Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20%D9%83%D8%A7%D9%81%D9%8A%D9%87&query_place_id=ChIJK0_hObDLgxUR1aGuGOiI7tc",
+   "owner_reply": "أفضل قهوة، والفضل في الخدمة يعود إلى سانجيب. سيسعده سماع ذلك، شكرًا لك 🩵",
+   "collected_at": "2026-12-11T01:31:33Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "taste",
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "يصف القهوة بالأفضل ويشكر سانجيب على الخدمة",
+    "staff_mentions": [
+     {
+      "name": "sanjib",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [
+     "coffee"
+    ],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
   {
    "id": "Ci9DQUlRQUNvZENodHljRjlvT2pKdWFuTnlOalJ5UlU4d2QxbGtjRUk1T0hwWldFRRAB",
    "source": "apify",
@@ -64,6 +262,40 @@
    "alerted": "skip"
   },
   {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2pBd1UwaGtTbXBaTlRad1owTnZVbmRGYUd4UGFFRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-shananah",
+   "brand": "رشف",
+   "branch_name": "الرس - شارع الشنانة",
+   "city": "الرس",
+   "stars": 5,
+   "text": "شكرا يا سانجيم ✌🏻",
+   "text_translated": null,
+   "published_at": "2026-12-10T05:28:58.811Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20%D9%83%D8%A7%D9%81%D9%8A%D9%87&query_place_id=ChIJK0_hObDLgxUR1aGuGOiI7tc",
+   "owner_reply": "هلا والله، سانجيب بيفرح بشكرك، دايم على البال 🩵",
+   "collected_at": "2026-12-11T01:31:33Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "يشكر سانجيم على تعامله",
+    "staff_mentions": [
+     {
+      "name": "سانجيم",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
    "id": "Ci9DQUlRQUNvZENodHljRjlvT25ac2FISkNURU5LYWpVM1dsZG1XazVvV1VJd2MxRRAB",
    "source": "apify",
    "branch_id": "rshaf-rass-shananah",
@@ -75,7 +307,7 @@
    "text_translated": null,
    "published_at": "2026-12-10T05:17:57.245Z",
    "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20%D9%83%D8%A7%D9%81%D9%8A%D9%87&query_place_id=ChIJK0_hObDLgxUR1aGuGOiI7tc",
-   "owner_reply": null,
+   "owner_reply": "هلا بك صالح، سان جيب يستاهل، وكلامك عن أخلاقه بيفرحه مره 🩵",
    "collected_at": "2026-12-10T07:19:04Z",
    "analysis": {
     "sentiment": "positive",
