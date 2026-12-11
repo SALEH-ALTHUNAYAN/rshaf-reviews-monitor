@@ -1,6 +1,38 @@
 {
- "updated_at": "2026-12-11T01:32:57Z",
+ "updated_at": "2026-12-11T08:51:16Z",
  "reviews": [
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2xkSFUxSlhaR3d3ZEhnM1kxTkRNREpLU3pkd09XYxAB",
+   "source": "apify",
+   "branch_id": "armeema-rass",
+   "brand": "ارميما",
+   "branch_name": "الرس - مجمع روسيل",
+   "city": "الرس",
+   "stars": 5,
+   "text": "لذيذة لذيذة بس صوص فيها زيادة ماشاءالله كريمين بس انا افضل يكون أخف لكن اللي يحب مغرقة صوص بتجوز له",
+   "text_translated": null,
+   "published_at": "2026-12-10T23:20:17.163Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%A2%D8%B1%D9%85%D9%8A%D9%85%D8%A7&query_place_id=ChIJsXj4-w_LgxURfsDL8l_g_3c",
+   "owner_reply": "يا أهلاً، تسلم على الذوق، وملاحظة الصوص وصلت للفرع وبنتابعها 🍔🧡",
+   "collected_at": "2026-12-11T08:50:25Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "taste",
+     "other"
+    ],
+    "negative_topics": [
+     "other"
+    ],
+    "severity": "low",
+    "summary": "طعم لذيذ، لكن كمية الصوص زائدة ويفضل العميل كمية أخف",
+    "staff_mentions": [],
+    "products": [],
+    "action": "إتاحة خيار الصوص الجانبي أو تحديد كمية الصوص حسب طلب العميل.",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
   {
    "id": "Ci9DQUlRQUNvZENodHljRjlvT2pCRFJHZFNlVEV4TFVwZmFHZG1jMXBHYUdWbFdIYxAB",
    "source": "apify",
