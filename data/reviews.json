@@ -1,6 +1,202 @@
 {
- "updated_at": "2026-12-11T08:51:16Z",
+ "updated_at": "2026-12-11T18:07:51Z",
  "reviews": [
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT21kM1ZFeElVRFZYVEhoWk1XbHFiVWhDYlRCcGFHYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-unayzah-kingabdulaziz",
+   "brand": "رشف",
+   "branch_name": "عنيزة - طريق الملك عبدالعزيز",
+   "city": "عنيزة",
+   "stars": 5,
+   "text": "إبراهيم موظف رائعععععع❤️",
+   "text_translated": null,
+   "published_at": "2026-12-11T16:34:06.998Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJ7dQlfADtgRURVltPqlQdA5k",
+   "owner_reply": "إبراهيم عند حسن ظنك يا فهد، وبنوصله اللي قلته، وأنت دايم على البال 🩵",
+   "collected_at": "2026-12-11T18:06:34Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "stars-only",
+    "attempts": 1,
+    "v": 2
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2xSVU55MUJUMWt3Tkc1NGRIVnZRalpyWTBKTGMzYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-unayzah-kingabdulaziz",
+   "brand": "رشف",
+   "branch_name": "عنيزة - طريق الملك عبدالعزيز",
+   "city": "عنيزة",
+   "stars": 1,
+   "text": "ابراهيم البارستا ممتاز مره وتعامله جميل",
+   "text_translated": null,
+   "published_at": "2026-12-11T15:58:25.618Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJ7dQlfADtgRURVltPqlQdA5k",
+   "owner_reply": "هلا والله فهد، ابراهيم ممتاز مره بشهادتك وبيوصله كلامك، وإذا فيه شي ما ضبط معك كلّمنا واتساب 0502041122 🩵",
+   "collected_at": "2026-12-11T18:06:34Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "إشادة بالبارستا إبراهيم وحسن تعامله رغم تقييم نجمة واحدة",
+    "staff_mentions": [
+     {
+      "name": "ابراهيم",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": true
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT20xWk9FYzJSR0pqZDI5UmMycEtWVTlEV0dGa1lXYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-unayzah-kingabdulaziz",
+   "brand": "رشف",
+   "branch_name": "عنيزة - طريق الملك عبدالعزيز",
+   "city": "عنيزة",
+   "stars": 5,
+   "text": "ابراهيم وبسسسس",
+   "text_translated": null,
+   "published_at": "2026-12-11T13:28:59.071Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJ7dQlfADtgRURVltPqlQdA5k",
+   "owner_reply": "حياكم الله، ابراهيم يستاهل كل خير، يومكم سعيد 🩵",
+   "collected_at": "2026-12-11T18:06:34Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "إشادة مختصرة بالموظف إبراهيم",
+    "staff_mentions": [
+     {
+      "name": "ابراهيم",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2t4RlYzRlNOa2w2ZDJ0eVFqSkdVbkpzTVd4ck5FRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-unayzah-kingabdulaziz",
+   "brand": "رشف",
+   "branch_name": "عنيزة - طريق الملك عبدالعزيز",
+   "city": "عنيزة",
+   "stars": 5,
+   "text": "فاخر جدا والشكر للأخ ابراهيم على حسن التعامل",
+   "text_translated": null,
+   "published_at": "2026-12-11T11:30:37.100Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJ7dQlfADtgRURVltPqlQdA5k",
+   "owner_reply": "هلا وغلا أحمد، إبراهيم بيفرح مره بذكرك لحسن تعامله، ننتظر زيارتك الجاية 🩵",
+   "collected_at": "2026-12-11T18:06:34Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "facility",
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "المكان فاخر وشكر للموظف إبراهيم على حسن التعامل",
+    "staff_mentions": [
+     {
+      "name": "ابراهيم",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT25wTmNWSndORmt6WVZkS1dIZFhUVmhoYUVrMVMxRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-shananah",
+   "brand": "رشف",
+   "branch_name": "الرس - شارع الشنانة",
+   "city": "الرس",
+   "stars": 5,
+   "text": "سانجبب ممتاز",
+   "text_translated": null,
+   "published_at": "2026-12-11T10:08:10.478Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20%D9%83%D8%A7%D9%81%D9%8A%D9%87&query_place_id=ChIJK0_hObDLgxUR1aGuGOiI7tc",
+   "owner_reply": "نورتنا، بنعلّم سانجيب إن شغله طلع ممتاز عندك 🩵",
+   "collected_at": "2026-12-11T18:06:34Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "تقييم إيجابي مختصر على المنتج",
+    "staff_mentions": [],
+    "products": [
+     "سانجبب"
+    ],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2xGSlUwOW5ZamczWkVGcFdWTllRelEwYjA5SFIyYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-buraydah-aliibnabitalib",
+   "brand": "رشف",
+   "branch_name": "بريدة - طريق علي بن أبي طالب",
+   "city": "بريدة",
+   "stars": 1,
+   "text": "اخذت تشيز مدريد ولما وصلت البيت اكتشفت انها بدون شوكولا والكيكة كانها بايته شوي كانت",
+   "text_translated": null,
+   "published_at": "2026-12-11T07:59:37.432Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJZ_1jIQBXfxUR7NZU6LCPplk",
+   "owner_reply": "حقك علينا، تشيز مدريد بدون شوكولا وكيكة مو طازجة شي ما نرضاه. الملاحظة وصلت لإدارة فرع بريدة، ونبي نعرف التفاصيل على واتساب 0502041122 مع وقت الطلب 🩵",
+   "collected_at": "2026-12-11T18:06:34Z",
+   "analysis": {
+    "sentiment": "negative",
+    "topics": [
+     "accuracy",
+     "taste"
+    ],
+    "negative_topics": [
+     "accuracy",
+     "taste"
+    ],
+    "severity": "medium",
+    "summary": "تشيز مدريد بدون شوكولاتة والكيكة بقوام قديم نوعاً ما",
+    "staff_mentions": [],
+    "products": [
+     "تشيز مدريد"
+    ],
+    "action": "مراجعة تحضير تشيز مدريد والتأكد من مطابقته للوصفة وطزاجة الكيكة في فرع بريدة",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": true
+  },
   {
    "id": "Ci9DQUlRQUNvZENodHljRjlvT2xkSFUxSlhaR3d3ZEhnM1kxTkRNREpLU3pkd09XYxAB",
    "source": "apify",
