@@ -1,6 +1,83 @@
 {
- "updated_at": "2026-12-12T09:30:36Z",
+ "updated_at": "2026-12-12T21:59:10Z",
  "reviews": [
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT25KQlZXazJMVFJDZFUxRVZ6RXhjbkIwYW5vd1dXYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-hazm",
+   "brand": "رشف",
+   "branch_name": "الرس - الحزم (شارع الجريف)",
+   "city": "الرس",
+   "stars": 5,
+   "text": "احلى عررررض تاخذونه من التطبيق مع كود خصم ٧ ريال يا بلاش 😻😻😻\nشكراً للموظفين محمد و رمضان 💙👍🏻",
+   "text_translated": null,
+   "published_at": "2026-12-12T15:20:17.466Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJM1scVFrLgxURrgNoyU5fHDk",
+   "owner_reply": "يا هلا ومرحبا، محمد ورمضان بيفرحون بهالشكر، تسلمون على الذوق 🩵",
+   "collected_at": "2026-12-12T21:58:25Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "price",
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "عرض خصم 7 ريال من التطبيق وشكر للموظفين محمد ورمضان",
+    "staff_mentions": [
+     {
+      "name": "محمد",
+      "sentiment": "positive"
+     },
+     {
+      "name": "رمضان",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2pKVGNqVkxNREI2TW1Ka1RuZGZUSEJsUjBJNVltYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-hazm",
+   "brand": "رشف",
+   "branch_name": "الرس - الحزم (شارع الجريف)",
+   "city": "الرس",
+   "stars": 5,
+   "text": "Excellent service, I thank Mohammed and Ramadan",
+   "text_translated": "خدمة ممتازة، أشكر محمد ورمضان.",
+   "published_at": "2026-12-12T14:35:46.581Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJM1scVFrLgxURrgNoyU5fHDk",
+   "owner_reply": "محمد ورمضان يستحقان ذلك، وسوف يسمعان ما قلته 🩵",
+   "collected_at": "2026-12-12T21:58:25Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "خدمة ممتازة وشكر للموظفين محمد ورمضان",
+    "staff_mentions": [
+     {
+      "name": "Mohammed",
+      "sentiment": "positive"
+     },
+     {
+      "name": "Ramadan",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
   {
    "id": "Ci9DQUlRQUNvZENodHljRjlvT2twV2VXZFZZa3B1ZEZobFlWaFdXVGQ2TmtsQ1ZVRRAB",
    "source": "apify",
@@ -13,7 +90,7 @@
    "text_translated": null,
    "published_at": "2026-12-12T08:51:07.348Z",
    "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJKx-2PtpZfxURLHd-NlnOqSA",
-   "owner_reply": null,
+   "owner_reply": "منوّر بزيارتك، عساها دايم عامرة 🩵",
    "collected_at": "2026-12-12T09:07:07Z",
    "analysis": {
     "sentiment": "positive",
