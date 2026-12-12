@@ -1,6 +1,302 @@
 {
- "updated_at": "2026-12-11T18:07:51Z",
+ "updated_at": "2026-12-12T09:08:17Z",
  "reviews": [
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2twV2VXZFZZa3B1ZEZobFlWaFdXVGQ2TmtsQ1ZVRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-buraydah-naziyah",
+   "brand": "رشف",
+   "branch_name": "بريدة - النازية (طريق الملك خالد)",
+   "city": "بريدة",
+   "stars": 5,
+   "text": "",
+   "text_translated": null,
+   "published_at": "2026-12-12T08:51:07.348Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJKx-2PtpZfxURLHd-NlnOqSA",
+   "owner_reply": null,
+   "collected_at": "2026-12-12T09:07:07Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "تقييم خماسي بدون نص",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2tsZldUaFBaVW8xWVRFd2FGZzFXWFJLUWkxV1YxRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-uyunaljawa",
+   "brand": "رشف",
+   "branch_name": "عيون الجواء - طريق الملك فهد",
+   "city": "عيون الجواء",
+   "stars": 5,
+   "text": "الموظف توفيل عسل",
+   "text_translated": null,
+   "published_at": "2026-12-12T05:27:22.098Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJuVnVa6CneBURXAxeZAEW-mk",
+   "owner_reply": "صباحك خير، توفيل عسل فعلاً وبيفرح لما يسمع هالكلام 🩵",
+   "collected_at": "2026-12-12T09:07:07Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "إشادة بالموظف توفيل عسل",
+    "staff_mentions": [
+     {
+      "name": "توفيل عسل",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT25Gb1VYZE1ZVkJ4YkRWQldUQXpTR3RPTUZwak9GRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-riyadhalkhabra",
+   "brand": "رشف",
+   "branch_name": "رياض الخبراء - شارع محمد الخضير",
+   "city": "رياض الخبراء",
+   "stars": 5,
+   "text": "العاملين في رشف شفت الليل  كلهم ممتازين",
+   "text_translated": null,
+   "published_at": "2026-12-11T21:47:32.066Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJHQ-vgIU5ghUR85KEhchZuJ8",
+   "owner_reply": "يا هلا ومرحبا، فريق شفت الليل بيعرفون إنهم كلهم ممتازين عندك 🩵",
+   "collected_at": "2026-12-12T09:07:07Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "إشادة بجميع العاملين في شفت الليل",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2xwTFlrRTFSelJNWm5jd1RFcHdjM2hCTlhkb01sRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-riyadhalkhabra",
+   "brand": "رشف",
+   "branch_name": "رياض الخبراء - شارع محمد الخضير",
+   "city": "رياض الخبراء",
+   "stars": 5,
+   "text": "الصراحه الكاشير تميم جدا تعامله ممتاز وسريع التحضير وللامانه الفلات وايت لذيذ",
+   "text_translated": null,
+   "published_at": "2026-12-11T21:25:20.197Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJHQ-vgIU5ghUR85KEhchZuJ8",
+   "owner_reply": "تميم يستاهل، والفلات وايت اللذيذ مع السرعة شي نفتخر فيه، بالعافية 🩵",
+   "collected_at": "2026-12-12T09:07:07Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff",
+     "speed",
+     "taste"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "إشادة بالكاشير تميم وسرعة التحضير وطعم الفلات وايت",
+    "staff_mentions": [
+     {
+      "name": "تميم",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [
+     "فلات وايت"
+    ],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT213eGMzVmpkVEpSUWxWUWNYQXhkSHBGTjNOTlluYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-riyadhalkhabra",
+   "brand": "رشف",
+   "branch_name": "رياض الخبراء - شارع محمد الخضير",
+   "city": "رياض الخبراء",
+   "stars": 5,
+   "text": "قهوة رشف غني عن التعريف ما يحتاج نتكلم عنه كثير\nوعندكم الكاشيير تميم اقبال منتازٍ جدا",
+   "text_translated": null,
+   "published_at": "2026-12-11T20:42:51.061Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJHQ-vgIU5ghUR85KEhchZuJ8",
+   "owner_reply": "أهلاً وسهلاً مجيد، تميم لقى من يقدّر شغله وبيوصله كلامك، والقهوة تنتظرك دايم 🩵",
+   "collected_at": "2026-12-12T09:07:07Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "taste",
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "إشادة بجودة القهوة وإقبال الكاشير تميم",
+    "staff_mentions": [
+     {
+      "name": "تميم",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [
+     "قهوة"
+    ],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2kxUVRFVlBWMk5xUmw5RVoxbElhREJ1VWpsamFrRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-unayzah-kingabdulaziz",
+   "brand": "رشف",
+   "branch_name": "عنيزة - طريق الملك عبدالعزيز",
+   "city": "عنيزة",
+   "stars": 5,
+   "text": "اشكر الاخ ابراهيم بنقلاديشي انسان جميل وراقي انصحك بقهوتهم محصولهم سلالات الاثيوبي جميله جدا خصوصا اذا كانت بارد",
+   "text_translated": null,
+   "published_at": "2026-12-11T20:16:57.948Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJ7dQlfADtgRURVltPqlQdA5k",
+   "owner_reply": "يا مرحبا، توصيتك بالإثيوبي البارد وصلتنا، وابراهيم بيوصله كلامك عنه، بالخدمة دايم 🩵",
+   "collected_at": "2026-12-12T09:07:07Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff",
+     "taste"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "إشادة بالموظف إبراهيم وبجودة القهوة الإثيوبية",
+    "staff_mentions": [
+     {
+      "name": "ابراهيم",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [
+     "إثيوبي"
+    ],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT21KU2JXdzBXbTkyTkZGb2J6WndVemRwVFZGdGVGRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-unayzah-kingabdulaziz",
+   "brand": "رشف",
+   "branch_name": "عنيزة - طريق الملك عبدالعزيز",
+   "city": "عنيزة",
+   "stars": 5,
+   "text": "Ibrahim 100/100",
+   "text_translated": "إبراهيم ١٠٠/١٠٠",
+   "published_at": "2026-12-11T19:20:05.685Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJ7dQlfADtgRURVltPqlQdA5k",
+   "owner_reply": "يستحق إبراهيم العلامة الكاملة، وسيسعده سماع ذلك. شكرًا صالح 🩵",
+   "collected_at": "2026-12-12T09:07:07Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "stars-only",
+    "attempts": 1,
+    "v": 2
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT201dk16WkRRMEpaV0RaUVVqZDNNelJVYTNSZlgwRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-unayzah-kingabdulaziz",
+   "brand": "رشف",
+   "branch_name": "عنيزة - طريق الملك عبدالعزيز",
+   "city": "عنيزة",
+   "stars": 5,
+   "text": "اخذت قهوة اليوم بارد اثيوبي حلوة الصراحة\nواخذت حلا فوتشيني سينابون ممتاز والموظف ابراهيم يا زين اخلاقه",
+   "text_translated": null,
+   "published_at": "2026-12-11T18:07:16.252Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJ7dQlfADtgRURVltPqlQdA5k",
+   "owner_reply": "إبراهيم أخلاقه زينة فعلاً وبنعلمه بكلامك، والفوتشيني سينابون ممتاز بشهادتك 🩵",
+   "collected_at": "2026-12-12T09:07:07Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "taste",
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "إشادة بالقهوة الإثيوبية والسينابون والموظف إبراهيم",
+    "staff_mentions": [
+     {
+      "name": "ابراهيم",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [
+     "قهوة اليوم بارد إثيوبي",
+     "فوتشيني سينابون"
+    ],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT201alozVldRWG90U2w5b1pUVm9jbFpaTjFKaldWRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-riyadhalkhabra",
+   "brand": "رشف",
+   "branch_name": "رياض الخبراء - شارع محمد الخضير",
+   "city": "رياض الخبراء",
+   "stars": 5,
+   "text": "",
+   "text_translated": null,
+   "published_at": "2026-12-11T16:36:02.285Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJHQ-vgIU5ghUR85KEhchZuJ8",
+   "owner_reply": "بالعافية دايم، ومنوّرين 🩵",
+   "collected_at": "2026-12-12T09:07:07Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "تقييم خماسي النجوم بدون نص",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
   {
    "id": "Ci9DQUlRQUNvZENodHljRjlvT21kM1ZFeElVRFZYVEhoWk1XbHFiVWhDYlRCcGFHYxAB",
    "source": "apify",
@@ -17,16 +313,21 @@
    "collected_at": "2026-12-11T18:06:34Z",
    "analysis": {
     "sentiment": "positive",
-    "topics": [],
+    "topics": [
+     "staff"
+    ],
     "negative_topics": [],
     "severity": "none",
-    "summary": "",
-    "staff_mentions": [],
+    "summary": "إشادة بأداء الموظف إبراهيم",
+    "staff_mentions": [
+     {
+      "name": "إبراهيم",
+      "sentiment": "positive"
+     }
+    ],
     "products": [],
     "action": "",
-    "model": "stars-only",
-    "attempts": 1,
-    "v": 2
+    "model": "claude-haiku-5-5"
    },
    "alerted": "skip"
   },
