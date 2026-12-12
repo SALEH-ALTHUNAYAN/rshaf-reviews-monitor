@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T09:08:17Z",
+ "updated_at": "2026-12-12T09:30:36Z",
  "reviews": [
   {
    "id": "Ci9DQUlRQUNvZENodHljRjlvT2twV2VXZFZZa3B1ZEZobFlWaFdXVGQ2TmtsQ1ZVRRAB",
@@ -219,16 +219,21 @@
    "collected_at": "2026-12-12T09:07:07Z",
    "analysis": {
     "sentiment": "positive",
-    "topics": [],
+    "topics": [
+     "staff"
+    ],
     "negative_topics": [],
     "severity": "none",
-    "summary": "",
-    "staff_mentions": [],
+    "summary": "إشادة بالموظف Ibrahim وتقييم كامل 100/100",
+    "staff_mentions": [
+     {
+      "name": "Ibrahim",
+      "sentiment": "positive"
+     }
+    ],
     "products": [],
     "action": "",
-    "model": "stars-only",
-    "attempts": 1,
-    "v": 2
+    "model": "claude-haiku-5-5"
    },
    "alerted": "skip"
   },
