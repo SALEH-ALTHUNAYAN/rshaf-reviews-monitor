@@ -1,6 +1,91 @@
 {
- "updated_at": "2026-12-13T02:00:26Z",
+ "updated_at": "2026-12-13T07:18:17Z",
  "reviews": [
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT21sQlIwSnpkM2hSVFdkSFdYQkJZelJJU25vek1VRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-uyunaljawa",
+   "brand": "رشف",
+   "branch_name": "عيون الجواء - طريق الملك فهد",
+   "city": "عيون الجواء",
+   "stars": 5,
+   "text": "نفر كويس خدمه كويسه",
+   "text_translated": null,
+   "published_at": "2026-12-13T04:31:24.007Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJuVnVa6CneBURXAxeZAEW-mk",
+   "owner_reply": "دام الخدمة كويسة معك فهذا اللي نبيه، ورأيك بيوصل للفريق، تسلم 🩵",
+   "collected_at": "2026-12-13T07:17:09Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "العميل راضٍ عن جودة الخدمة",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2xSSWMwMWhZemxCVjA4eVZUUmFaV1J5TW5wSmIxRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-uyunaljawa",
+   "brand": "رشف",
+   "branch_name": "عيون الجواء - طريق الملك فهد",
+   "city": "عيون الجواء",
+   "stars": 5,
+   "text": "",
+   "text_translated": null,
+   "published_at": "2026-12-13T04:25:28.074Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJuVnVa6CneBURXAxeZAEW-mk",
+   "owner_reply": "مساء الخير، نورتونا وحيّاكم دايم 🩵",
+   "collected_at": "2026-12-13T07:17:09Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "تقييم بخمس نجوم دون تعليق",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2xRd1RWcHhlRkl6ZUZsaE5HMWhha0p4TTFWNmJWRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-uyunaljawa",
+   "brand": "رشف",
+   "branch_name": "عيون الجواء - طريق الملك فهد",
+   "city": "عيون الجواء",
+   "stars": 5,
+   "text": "الطاقم مهذب ومحترف",
+   "text_translated": null,
+   "published_at": "2026-12-13T03:44:39.868Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJuVnVa6CneBURXAxeZAEW-mk",
+   "owner_reply": "الذوق والاحتراف هو اللي نبيه من الفريق، وهالكلام بيوصلهم 🩵",
+   "collected_at": "2026-12-13T07:17:09Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "طاقم مهذب ومحترف حسب العميل",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
   {
    "id": "Ci9DQUlRQUNvZENodHljRjlvT21wMmIzZE9jVGxhWm5SM0xUQlFTWGRJY1ZGQmFuYxAB",
    "source": "apify",
@@ -29,6 +114,33 @@
       "sentiment": "positive"
      }
     ],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT25WRWVXVlJlbTVsWnpaTVVrVkZabmRsVDJaQmVGRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-unayzah-kingabdulaziz",
+   "brand": "رشف",
+   "branch_name": "عنيزة - طريق الملك عبدالعزيز",
+   "city": "عنيزة",
+   "stars": 5,
+   "text": "",
+   "text_translated": null,
+   "published_at": "2026-12-13T00:25:44.596Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJ7dQlfADtgRURVltPqlQdA5k",
+   "owner_reply": "الله يحييك، تشرفنا بزيارتك 🩵",
+   "collected_at": "2026-12-13T07:17:09Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "تقييم بخمس نجوم دون تعليق",
+    "staff_mentions": [],
     "products": [],
     "action": "",
     "model": "claude-haiku-5-5"
