@@ -1,6 +1,190 @@
 {
- "updated_at": "2026-12-13T15:57:46Z",
+ "updated_at": "2026-12-14T06:25:53Z",
  "reviews": [
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT21WR1oxRm5jRVIyZDJ4aloxTXdlRVJpVFd0bmJIYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-badaie",
+   "brand": "رشف",
+   "branch_name": "البدائع - طريق الملك فيصل",
+   "city": "البدائع",
+   "stars": 5,
+   "text": "شكرا لي الموضف عبد ألملك اسلوب نضافه يستاهل اكثر من خمسه نجوم",
+   "text_translated": null,
+   "published_at": "2026-12-14T05:31:13.861Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJq88hLsYnghURAWx69ipkKoo",
+   "owner_reply": "عبدالملك يستاهل وأكثر، والنظافة والأسلوب هم الأساس عندنا، يعطيك العافية 🩵",
+   "collected_at": "2026-12-14T06:24:49Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff",
+     "hygiene"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "إشادة بالموظف عبد ألملك وأسلوب النظافة",
+    "staff_mentions": [
+     {
+      "name": "عبد ألملك",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2tob05uTmxZbWhmWjNNeVVISmpWbVkzVnpoUlZsRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-buraydah-naziyah",
+   "brand": "رشف",
+   "branch_name": "بريدة - النازية (طريق الملك خالد)",
+   "city": "بريدة",
+   "stars": 5,
+   "text": "",
+   "text_translated": null,
+   "published_at": "2026-12-14T01:58:17.718Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJKx-2PtpZfxURLHd-NlnOqSA",
+   "owner_reply": "وجودك في الفرع فرّحنا مره 🩵",
+   "collected_at": "2026-12-14T06:24:49Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "تقييم 5 نجوم بدون تعليق",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2xsWk0xVlRWM1ZHYmxsbGRGTk5OekZ2TUhsZlUxRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-riyadhalkhabra",
+   "brand": "رشف",
+   "branch_name": "رياض الخبراء - شارع محمد الخضير",
+   "city": "رياض الخبراء",
+   "stars": 4,
+   "text": "",
+   "text_translated": null,
+   "published_at": "2026-12-13T21:57:50.091Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJHQ-vgIU5ghUR85KEhchZuJ8",
+   "owner_reply": "حياكم الله، ننتظر زيارتكم الجاية 🩵",
+   "collected_at": "2026-12-14T06:24:49Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "تقييم 4 نجوم بدون تعليق",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2xoaVZVZGFjRGhpYzB4d2NuRk5Oalo2VEcxVmFuYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-unayzah-zamil",
+   "brand": "رشف",
+   "branch_name": "عنيزة - طريق زامل السليم",
+   "city": "عنيزة",
+   "stars": 5,
+   "text": "",
+   "text_translated": null,
+   "published_at": "2026-12-13T19:53:09.250Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJa3D0Y1XtgRURx9pBCpvbLyo",
+   "owner_reply": "أهلاً لين، تسلمين، يومك سعيد 🩵",
+   "collected_at": "2026-12-14T06:24:49Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "تقييم 5 نجوم بدون تعليق",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2taRmRIZHVNREIyUldkMVUyZE5WMmxTWTBSZldVRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-hazm",
+   "brand": "رشف",
+   "branch_name": "الرس - الحزم (شارع الجريف)",
+   "city": "الرس",
+   "stars": 5,
+   "text": "Great matcha and lovely service! Mohammed and Ramadan made the experience even better with their kindness and welcoming attitude. Definitely coming back!",
+   "text_translated": "ماتشا رائعة وخدمة ممتازة! لقد جعل محمد ورمضان التجربة أفضل بكثير بكرمهما وحسن استقبالهما. سأعود بالتأكيد!",
+   "published_at": "2026-12-13T19:18:20.291Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJM1scVFrLgxURrgNoyU5fHDk",
+   "owner_reply": "الماتشا الرائعة تستحق زيارة أخرى، وسنكون بانتظاركم. سيستمتع محمد ورمضان بقراءة هذا بالتأكيد 🩵",
+   "collected_at": "2026-12-14T06:24:49Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "taste",
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "إشادة بالماتشا ولطف الموظفين محمد ورمضان",
+    "staff_mentions": [
+     {
+      "name": "Mohammed",
+      "sentiment": "positive"
+     },
+     {
+      "name": "Ramadan",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [
+     "Matcha"
+    ],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT20xMGRHNUtSVlZtYVZSR1QzZHVVRE00VFcxS1JGRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-riyadhalkhabra",
+   "brand": "رشف",
+   "branch_name": "رياض الخبراء - شارع محمد الخضير",
+   "city": "رياض الخبراء",
+   "stars": 3,
+   "text": "",
+   "text_translated": null,
+   "published_at": "2026-12-13T17:11:21.598Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJHQ-vgIU5ghUR85KEhchZuJ8",
+   "owner_reply": "نبي نعرف وش اللي ما ضبط معك في الزيارة عشان نحسّنه، كلّمنا واتساب 0502041122 🩵",
+   "collected_at": "2026-12-14T06:24:49Z",
+   "analysis": {
+    "sentiment": "neutral",
+    "topics": [],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "تقييم 3 نجوم بدون تعليق",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": true
+  },
   {
    "id": "Ci9DQUlRQUNvZENodHljRjlvT25wWlEyOXdhV2RSY1VKNGNFeFdTSGxpWVdoVVpYYxAB",
    "source": "apify",
