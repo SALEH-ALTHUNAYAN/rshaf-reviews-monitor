@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14T06:25:53Z",
+ "updated_at": "2026-12-14T07:22:14Z",
  "reviews": [
   {
    "id": "Ci9DQUlRQUNvZENodHljRjlvT21WR1oxRm5jRVIyZDJ4aloxTXdlRVJpVFd0bmJIYxAB",
@@ -27,6 +27,40 @@
     "staff_mentions": [
      {
       "name": "عبد ألملك",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT25sM05WSkhWWFJaUmtkSk5rVTNkbWhvWWxsVmJHYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-badaie",
+   "brand": "رشف",
+   "branch_name": "البدائع - طريق الملك فيصل",
+   "city": "البدائع",
+   "stars": 5,
+   "text": "عبد الملك شاب محترم و خدمة ممتاذة\nشكرا",
+   "text_translated": null,
+   "published_at": "2026-12-14T05:17:24.226Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJq88hLsYnghURAWx69ipkKoo",
+   "owner_reply": "يا مرحبا، عبد الملك أدى اللي عليه وزيادة، ومحترم وخدمته ممتازة بشهادة ضيوفنا 🩵",
+   "collected_at": "2026-12-14T07:21:18Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "إشادة بأدب الموظف عبد الملك وجودة خدمته",
+    "staff_mentions": [
+     {
+      "name": "عبد الملك",
       "sentiment": "positive"
      }
     ],
