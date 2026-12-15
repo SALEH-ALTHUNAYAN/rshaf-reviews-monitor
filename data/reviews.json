@@ -1,6 +1,196 @@
 {
- "updated_at": "2026-12-15T05:02:59Z",
+ "updated_at": "2026-12-15T13:42:05Z",
  "reviews": [
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT25JelgzcGtUMGN0TlZORVNuYzVabWgwVDNVMWJWRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-hazm",
+   "brand": "رشف",
+   "branch_name": "الرس - الحزم (شارع الجريف)",
+   "city": "الرس",
+   "stars": 5,
+   "text": "الموظف رمضان ما شاء الله خلوق وخدمته رائعة",
+   "text_translated": null,
+   "published_at": "2026-12-15T13:25:39.523Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJM1scVFrLgxURrgNoyU5fHDk",
+   "owner_reply": "رمضان بيفرح لما يقرا هالشهادة، الخلق والخدمة هم اللي نشتغل عليهم دايم 🩵",
+   "collected_at": "2026-12-15T13:40:24Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "إشادة بأخلاق الموظف رمضان وحسن خدمته",
+    "staff_mentions": [
+     {
+      "name": "رمضان",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2sxdU0yZHhWbHB2TVRaNlZXVkNXbmhqUkZCMFRHYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-buraydah-aliibnabitalib",
+   "brand": "رشف",
+   "branch_name": "بريدة - طريق علي بن أبي طالب",
+   "city": "بريدة",
+   "stars": 5,
+   "text": "اشكر عمار على حسن التعامل",
+   "text_translated": null,
+   "published_at": "2026-12-15T13:05:17.925Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJZ_1jIQBXfxUR7NZU6LCPplk",
+   "owner_reply": "بنعلّم عمار بشكرك، وحسن التعامل أساس عندنا مع كل ضيف 🩵",
+   "collected_at": "2026-12-15T13:40:24Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "شكر للموظف عمار على حسن التعامل",
+    "staff_mentions": [
+     {
+      "name": "عمار",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2pVeVlUSldhMDl3V0V4M2VXMDJTWE0wYXpCbldXYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-buraydah-aliibnabitalib",
+   "brand": "رشف",
+   "branch_name": "بريدة - طريق علي بن أبي طالب",
+   "city": "بريدة",
+   "stars": 4,
+   "text": "االتقييم للعامل عمر النيبالي اخلاق وابتسامه 10/10",
+   "text_translated": null,
+   "published_at": "2026-12-15T12:09:18.744Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJZ_1jIQBXfxUR7NZU6LCPplk",
+   "owner_reply": null,
+   "collected_at": "2026-12-15T13:40:24Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "إشادة بأخلاق وابتسامة الموظف عمر النيبالي",
+    "staff_mentions": [
+     {
+      "name": "عمر النيبالي",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2xkTGNHOU1ORXgzTTBsaVgyNW1aMGRIWW5kcFFsRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-buraydah-aliibnabitalib",
+   "brand": "رشف",
+   "branch_name": "بريدة - طريق علي بن أبي طالب",
+   "city": "بريدة",
+   "stars": 5,
+   "text": "عمار عامل محترم جدا.",
+   "text_translated": null,
+   "published_at": "2026-12-15T11:22:18.250Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJZ_1jIQBXfxUR7NZU6LCPplk",
+   "owner_reply": null,
+   "collected_at": "2026-12-15T13:40:24Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "إشادة باحترام العامل عمار",
+    "staff_mentions": [
+     {
+      "name": "عمار",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT210bFJtUkxURzFsYkV0TVZFeHpWM3ByU2xOVldYYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-shananah",
+   "brand": "رشف",
+   "branch_name": "الرس - شارع الشنانة",
+   "city": "الرس",
+   "stars": 5,
+   "text": "",
+   "text_translated": null,
+   "published_at": "2026-12-15T10:41:42.374Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20%D9%83%D8%A7%D9%81%D9%8A%D9%87&query_place_id=ChIJK0_hObDLgxUR1aGuGOiI7tc",
+   "owner_reply": "نورتونا، وبالعافية دايم 🩵",
+   "collected_at": "2026-12-15T13:40:24Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "تقييم بخمس نجوم دون نص",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT25FMmJHcEphbXRYTXpsMVVIWmhkMmx0YjFaUGMwRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-uyunaljawa",
+   "brand": "رشف",
+   "branch_name": "عيون الجواء - طريق الملك فهد",
+   "city": "عيون الجواء",
+   "stars": 5,
+   "text": "ممتاز جدا",
+   "text_translated": null,
+   "published_at": "2026-12-15T08:12:27.679Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJuVnVa6CneBURXAxeZAEW-mk",
+   "owner_reply": "تشرفنا بزيارتك، وهالكلمة تفرحنا مره 🩵",
+   "collected_at": "2026-12-15T13:40:24Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "إشادة عامة بالتجربة دون تفاصيل",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
   {
    "id": "Ci9DQUlRQUNvZENodHljRjlvT25aTldFOXJjams0VEZoalQwbzFPRFl6UjJSdFEyYxAB",
    "source": "apify",
@@ -27,6 +217,41 @@
     "model": "claude-haiku-5-5"
    },
    "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT25KdmR6Wm9WMXBCZDNOWWNrNWZXbXQyTTFGZlUzYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-shananah",
+   "brand": "رشف",
+   "branch_name": "الرس - شارع الشنانة",
+   "city": "الرس",
+   "stars": 5,
+   "text": "جيت الدرايف ثرو فرع الروضة الخدمة ممتازه كان الموظف صنجي 👍🏻 👍🏻💗",
+   "text_translated": null,
+   "published_at": "2026-12-15T03:52:41.663Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20%D9%83%D8%A7%D9%81%D9%8A%D9%87&query_place_id=ChIJK0_hObDLgxUR1aGuGOiI7tc",
+   "owner_reply": "هلا وغلا، صنجي يستاهل، والخدمة الممتازة بالدرايف ثرو هي اللي نبيها دايم، تشرفنا بزيارتك 🩵",
+   "collected_at": "2026-11-08T08:57:36Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "إشادة بخدمة الدرايف ثرو والموظف صنجي",
+    "staff_mentions": [
+     {
+      "name": "صنجي",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip",
+   "edited": true
   },
   {
    "id": "Ci9DQUlRQUNvZENodHljRjlvT2tsdFFta3pkWGQzTkZsNE1tMU1VM05GYWs4MGMzYxAB",
@@ -18467,36 +18692,6 @@
     "negative_topics": [],
     "severity": "none",
     "summary": "تقييم 5 نجوم بدون تعليق نصي",
-    "staff_mentions": [],
-    "products": [],
-    "action": "",
-    "model": "claude-haiku-5-5"
-   },
-   "alerted": "skip"
-  },
-  {
-   "id": "Ci9DQUlRQUNvZENodHljRjlvT25KdmR6Wm9WMXBCZDNOWWNrNWZXbXQyTTFGZlUzYxAB",
-   "source": "apify",
-   "branch_id": "rshaf-rass-shananah",
-   "brand": "رشف",
-   "branch_name": "الرس - شارع الشنانة",
-   "city": "الرس",
-   "stars": 5,
-   "text": "طلبت من التطبيق وصلني بسرعة والسائق ممتاز 👍🏻💗",
-   "text_translated": null,
-   "published_at": "2026-11-08T07:01:23.025Z",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20%D9%83%D8%A7%D9%81%D9%8A%D9%87&query_place_id=ChIJK0_hObDLgxUR1aGuGOiI7tc",
-   "owner_reply": "سعيدين بتقييمك ومشاركتك لنا رأيك ونتمنى دائما ان نكون عند حسن ظنك ونأمل ان تكون من عملائنا المميزين 🩵🩵",
-   "collected_at": "2026-11-08T08:57:36Z",
-   "analysis": {
-    "sentiment": "positive",
-    "topics": [
-     "speed",
-     "staff"
-    ],
-    "negative_topics": [],
-    "severity": "none",
-    "summary": "طلب عبر التطبيق وصل بسرعة مع إشادة بالسائق",
     "staff_mentions": [],
     "products": [],
     "action": "",
