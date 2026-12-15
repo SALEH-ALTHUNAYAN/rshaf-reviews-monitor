@@ -1,6 +1,332 @@
 {
- "updated_at": "2026-12-14T07:22:14Z",
+ "updated_at": "2026-12-15T05:02:59Z",
  "reviews": [
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT25aTldFOXJjams0VEZoalQwbzFPRFl6UjJSdFEyYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-bukayriyah",
+   "brand": "رشف",
+   "branch_name": "البكيرية - طريق الملك عبدالعزيز",
+   "city": "البكيرية",
+   "stars": 5,
+   "text": "",
+   "text_translated": null,
+   "published_at": "2026-12-15T04:16:22.759Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJQxBHFQAZghURcfhIamLDdPM",
+   "owner_reply": "حيّا الله زيارتك وبيّاها 🩵",
+   "collected_at": "2026-12-15T05:01:49Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "تقييم خماسي النجوم بدون نص",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2tsdFFta3pkWGQzTkZsNE1tMU1VM05GYWs4MGMzYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-riyadhalkhabra",
+   "brand": "رشف",
+   "branch_name": "رياض الخبراء - شارع محمد الخضير",
+   "city": "رياض الخبراء",
+   "stars": 5,
+   "text": "",
+   "text_translated": null,
+   "published_at": "2026-12-14T22:13:29.832Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJHQ-vgIU5ghUR85KEhchZuJ8",
+   "owner_reply": "يا أهلاً، عساها دايم عامرة 🩵",
+   "collected_at": "2026-12-15T05:01:49Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "تقييم خماسي النجوم بدون نص",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2pBNGExZHdRV1p1UWpFeFVuVjFkSEIzTUhGa2MyYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-hazm",
+   "brand": "رشف",
+   "branch_name": "الرس - الحزم (شارع الجريف)",
+   "city": "الرس",
+   "stars": 5,
+   "text": "جربت الهوت شوكلت مره لذيذ 😋\nتجربه جميله والخدمه كانت ممتازه أشكر الموظفين محمد و رمضان على حسن التعامل وسرعه الخدمه\nالتعامل جدا راقي .",
+   "text_translated": null,
+   "published_at": "2026-12-14T21:27:59.764Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJM1scVFrLgxURrgNoyU5fHDk",
+   "owner_reply": "الهوت شوكلت لذيذ مره فعلاً، ومحمد ورمضان بيوصلهم رأيك في التعامل والسرعة 🩵",
+   "collected_at": "2026-12-15T05:01:49Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "taste",
+     "staff",
+     "speed"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "يمدح الهوت شوكلت وسرعة الخدمة وتعامل الموظفين",
+    "staff_mentions": [
+     {
+      "name": "محمد",
+      "sentiment": "positive"
+     },
+     {
+      "name": "رمضان",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [
+     "هوت شوكلت"
+    ],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT25OWFkxWkJMVlo0T1hkblJYYzBZMFpRTUhwTldFRRAB",
+   "source": "apify",
+   "branch_id": "armeema-rass",
+   "brand": "ارميما",
+   "branch_name": "الرس - مجمع روسيل",
+   "city": "الرس",
+   "stars": 5,
+   "text": "",
+   "text_translated": null,
+   "published_at": "2026-12-14T21:17:22.813Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%A2%D8%B1%D9%85%D9%8A%D9%85%D8%A7&query_place_id=ChIJsXj4-w_LgxURfsDL8l_g_3c",
+   "owner_reply": "الزيارة نوّرت الفرع، بالعافية 🍔🧡",
+   "collected_at": "2026-12-15T05:01:49Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "تقييم خماسي النجوم بدون نص",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2xaTldXVndhbE5IT1dOek0ya3RhMjlhVkZnMVpFRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-buraydah-naziyah",
+   "brand": "رشف",
+   "branch_name": "بريدة - النازية (طريق الملك خالد)",
+   "city": "بريدة",
+   "stars": 5,
+   "text": "جوده ثابته",
+   "text_translated": null,
+   "published_at": "2026-12-14T20:24:28.608Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJKx-2PtpZfxURLHd-NlnOqSA",
+   "owner_reply": "ثبات الجودة هو اللي نشتغل عليه كل يوم، دايم على البال 🩵",
+   "collected_at": "2026-12-15T05:01:49Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "taste"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "يشيد بثبات جودة المنتجات",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2xSNlgyTXpUSGR4VUhveFFUZHpjWFZaWkZobGVVRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-riyadhalkhabra",
+   "brand": "رشف",
+   "branch_name": "رياض الخبراء - شارع محمد الخضير",
+   "city": "رياض الخبراء",
+   "stars": 5,
+   "text": "افضل موظفين تميم و شهاب التعامل و سرعة تنفيذ الطلب",
+   "text_translated": null,
+   "published_at": "2026-12-14T17:56:55.753Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJHQ-vgIU5ghUR85KEhchZuJ8",
+   "owner_reply": "تميم وشهاب بيفرحون بهالكلام، والتعامل والسرعة أهم شي عندنا. ننتظر زيارتك الجاية 🩵",
+   "collected_at": "2026-12-15T05:01:49Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff",
+     "speed"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "يمدح الموظفين وسرعة تنفيذ الطلب",
+    "staff_mentions": [
+     {
+      "name": "تميم",
+      "sentiment": "positive"
+     },
+     {
+      "name": "شهاب",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2w5R1NHMTBNSGhuTTBWc2VIbHVaR2RzVjFORFoyYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-unayzah-kingabdulaziz",
+   "brand": "رشف",
+   "branch_name": "عنيزة - طريق الملك عبدالعزيز",
+   "city": "عنيزة",
+   "stars": 5,
+   "text": "‏أفضل خدمة واحسن قهوة غير كذا لا تدور إلا عند رشف",
+   "text_translated": null,
+   "published_at": "2026-12-14T13:38:07.628Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJ7dQlfADtgRURVltPqlQdA5k",
+   "owner_reply": "حيّاك وبيّاك، القهوة والخدمة عجبوك وهذا أحلى ما نسمع، ننتظر زيارتك الجاية 🩵",
+   "collected_at": "2026-12-15T05:01:49Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "taste",
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "يمدح الخدمة وجودة القهوة ويفضّل المقهى",
+    "staff_mentions": [],
+    "products": [
+     "قهوة"
+    ],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2xCRFYzcDVlbmMzVlhSbVRISnlaRTQxZEdGZmNrRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-badaie",
+   "brand": "رشف",
+   "branch_name": "البدائع - طريق الملك فيصل",
+   "city": "البدائع",
+   "stars": 1,
+   "text": "اسوء قهوه ذقته بحياتي",
+   "text_translated": null,
+   "published_at": "2026-12-14T12:00:32.460Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJq88hLsYnghURAWx69ipkKoo",
+   "owner_reply": "حقك علينا، القهوة ما عجبتك وهذا يهمنا. ملاحظتك وصلت لإدارة الفرع، راسلنا واتساب 0502041122 مع وقت الزيارة عشان نتابعها 🩵",
+   "collected_at": "2026-12-15T05:01:49Z",
+   "analysis": {
+    "sentiment": "negative",
+    "topics": [
+     "taste"
+    ],
+    "negative_topics": [
+     "taste"
+    ],
+    "severity": "medium",
+    "summary": "يصف القهوة بأنها الأسوأ التي تذوقها",
+    "staff_mentions": [],
+    "products": [
+     "قهوة"
+    ],
+    "action": "مراجعة طريقة تحضير القهوة مع باريستا فرع البدائع وإجراء تذوق للتأكد من الجودة.",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": true
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2t4d1RERkNhV016UVRoR1RVVXdNakIwU0dNM2JGRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-unayzah-kingabdulaziz",
+   "brand": "رشف",
+   "branch_name": "عنيزة - طريق الملك عبدالعزيز",
+   "city": "عنيزة",
+   "stars": 5,
+   "text": "ابراهيممم اليوم مزبطنااااا ❤️❤️❤️",
+   "text_translated": null,
+   "published_at": "2026-12-14T11:50:01.123Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJ7dQlfADtgRURVltPqlQdA5k",
+   "owner_reply": "إبراهيم مزبّطك اليوم؟ هذا اللي نبيه منه، وكلامك بيوصله 🩵",
+   "collected_at": "2026-12-15T05:01:49Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "تقييم إيجابي جداً مع تحية للموظف ابراهيم",
+    "staff_mentions": [
+     {
+      "name": "ابراهيممم",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2tRMlZrVXRWbkJCWmxkTVVETTRieTFDUVdGbVgwRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-badaie",
+   "brand": "رشف",
+   "branch_name": "البدائع - طريق الملك فيصل",
+   "city": "البدائع",
+   "stars": 5,
+   "text": "Abdul Malek good service morning time Espresso 💯",
+   "text_translated": "عبد الملك، خدمة ممتازة، قهوة إسبريسو رائعة في الصباح 💯",
+   "published_at": "2026-12-14T09:20:03.030Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJq88hLsYnghURAWx69ipkKoo",
+   "owner_reply": "يستحق عبد الملك ذلك، وقهوة الإسبريسو الصباحية بانتظارك في المرة القادمة 🩵",
+   "collected_at": "2026-12-15T05:01:49Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "خدمة جيدة من عبدالملك وإعجاب بقهوة الإسبريسو صباحاً",
+    "staff_mentions": [
+     {
+      "name": "Abdul Malek",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [
+     "Espresso"
+    ],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
   {
    "id": "Ci9DQUlRQUNvZENodHljRjlvT21WR1oxRm5jRVIyZDJ4aloxTXdlRVJpVFd0bmJIYxAB",
    "source": "apify",
