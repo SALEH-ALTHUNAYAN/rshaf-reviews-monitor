@@ -1,6 +1,162 @@
 {
- "updated_at": "2026-12-15T13:42:05Z",
+ "updated_at": "2026-12-16T02:17:37Z",
  "reviews": [
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT25JemRraHRhMk13Y0VoVVRWSllTbmhNTVdORFNHYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-riyadhalkhabra",
+   "brand": "رشف",
+   "branch_name": "رياض الخبراء - شارع محمد الخضير",
+   "city": "رياض الخبراء",
+   "stars": 5,
+   "text": "",
+   "text_translated": null,
+   "published_at": "2026-12-15T22:25:33.791Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJHQ-vgIU5ghUR85KEhchZuJ8",
+   "owner_reply": "تسلم، منوّر بزيارتك 🩵",
+   "collected_at": "2026-12-16T02:16:36Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "تقييم 5 نجوم بدون نص",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2twclJteGZhVzFuZGxBNE1GODJVVFZ2UlV0UFRsRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-hazm",
+   "brand": "رشف",
+   "branch_name": "الرس - الحزم (شارع الجريف)",
+   "city": "الرس",
+   "stars": 5,
+   "text": "Ramadhan & mohamed 👍🏼",
+   "text_translated": null,
+   "published_at": "2026-12-15T16:28:00.807Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJM1scVFrLgxURrgNoyU5fHDk",
+   "owner_reply": "رمضان ومحمد يستحقان هذه الموافقة، شكرًا لزيارتكم 🩵",
+   "collected_at": "2026-12-16T02:16:36Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "إشادة بالموظفين Ramadhan وmohamed مع إعجاب",
+    "staff_mentions": [
+     {
+      "name": "Ramadhan",
+      "sentiment": "positive"
+     },
+     {
+      "name": "mohamed",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT25KT1V6ZG5UbWhOT1hCRllqRldkVTlVUkdKTk5XYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-hazm",
+   "brand": "رشف",
+   "branch_name": "الرس - الحزم (شارع الجريف)",
+   "city": "الرس",
+   "stars": 5,
+   "text": "The most amazing coffee ever! ☕️🤎\nThank you, Ramadan Mohamed. You’re such a sweetheart!",
+   "text_translated": "أروع قهوة على الإطلاق! ☕️🤎\nشكرًا لك يا رمضان محمد، أنت شخص رائع!",
+   "published_at": "2026-12-15T16:15:13.686Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJM1scVFrLgxURrgNoyU5fHDk",
+   "owner_reply": "سيسعد رمضان كثيراً بقراءة هذا، ويسعدنا أن القهوة كانت لذيذة إلى هذا الحد 🩵",
+   "collected_at": "2026-12-16T02:16:36Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "taste",
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "أفضل قهوة على الإطلاق مع إشادة بالموظف",
+    "staff_mentions": [
+     {
+      "name": "Ramadan Mohamed",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [
+     "قهوة"
+    ],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2xacU0yWm9WbWxRUWpKMFgxZzFiSHBTVXpObWVVRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-riyadhalkhabra",
+   "brand": "رشف",
+   "branch_name": "رياض الخبراء - شارع محمد الخضير",
+   "city": "رياض الخبراء",
+   "stars": 5,
+   "text": "",
+   "text_translated": null,
+   "published_at": "2026-12-15T14:54:05.688Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJHQ-vgIU5ghUR85KEhchZuJ8",
+   "owner_reply": "صباحك خير، الله يسعدك 🩵",
+   "collected_at": "2026-12-16T02:16:36Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "تقييم 5 نجوم بدون نص",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2xsNGVYSkhOV0Z3T0ZwRGNYVmthVEpxVFZwUFJrRRAB",
+   "source": "apify",
+   "branch_id": "armeema-rass",
+   "brand": "ارميما",
+   "branch_name": "الرس - مجمع روسيل",
+   "city": "الرس",
+   "stars": 5,
+   "text": "",
+   "text_translated": null,
+   "published_at": "2026-12-15T14:49:04.051Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%A2%D8%B1%D9%85%D9%8A%D9%85%D8%A7&query_place_id=ChIJsXj4-w_LgxURfsDL8l_g_3c",
+   "owner_reply": "يا هلا ومرحبا، تسلم والله يسعدك 🍔🧡",
+   "collected_at": "2026-12-16T02:16:36Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "تقييم 5 نجوم بدون نص",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
   {
    "id": "Ci9DQUlRQUNvZENodHljRjlvT25JelgzcGtUMGN0TlZORVNuYzVabWgwVDNVMWJWRRAB",
    "source": "apify",
@@ -81,7 +237,7 @@
    "text_translated": null,
    "published_at": "2026-12-15T12:09:18.744Z",
    "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJZ_1jIQBXfxUR7NZU6LCPplk",
-   "owner_reply": null,
+   "owner_reply": "الله يحييك، بنعلّم عمر بأخلاقه وابتسامته، ونتمنى نكسب النجمة الخامسة الزيارة الجاية، الله يحفظك 🩵",
    "collected_at": "2026-12-15T13:40:24Z",
    "analysis": {
     "sentiment": "positive",
@@ -115,7 +271,7 @@
    "text_translated": null,
    "published_at": "2026-12-15T11:22:18.250Z",
    "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJZ_1jIQBXfxUR7NZU6LCPplk",
-   "owner_reply": null,
+   "owner_reply": "هلا بك أحمد، بنعلّم عمار بالاحترام اللي شفته منه، الله يسعدك 🩵",
    "collected_at": "2026-12-15T13:40:24Z",
    "analysis": {
     "sentiment": "positive",
