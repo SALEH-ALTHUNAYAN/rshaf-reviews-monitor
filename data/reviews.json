@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T08:22:16Z",
+ "updated_at": "2026-12-16T13:33:59Z",
  "reviews": [
   {
    "id": "Ci9DQUlRQUNvZENodHljRjlvT2tKdlQzTmhkbFJHVjFZelNHWnRlRzQyTFRWMlpWRRAB",
@@ -125,6 +125,40 @@
     "negative_topics": [],
     "severity": "none",
     "summary": "الموظف Sanjeev جيد وفريق العمل ممتاز",
+    "staff_mentions": [
+     {
+      "name": "Sanjeev",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT21oRVYxaGZabDlEUVhOSk5uRkJNamRZWVVzMFMwRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-shananah",
+   "brand": "رشف",
+   "branch_name": "الرس - شارع الشنانة",
+   "city": "الرس",
+   "stars": 5,
+   "text": "Sanjeev موظف خدوم، والتجربة كانت رائعة 👍🏼",
+   "text_translated": null,
+   "published_at": "2026-12-16T06:42:25.981Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20%D9%83%D8%A7%D9%81%D9%8A%D9%87&query_place_id=ChIJK0_hObDLgxUR1aGuGOiI7tc",
+   "owner_reply": "أهلاً، سانجيب أدى اللي عليه، وتجربة رائعة مثل اللي وصفتها هي اللي نبيها دايم 🩵",
+   "collected_at": "2026-12-16T13:30:27Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "تجربة رائعة مع موظف خدوم",
     "staff_mentions": [
      {
       "name": "Sanjeev",
