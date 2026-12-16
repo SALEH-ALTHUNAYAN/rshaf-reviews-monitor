@@ -1,6 +1,142 @@
 {
- "updated_at": "2026-12-16T02:17:37Z",
+ "updated_at": "2026-12-16T08:22:16Z",
  "reviews": [
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2tKdlQzTmhkbFJHVjFZelNHWnRlRzQyTFRWMlpWRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-shananah",
+   "brand": "رشف",
+   "branch_name": "الرس - شارع الشنانة",
+   "city": "الرس",
+   "stars": 5,
+   "text": "Sanjeev is good behave and have good manners",
+   "text_translated": "سانجيف حسن السلوك ويتمتع بأخلاق جيدة",
+   "published_at": "2026-12-16T08:11:31.955Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20%D9%83%D8%A7%D9%81%D9%8A%D9%87&query_place_id=ChIJK0_hObDLgxUR1aGuGOiI7tc",
+   "owner_reply": "إن أخلاق سانجيف هي بالضبط ما نريد أن يراه كل ضيف، شكرًا لك على ذكره 🩵",
+   "collected_at": "2026-12-16T08:20:24Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "الموظف Sanjeev لطيف ومهذب",
+    "staff_mentions": [
+     {
+      "name": "Sanjeev",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2xSR2QyWjRZbmh5ZW5WUWEyYzNVV3hDU0haUlJXYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-shananah",
+   "brand": "رشف",
+   "branch_name": "الرس - شارع الشنانة",
+   "city": "الرس",
+   "stars": 5,
+   "text": "الموظف سانجيب افضل موظف موجود في الفرع هذا",
+   "text_translated": null,
+   "published_at": "2026-12-16T08:00:48.167Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20%D9%83%D8%A7%D9%81%D9%8A%D9%87&query_place_id=ChIJK0_hObDLgxUR1aGuGOiI7tc",
+   "owner_reply": "سانجيب بيسمع رأيك فيه اليوم، وهذا اللي نبيه من كل واحد بالفريق 🩵",
+   "collected_at": "2026-12-16T08:20:24Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "الموظف سانجيب أفضل موظف في الفرع",
+    "staff_mentions": [
+     {
+      "name": "سانجيب",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2pSS1MwWkpRalZqYzFOUlRURlRhbXBSZEV0T1JXYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-shananah",
+   "brand": "رشف",
+   "branch_name": "الرس - شارع الشنانة",
+   "city": "الرس",
+   "stars": 5,
+   "text": "شكرا على التعاون مع الزبائن سانجيم",
+   "text_translated": null,
+   "published_at": "2026-12-16T07:43:53.541Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20%D9%83%D8%A7%D9%81%D9%8A%D9%87&query_place_id=ChIJK0_hObDLgxUR1aGuGOiI7tc",
+   "owner_reply": "يا هلا هدى، تعاون سانجيب مع الضيوف يرفع الراس، تسلمين، حياكِ في أي وقت 🩵",
+   "collected_at": "2026-12-16T08:20:24Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "شكر على حسن تعامل الموظف سانجيم مع الزبائن",
+    "staff_mentions": [
+     {
+      "name": "سانجيم",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2s1SE4yMXdkbU4wY0dOSGJtOXJiaTFHVURrNVduYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-shananah",
+   "brand": "رشف",
+   "branch_name": "الرس - شارع الشنانة",
+   "city": "الرس",
+   "stars": 5,
+   "text": "Sanjeev❤️👌🏻good staff",
+   "text_translated": "سانجيف ❤️👌🏻 طاقم عمل ممتاز",
+   "published_at": "2026-12-16T07:31:05.804Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20%D9%83%D8%A7%D9%81%D9%8A%D9%87&query_place_id=ChIJK0_hObDLgxUR1aGuGOiI7tc",
+   "owner_reply": "خبر سار بخصوص سانجيف، سيصله خطابك اليوم 🩵",
+   "collected_at": "2026-12-16T08:20:24Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "الموظف Sanjeev جيد وفريق العمل ممتاز",
+    "staff_mentions": [
+     {
+      "name": "Sanjeev",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
   {
    "id": "Ci9DQUlRQUNvZENodHljRjlvT25JemRraHRhMk13Y0VoVVRWSllTbmhNTVdORFNHYxAB",
    "source": "apify",
