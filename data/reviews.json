@@ -1,6 +1,132 @@
 {
- "updated_at": "2026-12-17T02:22:12Z",
+ "updated_at": "2026-12-17T10:57:18Z",
  "reviews": [
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2xwc1R6Wnhja0puUmxSUlJFRjZXV1JSWDBKWlYxRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-shananah",
+   "brand": "رشف",
+   "branch_name": "الرس - شارع الشنانة",
+   "city": "الرس",
+   "stars": 5,
+   "text": "الاخ سانجيب (Sanjib) احلى باريستا ممكن تقابله .. الله يديم الابتسامة",
+   "text_translated": null,
+   "published_at": "2026-12-17T08:38:32.888Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20%D9%83%D8%A7%D9%81%D9%8A%D9%87&query_place_id=ChIJK0_hObDLgxUR1aGuGOiI7tc",
+   "owner_reply": null,
+   "collected_at": "2026-12-17T10:56:15Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "إشادة بالباريستا سانجيب وابتسامته",
+    "staff_mentions": [
+     {
+      "name": "سانجيب (Sanjib)",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2pFeFZGZFZSM0pMVEc0NE5XcE9XSEJXU0dSR2VGRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-buraydah-aliibnabitalib",
+   "brand": "رشف",
+   "branch_name": "بريدة - طريق علي بن أبي طالب",
+   "city": "بريدة",
+   "stars": 2,
+   "text": "القهوه زاحفه لكن يبطون مرررره يعني قدام سياره وحده عادي تقعد ربع ساعه تحتري يجي دورك",
+   "text_translated": null,
+   "published_at": "2026-12-17T05:58:45.754Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJZ_1jIQBXfxUR7NZU6LCPplk",
+   "owner_reply": "حقك علينا، ربع ساعة انتظار عند الدرايف وقدامك سيارة وحدة ما يصير، والملاحظة وصلت لإدارة الفرع. نبي نعرف وقت الزيارة على واتساب 0502041122 عشان نتابعها 🩵",
+   "collected_at": "2026-12-17T10:56:15Z",
+   "analysis": {
+    "sentiment": "negative",
+    "topics": [
+     "speed"
+    ],
+    "negative_topics": [
+     "speed"
+    ],
+    "severity": "medium",
+    "summary": "بطء في تحضير القهوة وانتظار طويل في الدرايف ثرو",
+    "staff_mentions": [],
+    "products": [
+     "قهوة"
+    ],
+    "action": "مراجعة سير طابور الدرايف ثرو وسرعة تحضير المشروبات في أوقات الذروة.",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": true
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2tGRmFuQnZOVWRwZGt3eVFXbEdTV055WkZOVFNWRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-shananah",
+   "brand": "رشف",
+   "branch_name": "الرس - شارع الشنانة",
+   "city": "الرس",
+   "stars": 5,
+   "text": "",
+   "text_translated": null,
+   "published_at": "2026-12-17T05:21:00.053Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20%D9%83%D8%A7%D9%81%D9%8A%D9%87&query_place_id=ChIJK0_hObDLgxUR1aGuGOiI7tc",
+   "owner_reply": "تسلمين، بالخدمة دايم 🩵",
+   "collected_at": "2026-12-17T10:56:15Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "تقييم خماسي بدون تعليق نصي",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT25GWFFqSmxjR2hFWWxWU1VWazRSRGhDY2xSZlVHYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-uyunaljawa",
+   "brand": "رشف",
+   "branch_name": "عيون الجواء - طريق الملك فهد",
+   "city": "عيون الجواء",
+   "stars": 5,
+   "text": "الخدمه جميله لاكن فيه قبل : Drive-Thru.\nريحة صرف صحي اتمنى الانتباه لها",
+   "text_translated": null,
+   "published_at": "2026-12-17T03:43:07.725Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJuVnVa6CneBURXAxeZAEW-mk",
+   "owner_reply": null,
+   "collected_at": "2026-12-17T10:56:15Z",
+   "analysis": {
+    "sentiment": "neutral",
+    "topics": [
+     "staff",
+     "hygiene"
+    ],
+    "negative_topics": [
+     "hygiene"
+    ],
+    "severity": "high",
+    "summary": "خدمة جميلة لكن رائحة صرف صحي في الفرع",
+    "staff_mentions": [],
+    "products": [],
+    "action": "فحص مصارف الفرع والتأكد من نظافته وتهويته فوراً.",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": true
+  },
   {
    "id": "Ci9DQUlRQUNvZENodHljRjlvT2tkbk9YVnpSWEJTVDJveFpWVlBjMXB6WkdacU9YYxAB",
    "source": "apify",
