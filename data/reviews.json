@@ -1,6 +1,252 @@
 {
- "updated_at": "2026-12-17T10:57:18Z",
+ "updated_at": "2026-12-17T17:55:19Z",
  "reviews": [
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT25KR00xZDRXRkYyUmw5ZlYxRTFaalpMZERKdlFrRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-unayzah-kingabdulaziz",
+   "brand": "رشف",
+   "branch_name": "عنيزة - طريق الملك عبدالعزيز",
+   "city": "عنيزة",
+   "stars": 5,
+   "text": "",
+   "text_translated": null,
+   "published_at": "2026-12-17T15:57:31.602Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJ7dQlfADtgRURVltPqlQdA5k",
+   "owner_reply": null,
+   "collected_at": "2026-12-17T17:54:26Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "تقييم خماسي بدون نص، يُحكم عليه من النجوم فقط",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT25wRFUzTnRkSGhhVnpCUlkwUnNjMWd6VDJNMmJXYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-hazm",
+   "brand": "رشف",
+   "branch_name": "الرس - الحزم (شارع الجريف)",
+   "city": "الرس",
+   "stars": 5,
+   "text": "تعامل رائع واخلاق عالية جداً ، شكراً جزيلاً للأخ بسام الخميس",
+   "text_translated": null,
+   "published_at": "2026-12-17T15:48:58.566Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJM1scVFrLgxURrgNoyU5fHDk",
+   "owner_reply": "يا هلا ومرحبا، تسعدنا كلمتك عن التعامل الرائع، وبنوصّل شكرك لبسام الخميس، بالعافية 🩵",
+   "collected_at": "2026-11-21T20:30:22Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "تعامل راقٍ وأخلاق عالية من الموظف بسام الخميس",
+    "staff_mentions": [
+     {
+      "name": "بسام الخميس",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip",
+   "edited": true
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2taYWJFMURVR3BOTkVaU2VEUmZaVlp1VDJWU1VrRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-buraydah-rehab",
+   "brand": "رشف",
+   "branch_name": "بريدة - الرحاب",
+   "city": "بريدة",
+   "stars": 4,
+   "text": "ممتاز 👌🏼",
+   "text_translated": null,
+   "published_at": "2026-12-17T14:08:47.017Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20%D9%83%D8%A7%D9%81%D9%8A%D9%87&query_place_id=ChIJbaL138BXfxURl6ZU5rWhf2g",
+   "owner_reply": null,
+   "collected_at": "2026-12-17T17:54:26Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "تقييم إيجابي مختصر: ممتاز",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2s4dGEyNUNRVTQ0Y21WcGIzZDVWMU4xTFdSYWVuYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-unayzah-kingabdulaziz",
+   "brand": "رشف",
+   "branch_name": "عنيزة - طريق الملك عبدالعزيز",
+   "city": "عنيزة",
+   "stars": 5,
+   "text": "ابراهيم رجال طيب ومحترم وعندهم عرض على التطبيق👍🏻",
+   "text_translated": null,
+   "published_at": "2026-12-17T14:02:48.829Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJ7dQlfADtgRURVltPqlQdA5k",
+   "owner_reply": null,
+   "collected_at": "2026-12-17T17:54:26Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff",
+     "price"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "موظف إبراهيم طيب ومحترم، ويوجد عرض عبر التطبيق",
+    "staff_mentions": [
+     {
+      "name": "ابراهيم",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2pSaFZWTkxabVZTYTJOWmJHWm1YMkpFVkcxdFdGRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-hazm",
+   "brand": "رشف",
+   "branch_name": "الرس - الحزم (شارع الجريف)",
+   "city": "الرس",
+   "stars": 5,
+   "text": "الخدمه ممتازه والقهوه جوده عاليه🤍",
+   "text_translated": null,
+   "published_at": "2026-12-17T13:52:03.124Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJM1scVFrLgxURrgNoyU5fHDk",
+   "owner_reply": null,
+   "collected_at": "2026-12-17T17:54:26Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff",
+     "taste"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "خدمة ممتازة وجودة قهوة عالية",
+    "staff_mentions": [],
+    "products": [
+     "قهوة"
+    ],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT21oeFUxSlFSemd3UWtaVGVuZE9ORjlMWTB4dGJYYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-hazm",
+   "brand": "رشف",
+   "branch_name": "الرس - الحزم (شارع الجريف)",
+   "city": "الرس",
+   "stars": 5,
+   "text": "Mr. Ramadhan & Mr. mohammed was given a good service thank you guys 🙏🏻",
+   "text_translated": "لقد حظي السيد رمضان والسيد محمد بخدمة ممتازة، شكرًا لكم 🙏🏻",
+   "published_at": "2026-12-17T11:56:17.960Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJM1scVFrLgxURrgNoyU5fHDk",
+   "owner_reply": null,
+   "collected_at": "2026-12-17T17:54:26Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "stars-only",
+    "attempts": 1,
+    "v": 2
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2xRdGFUWk1NRmxOVW14NE1tNUxkRlZHYzNvME5XYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-shananah",
+   "brand": "رشف",
+   "branch_name": "الرس - شارع الشنانة",
+   "city": "الرس",
+   "stars": 5,
+   "text": "Thank you sanje good man 👌🏼",
+   "text_translated": "شكراً لك يا سانجي، رجلٌ طيب 👌🏼",
+   "published_at": "2026-12-17T09:55:43.966Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20%D9%83%D8%A7%D9%81%D9%8A%D9%87&query_place_id=ChIJK0_hObDLgxUR1aGuGOiI7tc",
+   "owner_reply": null,
+   "collected_at": "2026-12-17T17:54:26Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "شكر للموظف sanje ووصفه بالشخص الطيب",
+    "staff_mentions": [
+     {
+      "name": "sanje",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT25OaFQwTnZTVFpOYkY5bmExaEVkRVJuZUZGMmJIYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-shananah",
+   "brand": "رشف",
+   "branch_name": "الرس - شارع الشنانة",
+   "city": "الرس",
+   "stars": 5,
+   "text": "سنجيب افضل واحد ✅💙",
+   "text_translated": null,
+   "published_at": "2026-12-17T09:45:08.130Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20%D9%83%D8%A7%D9%81%D9%8A%D9%87&query_place_id=ChIJK0_hObDLgxUR1aGuGOiI7tc",
+   "owner_reply": null,
+   "collected_at": "2026-12-17T17:54:26Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "تعليق إيجابي قصير: سنجيب أفضل واحد",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
   {
    "id": "Ci9DQUlRQUNvZENodHljRjlvT2xwc1R6Wnhja0puUmxSUlJFRjZXV1JSWDBKWlYxRRAB",
    "source": "apify",
@@ -12807,40 +13053,6 @@
     "model": "claude-haiku-5-5"
    },
    "alerted": true
-  },
-  {
-   "id": "Ci9DQUlRQUNvZENodHljRjlvT25wRFUzTnRkSGhhVnpCUlkwUnNjMWd6VDJNMmJXYxAB",
-   "source": "apify",
-   "branch_id": "rshaf-rass-hazm",
-   "brand": "رشف",
-   "branch_name": "الرس - الحزم (شارع الجريف)",
-   "city": "الرس",
-   "stars": 5,
-   "text": "زرتهم وكان تعامل رائع واخلاق عالية جداً ، شكراً جزيلاً للأخ بسام الخميس",
-   "text_translated": null,
-   "published_at": "2026-11-21T15:09:46.517Z",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJM1scVFrLgxURrgNoyU5fHDk",
-   "owner_reply": "يا هلا ومرحبا، تسعدنا كلمتك عن التعامل الرائع، وبنوصّل شكرك لبسام الخميس، بالعافية 🩵",
-   "collected_at": "2026-11-21T20:30:22Z",
-   "analysis": {
-    "sentiment": "positive",
-    "topics": [
-     "staff"
-    ],
-    "negative_topics": [],
-    "severity": "none",
-    "summary": "تعامل رائع وأخلاق عالية من الموظف بسام الخميس.",
-    "staff_mentions": [
-     {
-      "name": "بسام الخميس",
-      "sentiment": "positive"
-     }
-    ],
-    "products": [],
-    "action": "",
-    "model": "claude-haiku-5-5"
-   },
-   "alerted": "skip"
   },
   {
    "id": "Ci9DQUlRQUNvZENodHljRjlvT205aU9GSmhTM0J6Ym1OdWJEbG1NVWs1ZFVwMlVtYxAB",
