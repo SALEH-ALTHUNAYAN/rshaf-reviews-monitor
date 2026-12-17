@@ -1,6 +1,40 @@
 {
- "updated_at": "2026-12-17T17:55:19Z",
+ "updated_at": "2026-12-17T21:46:06Z",
  "reviews": [
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2xOVFVrczRabEJDVEdSeFJGRlNlVFZZTmkxQmMwRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-unayzah-kingabdulaziz",
+   "brand": "رشف",
+   "branch_name": "عنيزة - طريق الملك عبدالعزيز",
+   "city": "عنيزة",
+   "stars": 5,
+   "text": "تجربة جميله الموظف ابراهيم",
+   "text_translated": null,
+   "published_at": "2026-12-17T16:28:11.208Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJ7dQlfADtgRURVltPqlQdA5k",
+   "owner_reply": null,
+   "collected_at": "2026-12-17T21:44:27Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "تجربة جميلة وإشادة بالموظف إبراهيم",
+    "staff_mentions": [
+     {
+      "name": "ابراهيم",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
   {
    "id": "Ci9DQUlRQUNvZENodHljRjlvT25KR00xZDRXRkYyUmw5ZlYxRTFaalpMZERKdlFrRRAB",
    "source": "apify",
@@ -173,16 +207,25 @@
    "collected_at": "2026-12-17T17:54:26Z",
    "analysis": {
     "sentiment": "positive",
-    "topics": [],
+    "topics": [
+     "staff"
+    ],
     "negative_topics": [],
     "severity": "none",
-    "summary": "",
-    "staff_mentions": [],
+    "summary": "شكر للموظفين على الخدمة الجيدة",
+    "staff_mentions": [
+     {
+      "name": "Mr. Ramadhan",
+      "sentiment": "positive"
+     },
+     {
+      "name": "Mr. mohammed",
+      "sentiment": "positive"
+     }
+    ],
     "products": [],
     "action": "",
-    "model": "stars-only",
-    "attempts": 1,
-    "v": 2
+    "model": "claude-haiku-5-5"
    },
    "alerted": "skip"
   },
