@@ -1,6 +1,105 @@
 {
- "updated_at": "2026-12-18T15:00:01Z",
+ "updated_at": "2026-12-18T20:30:52Z",
  "reviews": [
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2xVM1VYZFdRVWgxZUVob2FuaGtUSEp1UkZsTGJrRRAB",
+   "source": "apify",
+   "branch_id": "armeema-rass",
+   "brand": "ارميما",
+   "branch_name": "الرس - مجمع روسيل",
+   "city": "الرس",
+   "stars": 3,
+   "text": "عندهم تاخير بالطلبات",
+   "text_translated": null,
+   "published_at": "2026-12-18T19:46:20.817Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%A2%D8%B1%D9%85%D9%8A%D9%85%D8%A7&query_place_id=ChIJsXj4-w_LgxURfsDL8l_g_3c",
+   "owner_reply": null,
+   "collected_at": "2026-12-18T20:30:01Z",
+   "analysis": {
+    "sentiment": "negative",
+    "topics": [
+     "speed"
+    ],
+    "negative_topics": [
+     "speed"
+    ],
+    "severity": "low",
+    "summary": "شكوى من تأخير في تحضير الطلبات",
+    "staff_mentions": [],
+    "products": [],
+    "action": "مراجعة زمن تحضير الطلبات في أوقات الذروة وتوزيع المهام على الطاقم بشكل أفضل.",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": true
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2xGU1MxQTBjbFpXVWpZMk1XaHdXV3BOZVZoeWVIYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-unayzah-kingabdulaziz",
+   "brand": "رشف",
+   "branch_name": "عنيزة - طريق الملك عبدالعزيز",
+   "city": "عنيزة",
+   "stars": 5,
+   "text": "إبراهيم فتى مهذب وودود للغاية، ومرح جداً. بارك الله فيك.👍",
+   "text_translated": null,
+   "published_at": "2026-12-18T17:48:38.042Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJ7dQlfADtgRURVltPqlQdA5k",
+   "owner_reply": null,
+   "collected_at": "2026-12-18T20:30:01Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "إشادة بلباقة وودّ الموظف إبراهيم وروحه المرحة",
+    "staff_mentions": [
+     {
+      "name": "إبراهيم",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT25WNWNGSk5Wa1IxZFRWR1dXbHZWbFkxYkdsR2JtYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-unayzah-kingabdulaziz",
+   "brand": "رشف",
+   "branch_name": "عنيزة - طريق الملك عبدالعزيز",
+   "city": "عنيزة",
+   "stars": 5,
+   "text": "ابراهيم محترم",
+   "text_translated": "إبراهيم العزيز",
+   "published_at": "2026-12-18T17:40:28.535Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJ7dQlfADtgRURVltPqlQdA5k",
+   "owner_reply": null,
+   "collected_at": "2026-12-18T20:30:01Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "إشادة باحترام الموظف ابراهيم",
+    "staff_mentions": [
+     {
+      "name": "ابراهيم",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
   {
    "id": "Ci9DQUlRQUNvZENodHljRjlvT25KS2JXTnFNelJ3TjFadVFraGtUalIzUkVFd01GRRAB",
    "source": "apify",
