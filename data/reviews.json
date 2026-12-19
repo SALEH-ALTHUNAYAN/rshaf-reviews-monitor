@@ -1,6 +1,38 @@
 {
- "updated_at": "2026-12-19T11:54:29Z",
+ "updated_at": "2026-12-19T14:07:55Z",
  "reviews": [
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT21oRlkwUk1NRlpZVkhGU04wUmljVjh3TXpaek1HYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-unayzah-kingabdulaziz",
+   "brand": "رشف",
+   "branch_name": "عنيزة - طريق الملك عبدالعزيز",
+   "city": "عنيزة",
+   "stars": 5,
+   "text": "قهوتهم حلوه  وتعاملهم ممتاز",
+   "text_translated": null,
+   "published_at": "2026-12-19T13:11:42.701Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJ7dQlfADtgRURVltPqlQdA5k",
+   "owner_reply": "دام القهوة حلوة عندك والتعامل عجبك، فالفريق بيفرح بهالشي 🩵",
+   "collected_at": "2026-12-19T14:06:55Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "taste",
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "العميل راضٍ عن طعم القهوة وتعامل الفريق.",
+    "staff_mentions": [],
+    "products": [
+     "قهوة"
+    ],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
   {
    "id": "Ci9DQUlRQUNvZENodHljRjlvT25WV2VXWXhRek5LZW1vMVUxWkdhMVZxZG1sUFJrRRAB",
    "source": "apify",
