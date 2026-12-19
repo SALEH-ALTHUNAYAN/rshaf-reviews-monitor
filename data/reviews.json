@@ -1,6 +1,81 @@
 {
- "updated_at": "2026-12-18T21:32:47Z",
+ "updated_at": "2026-12-19T01:17:32Z",
  "reviews": [
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2xVemNHWkZiSEpSZW14NVpYVmpjVlIzTkZCYVlVRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-buraydah-aliibnabitalib",
+   "brand": "رشف",
+   "branch_name": "بريدة - طريق علي بن أبي طالب",
+   "city": "بريدة",
+   "stars": 5,
+   "text": "ماشاءالله قهوتهم فوق الممتازة وطاقم العمل كله رائع وبالأخص الأخ Ammar",
+   "text_translated": null,
+   "published_at": "2026-12-18T22:00:41.377Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJZ_1jIQBXfxUR7NZU6LCPplk",
+   "owner_reply": "حياكم الله، القهوة فوق الممتازة هذا اللي نبيه، وبنعلّم عمار بهالتقدير 🩵",
+   "collected_at": "2026-12-19T01:15:26Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "taste",
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "إشادة بجودة القهوة وطاقم العمل، مع ذكر الموظف Ammar",
+    "staff_mentions": [
+     {
+      "name": "Ammar",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [
+     "قهوة"
+    ],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT201c1lqWlZaazVzZG5JMWIweDZZMXBPYlVrMU5VRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-hazm",
+   "brand": "رشف",
+   "branch_name": "الرس - الحزم (شارع الجريف)",
+   "city": "الرس",
+   "stars": 5,
+   "text": "الأفضل رمضان و محمد 🤍🤍\nتعاملهم رااقي",
+   "text_translated": null,
+   "published_at": "2026-12-18T21:39:21.862Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJM1scVFrLgxURrgNoyU5fHDk",
+   "owner_reply": null,
+   "collected_at": "2026-12-19T01:15:26Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "إشادة بالموظفين رمضان ومحمد وتعاملهم الراقي",
+    "staff_mentions": [
+     {
+      "name": "رمضان",
+      "sentiment": "positive"
+     },
+     {
+      "name": "محمد",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
   {
    "id": "Ci9DQUlRQUNvZENodHljRjlvT2xVM1VYZFdRVWgxZUVob2FuaGtUSEp1UkZsTGJrRRAB",
    "source": "apify",
@@ -78,7 +153,7 @@
    "text_translated": "إبراهيم العزيز",
    "published_at": "2026-12-18T17:40:28.535Z",
    "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJ7dQlfADtgRURVltPqlQdA5k",
-   "owner_reply": null,
+   "owner_reply": "هلا بك، احترام الضيف عندنا أول شي، وابراهيم بيسمعها منا اليوم، يومك سعيد 🩵",
    "collected_at": "2026-12-18T20:30:01Z",
    "analysis": {
     "sentiment": "positive",
