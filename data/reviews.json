@@ -1,6 +1,70 @@
 {
- "updated_at": "2026-12-19T18:23:36Z",
+ "updated_at": "2026-12-19T20:51:44Z",
  "reviews": [
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT25Nek4wbEpkV1pFUm14c2RGWlhSR2xFVG5WMVFuYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-unayzah-zamil",
+   "brand": "رشف",
+   "branch_name": "عنيزة - طريق زامل السليم",
+   "city": "عنيزة",
+   "stars": 1,
+   "text": "العامل ينافخ وخدمته سيئة حتى وأنا أتكلم معه قفل الشباك بوجهي",
+   "text_translated": null,
+   "published_at": "2026-12-19T16:21:43.943Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJa3D0Y1XtgRURx9pBCpvbLyo",
+   "owner_reply": "نعتذر منك، الأسلوب وقفل الشباك وأنت تتكلم ما يرضينا، والملاحظة وصلت لإدارة فرع عنيزة. ابعث لنا على واتساب 0502041122 مع وقت الزيارة عشان نتابعها 🩵",
+   "collected_at": "2026-12-19T20:50:30Z",
+   "analysis": {
+    "sentiment": "negative",
+    "topics": [
+     "staff"
+    ],
+    "negative_topics": [
+     "staff"
+    ],
+    "severity": "critical",
+    "summary": "شكوى من سوء معاملة الموظف وإغلاق النافذة في وجه العميل",
+    "staff_mentions": [],
+    "products": [],
+    "action": "مراجعة سلوك الموظف المذكور مع التحقيق في الواقعة وتنبيهه بضرورة حسن التعامل مع العملاء.",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": true
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT21sQ1oxazRNMFZKYmtaZmMySlZOMkpEU0RFdExYYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-unayzah-kingabdulaziz",
+   "brand": "رشف",
+   "branch_name": "عنيزة - طريق الملك عبدالعزيز",
+   "city": "عنيزة",
+   "stars": 5,
+   "text": "التعامل 100\nوالقهوه والحلا 100\nواعطي تقيمي لل عامل 100",
+   "text_translated": null,
+   "published_at": "2026-12-19T16:01:58.330Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJ7dQlfADtgRURVltPqlQdA5k",
+   "owner_reply": "مساك الله بالخير، العلامة كاملة للقهوة والتعامل، والعامل بيوصله تقديرك اليوم 🩵",
+   "collected_at": "2026-12-19T20:50:30Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff",
+     "taste"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "إشادة بالتعامل وجودة القهوة والحلويات",
+    "staff_mentions": [],
+    "products": [
+     "قهوة",
+     "حلويات"
+    ],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
   {
    "id": "Ci9DQUlRQUNvZENodHljRjlvT21WMmJFSXhNR0l4T0hSYU5DMHdUbEJFYUhSTVJrRRAB",
    "source": "apify",
