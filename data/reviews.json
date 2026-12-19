@@ -1,6 +1,33 @@
 {
- "updated_at": "2026-12-19T14:07:55Z",
+ "updated_at": "2026-12-19T18:23:36Z",
  "reviews": [
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT21WMmJFSXhNR0l4T0hSYU5DMHdUbEJFYUhSTVJrRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-unayzah-kingabdulaziz",
+   "brand": "رشف",
+   "branch_name": "عنيزة - طريق الملك عبدالعزيز",
+   "city": "عنيزة",
+   "stars": 5,
+   "text": "",
+   "text_translated": null,
+   "published_at": "2026-12-19T15:42:07.469Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJ7dQlfADtgRURVltPqlQdA5k",
+   "owner_reply": "تشرفنا بزيارتك، بالعافية 🩵",
+   "collected_at": "2026-12-19T18:22:46Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "تقييم خماسي النجوم بدون تعليق نصي",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
   {
    "id": "Ci9DQUlRQUNvZENodHljRjlvT21oRlkwUk1NRlpZVkhGU04wUmljVjh3TXpaek1HYxAB",
    "source": "apify",
