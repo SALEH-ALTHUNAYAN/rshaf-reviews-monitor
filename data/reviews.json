@@ -1,6 +1,40 @@
 {
- "updated_at": "2026-12-19T07:52:58Z",
+ "updated_at": "2026-12-19T11:54:29Z",
  "reviews": [
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT25WV2VXWXhRek5LZW1vMVUxWkdhMVZxZG1sUFJrRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-buraydah-rehab",
+   "brand": "رشف",
+   "branch_name": "بريدة - الرحاب",
+   "city": "بريدة",
+   "stars": 5,
+   "text": "افضل مقدم طلب عابد كشمير 👍🏻",
+   "text_translated": null,
+   "published_at": "2026-12-19T06:33:11.315Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20%D9%83%D8%A7%D9%81%D9%8A%D9%87&query_place_id=ChIJbaL138BXfxURl6ZU5rWhf2g",
+   "owner_reply": "يا هلا طارق، عابد بيعرف إنه أخذ لقب الأفضل عندك، حياك في أي وقت 🩵",
+   "collected_at": "2026-12-19T11:53:37Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "إشادة بأفضل مقدم طلب، عابد كشمير",
+    "staff_mentions": [
+     {
+      "name": "عابد كشمير",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
   {
    "id": "Ci9DQUlRQUNvZENodHljRjlvT2xVemNHWkZiSEpSZW14NVpYVmpjVlIzTkZCYVlVRRAB",
    "source": "apify",
