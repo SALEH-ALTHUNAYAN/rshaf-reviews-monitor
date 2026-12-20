@@ -1,6 +1,108 @@
 {
- "updated_at": "2026-12-20T12:08:56Z",
+ "updated_at": "2026-12-20T17:18:42Z",
  "reviews": [
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2kxUGFIRm1PRUpXZDBSRFVuWTFhM2hNV1ZoamFuYxAB",
+   "source": "apify",
+   "branch_id": "armeema-rass",
+   "brand": "ارميما",
+   "branch_name": "الرس - مجمع روسيل",
+   "city": "الرس",
+   "stars": 5,
+   "text": "اسعار منافسه وشغل ممتاز",
+   "text_translated": null,
+   "published_at": "2026-12-20T17:11:40.160Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%A2%D8%B1%D9%85%D9%8A%D9%85%D8%A7&query_place_id=ChIJsXj4-w_LgxURfsDL8l_g_3c",
+   "owner_reply": "كلمة ممتاز تفرّح الفريق كله، بالخدمة دايم 🍔🧡",
+   "collected_at": "2026-12-20T17:17:49Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "price",
+     "other"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "أسعار منافسة وشغل ممتاز",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2s1bVNrbDBSME5RY1dKcFRXOVJWblpaUlhrd2VIYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-unayzah-zamil",
+   "brand": "رشف",
+   "branch_name": "عنيزة - طريق زامل السليم",
+   "city": "عنيزة",
+   "stars": 1,
+   "text": "لا انصح به\nسيء اخذت منهم شاهي والله ان الماء ماغلي وقايل حط سكر قليل وحاط لي فل سكر والله اني كابه بالشارع\nقد شفتوا عامل يقولك السعر واحد تبي تجي والا ماتبي كله واحد",
+   "text_translated": null,
+   "published_at": "2026-12-20T13:43:21.498Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJa3D0Y1XtgRURx9pBCpvbLyo",
+   "owner_reply": "حقك علينا، الشاهي بماء مو مغلي والسكر كامل بدل القليل، وأسلوب الرد كمان ما يرضينا. الملاحظة وصلت لإدارة الفرع، كلّمنا واتساب 0502041122 وعطنا وقت الزيارة 🩵",
+   "collected_at": "2026-12-20T17:17:49Z",
+   "analysis": {
+    "sentiment": "negative",
+    "topics": [
+     "taste",
+     "accuracy",
+     "staff"
+    ],
+    "negative_topics": [
+     "taste",
+     "accuracy",
+     "staff"
+    ],
+    "severity": "medium",
+    "summary": "شاي غير مغلي وسكر زائد رغم طلب قليل، وأسلوب تعامل غير مناسب",
+    "staff_mentions": [],
+    "products": [
+     "شاهي"
+    ],
+    "action": "مراجعة تحضير الشاي (درجة الغليان وكمية السكر) وتدريب الموظفين على تأكيد الطلبات المخصصة والتعامل بلباقة.",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": true
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2xRd2RFOVVhekJqVTNsaFpHa3RUMVpHZFVKdE5sRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-unayzah-zamil",
+   "brand": "رشف",
+   "branch_name": "عنيزة - طريق زامل السليم",
+   "city": "عنيزة",
+   "stars": 1,
+   "text": "تعامل سيى مع الموظق  امس اخذ مع الدونات واليوم العرض مستمر الموظف رفض يتفاهم",
+   "text_translated": null,
+   "published_at": "2026-12-20T13:10:38.177Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJa3D0Y1XtgRURx9pBCpvbLyo",
+   "owner_reply": "حقك علينا يا رشيد، عدم التفاهم معك بخصوص العرض مو اللي نبيه، والملاحظة وصلت لإدارة الفرع. نبي نعرف التفاصيل على 0502041122 واتساب مع وقت الزيارة 🩵",
+   "collected_at": "2026-12-20T17:17:49Z",
+   "analysis": {
+    "sentiment": "negative",
+    "topics": [
+     "staff",
+     "price"
+    ],
+    "negative_topics": [
+     "staff",
+     "price"
+    ],
+    "severity": "medium",
+    "summary": "تعامل سيء ورفض تطبيق عرض الدونات الساري",
+    "staff_mentions": [],
+    "products": [
+     "دونات"
+    ],
+    "action": "توضيح آلية العروض السارية للموظفين وضمان تطبيقها بشكل متسق مع متابعة أسلوب التعامل مع العملاء.",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": true
+  },
   {
    "id": "Ci9DQUlRQUNvZENodHljRjlvT21KMU1VeDRTa3BDUTI4emJETTJkbGRrUjFoYVlYYxAB",
    "source": "apify",
@@ -31,6 +133,40 @@
      },
      {
       "name": "محمد",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT25GRGJISmxkVTFRWkU1dFprOWhiMXBpTW1oTVlXYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-shananah",
+   "brand": "رشف",
+   "branch_name": "الرس - شارع الشنانة",
+   "city": "الرس",
+   "stars": 5,
+   "text": "Great service with sanjeep",
+   "text_translated": "خدمة رائعة مع سانجيب",
+   "published_at": "2026-12-20T10:58:26.669Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20%D9%83%D8%A7%D9%81%D9%8A%D9%87&query_place_id=ChIJK0_hObDLgxUR1aGuGOiI7tc",
+   "owner_reply": "يسعدني أن الخدمة كانت رائعة، سيفرح سانجيب بالتأكيد لأنك ذكرته 🩵",
+   "collected_at": "2026-12-20T17:17:49Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "خدمة ممتازة من الموظف sanjeep",
+    "staff_mentions": [
+     {
+      "name": "sanjeep",
       "sentiment": "positive"
      }
     ],
