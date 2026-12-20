@@ -1,6 +1,130 @@
 {
- "updated_at": "2026-12-20T04:56:38Z",
+ "updated_at": "2026-12-20T12:08:56Z",
  "reviews": [
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT21KMU1VeDRTa3BDUTI4emJETTJkbGRrUjFoYVlYYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-hazm",
+   "brand": "رشف",
+   "branch_name": "الرس - الحزم (شارع الجريف)",
+   "city": "الرس",
+   "stars": 5,
+   "text": "اشكررررررر رمضان ومحمد الصراحه الخدمه ١٠/١٠ ماتاخرو بالطلب وبشوووشين مره ونفسياتهم كويسه وربي صنعو يومي افضل فرع بالرسسسس 🤍🤍🤍🤍✨✨✨✨✨👏👏👏👏👏👏",
+   "text_translated": null,
+   "published_at": "2026-12-20T11:19:13.391Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJM1scVFrLgxURrgNoyU5fHDk",
+   "owner_reply": "يا هلا ومرحبا، دام الطلب ما تأخر والوجه البشوش حاضر، فرمضان ومحمد أدّوا اللي عليهم 🩵",
+   "collected_at": "2026-12-20T12:07:43Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff",
+     "speed"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "خدمة ممتازة، موظفون بشوشون، وطلبات سريعة",
+    "staff_mentions": [
+     {
+      "name": "رمضان",
+      "sentiment": "positive"
+     },
+     {
+      "name": "محمد",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT25seFRuY3RSV0ZWYm01T1VWaERVMEZ0YVhsVFFsRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-shananah",
+   "brand": "رشف",
+   "branch_name": "الرس - شارع الشنانة",
+   "city": "الرس",
+   "stars": 5,
+   "text": "",
+   "text_translated": null,
+   "published_at": "2026-12-20T06:45:14.493Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20%D9%83%D8%A7%D9%81%D9%8A%D9%87&query_place_id=ChIJK0_hObDLgxUR1aGuGOiI7tc",
+   "owner_reply": "الله يسعدك، نشوفك على خير 🩵",
+   "collected_at": "2026-12-20T12:07:43Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "تقييم خماسي بدون تعليق نصي",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT25aU1VIZFZVUzFxUW1wTVUzRjZaMng2WTBoNGIyYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-shananah",
+   "brand": "رشف",
+   "branch_name": "الرس - شارع الشنانة",
+   "city": "الرس",
+   "stars": 5,
+   "text": "افضل قهوه وطعمه تاريخي",
+   "text_translated": null,
+   "published_at": "2026-12-20T05:55:10.269Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20%D9%83%D8%A7%D9%81%D9%8A%D9%87&query_place_id=ChIJK0_hObDLgxUR1aGuGOiI7tc",
+   "owner_reply": "الطعم التاريخي هذا اللي نشتغل عليه يا نواف، تشرفنا بزيارتك 🩵",
+   "collected_at": "2026-12-20T12:07:43Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "taste"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "قهوة ممتازة بطعم مميز",
+    "staff_mentions": [],
+    "products": [
+     "قهوة"
+    ],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT21SbVpHeFFkVU55V1VvMGVrZFpNMHh5UjNvMGNtYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-uyunaljawa",
+   "brand": "رشف",
+   "branch_name": "عيون الجواء - طريق الملك فهد",
+   "city": "عيون الجواء",
+   "stars": 5,
+   "text": "",
+   "text_translated": null,
+   "published_at": "2026-12-20T05:47:29.980Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJuVnVa6CneBURXAxeZAEW-mk",
+   "owner_reply": "الله يسعدك عبد الرحمن، منوّر بزيارتك 🩵",
+   "collected_at": "2026-12-20T12:07:43Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "تقييم خماسي بدون تعليق نصي",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
   {
    "id": "Ci9DQUlRQUNvZENodHljRjlvT25Nek4wbEpkV1pFUm14c2RGWlhSR2xFVG5WMVFuYxAB",
    "source": "apify",
