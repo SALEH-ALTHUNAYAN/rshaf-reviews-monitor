@@ -1,6 +1,39 @@
 {
- "updated_at": "2026-12-20T21:02:56Z",
+ "updated_at": "2026-12-20T21:35:00Z",
  "reviews": [
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT210bFZWaDJlV2cxVFRGallYZFJkMkpsVERreFExRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-badaie",
+   "brand": "رشف",
+   "branch_name": "البدائع - طريق الملك فيصل",
+   "city": "البدائع",
+   "stars": 3,
+   "text": "جيد ولكن قهوة اليوم لازم يحطون افضل",
+   "text_translated": null,
+   "published_at": "2026-12-20T21:28:38.791Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJq88hLsYnghURAWx69ipkKoo",
+   "owner_reply": "قهوة اليوم لازم تكون أفضل من كذا، وملاحظتك وصلت لإدارة الفرع وبنتابعها. نعتذر على هالشي، ولو تتواصل معنا واتساب 0502041122 مع وقت الزيارة نكون شاكرين 🩵",
+   "collected_at": "2026-12-20T21:33:01Z",
+   "analysis": {
+    "sentiment": "neutral",
+    "topics": [
+     "taste"
+    ],
+    "negative_topics": [
+     "taste"
+    ],
+    "severity": "low",
+    "summary": "العميل وجد القهوة جيدة لكنه يرى أن قهوة اليوم تحتاج تحسيناً",
+    "staff_mentions": [],
+    "products": [
+     "قهوة"
+    ],
+    "action": "مراجعة جودة القهوة المقدمة اليوم ومتابعة طريقة تحضيرها مع فريق الباريستا.",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": true
+  },
   {
    "id": "Ci9DQUlRQUNvZENodHljRjlvT2kxUGFIRm1PRUpXZDBSRFVuWTFhM2hNV1ZoamFuYxAB",
    "source": "apify",
