@@ -1,6 +1,191 @@
 {
- "updated_at": "2026-12-21T01:15:14Z",
+ "updated_at": "2026-12-21T08:51:16Z",
  "reviews": [
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT21sYWFtMXFTMEpsU1RrMGEzRm9RekF3V1VSMlFWRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-shananah",
+   "brand": "رشف",
+   "branch_name": "الرس - شارع الشنانة",
+   "city": "الرس",
+   "stars": 5,
+   "text": "",
+   "text_translated": null,
+   "published_at": "2026-12-21T08:40:10.238Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20%D9%83%D8%A7%D9%81%D9%8A%D9%87&query_place_id=ChIJK0_hObDLgxUR1aGuGOiI7tc",
+   "owner_reply": "يا أهلاً، الزيارة شرّفتنا دايم 🩵",
+   "collected_at": "2026-12-21T08:50:08Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "stars-only",
+    "attempts": 1,
+    "v": 2
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT25saVMzTlVUVVJKYjNVNGNUbG9UV0ZOUmtwU2NVRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-shananah",
+   "brand": "رشف",
+   "branch_name": "الرس - شارع الشنانة",
+   "city": "الرس",
+   "stars": 5,
+   "text": "",
+   "text_translated": null,
+   "published_at": "2026-12-21T07:20:51.022Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20%D9%83%D8%A7%D9%81%D9%8A%D9%87&query_place_id=ChIJK0_hObDLgxUR1aGuGOiI7tc",
+   "owner_reply": "تسلمين، حياكِ في أي وقت 🩵",
+   "collected_at": "2026-12-21T08:50:08Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "تقييم خمس نجوم بدون تعليق نصي",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2tKbWFFSnRhVmRMU1RaR1lrMWpZbEpYTkY5ak1tYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-shananah",
+   "brand": "رشف",
+   "branch_name": "الرس - شارع الشنانة",
+   "city": "الرس",
+   "stars": 1,
+   "text": "خدمة سيئة واسلوب مستفز من العامل ريحان يحسسك انه يخدمك ببلاش رغم اني زبون مستمر لديهم لاكثر من سنه تجربه لن تتكرر",
+   "text_translated": null,
+   "published_at": "2026-12-21T06:22:56.120Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20%D9%83%D8%A7%D9%81%D9%8A%D9%87&query_place_id=ChIJK0_hObDLgxUR1aGuGOiI7tc",
+   "owner_reply": null,
+   "collected_at": "2026-12-21T08:50:08Z",
+   "analysis": {
+    "sentiment": "negative",
+    "topics": [
+     "staff"
+    ],
+    "negative_topics": [
+     "staff"
+    ],
+    "severity": "medium",
+    "summary": "شكوى من أسلوب الموظف ريحان المستفز وشعور العميل بالتقليل",
+    "staff_mentions": [
+     {
+      "name": "ريحان",
+      "sentiment": "negative"
+     }
+    ],
+    "products": [],
+    "action": "مراجعة سلوك الموظف ريحان وتذكيره بمعايير التعامل المحترم مع الزبائن.",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": true
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2sxRVVWZ3djSFpCVUdGaWVXSk1Ua1prY2xKVVNFRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-shananah",
+   "brand": "رشف",
+   "branch_name": "الرس - شارع الشنانة",
+   "city": "الرس",
+   "stars": 5,
+   "text": "Sunji is good worker",
+   "text_translated": "سونجي عامل جيد",
+   "published_at": "2026-12-21T06:10:14.705Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20%D9%83%D8%A7%D9%81%D9%8A%D9%87&query_place_id=ChIJK0_hObDLgxUR1aGuGOiI7tc",
+   "owner_reply": "سيسعد سونجي بقراءة هذا، فهو يؤدي دوره على أكمل وجه 🩵",
+   "collected_at": "2026-12-21T08:50:08Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "إشادة بأداء الموظف Sunji",
+    "staff_mentions": [
+     {
+      "name": "Sunji",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2pGamVIaEdZV3BKTmxwdE1ERk9iM05XT0dWb01WRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-shananah",
+   "brand": "رشف",
+   "branch_name": "الرس - شارع الشنانة",
+   "city": "الرس",
+   "stars": 1,
+   "text": "خدمتهم لا يعلى عليها وقهوتهم بطلة 👌🏻",
+   "text_translated": null,
+   "published_at": "2026-12-21T05:11:16.259Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20%D9%83%D8%A7%D9%81%D9%8A%D9%87&query_place_id=ChIJK0_hObDLgxUR1aGuGOiI7tc",
+   "owner_reply": "حيّاكم الله، رضاكم عن الخدمة والقهوة هو اللي نشتغل عليه كل يوم 🩵",
+   "collected_at": "2026-12-21T08:50:08Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff",
+     "taste"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "إشادة بالخدمة والقهوة رغم تقييم نجمة واحدة",
+    "staff_mentions": [],
+    "products": [
+     "قهوة"
+    ],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": true
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2t0MFNFOVVNVEpxYTAxWFMwbDNkM3BIZDFFd2FXYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-shananah",
+   "brand": "رشف",
+   "branch_name": "الرس - شارع الشنانة",
+   "city": "الرس",
+   "stars": 5,
+   "text": "",
+   "text_translated": null,
+   "published_at": "2026-12-21T04:32:26.637Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20%D9%83%D8%A7%D9%81%D9%8A%D9%87&query_place_id=ChIJK0_hObDLgxUR1aGuGOiI7tc",
+   "owner_reply": "تسلم، ونورتنا، الله يحفظك 🩵",
+   "collected_at": "2026-12-21T08:50:08Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "تقييم خمس نجوم بدون تعليق نصي",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
   {
    "id": "Ci9DQUlRQUNvZENodHljRjlvT210bFZWaDJlV2cxVFRGallYZFJkMkpsVERreFExRRAB",
    "source": "apify",
