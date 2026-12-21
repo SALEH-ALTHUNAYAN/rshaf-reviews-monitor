@@ -1,6 +1,221 @@
 {
- "updated_at": "2026-12-21T08:51:16Z",
+ "updated_at": "2026-12-21T19:49:40Z",
  "reviews": [
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT25GTWJYUm5ialZXUkU0dE1ITjBWa2xaU1dKUlZGRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-unayzah-kingabdulaziz",
+   "brand": "رشف",
+   "branch_name": "عنيزة - طريق الملك عبدالعزيز",
+   "city": "عنيزة",
+   "stars": 4,
+   "text": "",
+   "text_translated": null,
+   "published_at": "2026-12-21T19:26:20.974Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJ7dQlfADtgRURVltPqlQdA5k",
+   "owner_reply": "منوّر خالد، الله يسعدك 🩵",
+   "collected_at": "2026-12-21T19:48:49Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "تقييم 4 نجوم دون تعليق نصي",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT25acU9GaEhaR0k1VWtkQlRteExPVzVwUldKck4yYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-unayzah-kingabdulaziz",
+   "brand": "رشف",
+   "branch_name": "عنيزة - طريق الملك عبدالعزيز",
+   "city": "عنيزة",
+   "stars": 5,
+   "text": "تعامل لطيف وجميل من ابراهيم 👍🏼👍🏼",
+   "text_translated": null,
+   "published_at": "2026-12-21T16:40:50.864Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJ7dQlfADtgRURVltPqlQdA5k",
+   "owner_reply": "هلا وغلا، ابراهيم بيفرح لما يقرا عن تعامله اللطيف، بالعافية 🩵",
+   "collected_at": "2026-12-21T19:48:49Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "إشادة بتعامل الموظف ابراهيم اللطيف",
+    "staff_mentions": [
+     {
+      "name": "ابراهيم",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2pobWJVczBVREJZYUU1cFVtaGpSMXAyTFZOQlVWRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-uyunaljawa",
+   "brand": "رشف",
+   "branch_name": "عيون الجواء - طريق الملك فهد",
+   "city": "عيون الجواء",
+   "stars": 4,
+   "text": "عندهم الكوكيز مهو لذيذ والله",
+   "text_translated": null,
+   "published_at": "2026-12-21T14:03:10.294Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJuVnVa6CneBURXAxeZAEW-mk",
+   "owner_reply": "رأيك بالكوكيز وصل للفرع، وأي اقتراح عندك نسمعه بكل ترحيب 🩵",
+   "collected_at": "2026-12-21T19:48:49Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "taste"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "الكوكيز لذيذة حسب تعليق العميل",
+    "staff_mentions": [],
+    "products": [
+     "كوكيز"
+    ],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "ChdDSUhNMG9nS0VJQ0FnSURuaHQ2Zzd3RRAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-shananah",
+   "brand": "رشف",
+   "branch_name": "الرس - شارع الشنانة",
+   "city": "الرس",
+   "stars": 5,
+   "text": "سنجيب👍🏻👍🏻👍🏻👍🏻",
+   "text_translated": null,
+   "published_at": "2026-12-21T11:11:38.619Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20%D9%83%D8%A7%D9%81%D9%8A%D9%87&query_place_id=ChIJK0_hObDLgxUR1aGuGOiI7tc",
+   "owner_reply": "مساك الله بالخير عبدالملك، سنجيب بيفرح لما يعرف، ننتظر زيارتك الجاية 🩵",
+   "collected_at": "2026-12-21T19:48:49Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "إشادة بالموظف سنجيب",
+    "staff_mentions": [
+     {
+      "name": "سنجيب",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT25sWk1FSm5VVzV3VDNabWNIVXRRWFJKY0dObVYxRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-shananah",
+   "brand": "رشف",
+   "branch_name": "الرس - شارع الشنانة",
+   "city": "الرس",
+   "stars": 5,
+   "text": "",
+   "text_translated": null,
+   "published_at": "2026-12-21T10:23:53.326Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20%D9%83%D8%A7%D9%81%D9%8A%D9%87&query_place_id=ChIJK0_hObDLgxUR1aGuGOiI7tc",
+   "owner_reply": "الله يحييك عبدالله، تسلم على الزيارة 🩵",
+   "collected_at": "2026-12-21T19:48:49Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "تقييم 5 نجوم دون تعليق نصي",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2tOM1FVUlVjbmhvTkc5eVIwbFBVMWd0ZGpKMExXYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-shananah",
+   "brand": "رشف",
+   "branch_name": "الرس - شارع الشنانة",
+   "city": "الرس",
+   "stars": 5,
+   "text": "",
+   "text_translated": null,
+   "published_at": "2026-12-21T09:25:13.791Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20%D9%83%D8%A7%D9%81%D9%8A%D9%87&query_place_id=ChIJK0_hObDLgxUR1aGuGOiI7tc",
+   "owner_reply": "صباحك خير يا خالد، لا تطوّل علينا 🩵",
+   "collected_at": "2026-12-21T19:48:49Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "تقييم 5 نجوم دون تعليق نصي",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2xSTk1uRklOa0k1YTJSWWNrSlBaM2w2VjBsM1JsRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-shananah",
+   "brand": "رشف",
+   "branch_name": "الرس - شارع الشنانة",
+   "city": "الرس",
+   "stars": 5,
+   "text": "الموظف سانجيب 👍🏻",
+   "text_translated": null,
+   "published_at": "2026-12-21T08:58:02.569Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20%D9%83%D8%A7%D9%81%D9%8A%D9%87&query_place_id=ChIJK0_hObDLgxUR1aGuGOiI7tc",
+   "owner_reply": "سانجيب أدى اللي عليه وزيادة، وبنعلّمه بتقديرك 🩵",
+   "collected_at": "2026-12-09T17:53:59Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "إشادة بالموظف سانجيب",
+    "staff_mentions": [
+     {
+      "name": "سانجيب",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip",
+   "edited": true
+  },
   {
    "id": "Ci9DQUlRQUNvZENodHljRjlvT21sYWFtMXFTMEpsU1RrMGEzRm9RekF3V1VSMlFWRRAB",
    "source": "apify",
@@ -20,15 +235,46 @@
     "topics": [],
     "negative_topics": [],
     "severity": "none",
-    "summary": "",
+    "summary": "تقييم 5 نجوم دون تعليق نصي",
     "staff_mentions": [],
     "products": [],
     "action": "",
-    "model": "stars-only",
-    "attempts": 1,
-    "v": 2
+    "model": "claude-haiku-5-5"
    },
    "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2pGamVIaEdZV3BKTmxwdE1ERk9iM05XT0dWb01WRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-shananah",
+   "brand": "رشف",
+   "branch_name": "الرس - شارع الشنانة",
+   "city": "الرس",
+   "stars": 5,
+   "text": "خدمتهم لا يعلى عليها وقهوتهم بطلة 👌🏻",
+   "text_translated": null,
+   "published_at": "2026-12-21T07:31:30.685Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20%D9%83%D8%A7%D9%81%D9%8A%D9%87&query_place_id=ChIJK0_hObDLgxUR1aGuGOiI7tc",
+   "owner_reply": "حيّاكم الله، رضاكم عن الخدمة والقهوة هو اللي نشتغل عليه كل يوم 🩵",
+   "collected_at": "2026-12-21T08:50:08Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff",
+     "taste"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "إشادة بالخدمة وجودة القهوة",
+    "staff_mentions": [],
+    "products": [
+     "قهوة"
+    ],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip",
+   "edited": true
   },
   {
    "id": "Ci9DQUlRQUNvZENodHljRjlvT25saVMzTlVUVVJKYjNVNGNUbG9UV0ZOUmtwU2NVRRAB",
@@ -126,38 +372,6 @@
     "model": "claude-haiku-5-5"
    },
    "alerted": "skip"
-  },
-  {
-   "id": "Ci9DQUlRQUNvZENodHljRjlvT2pGamVIaEdZV3BKTmxwdE1ERk9iM05XT0dWb01WRRAB",
-   "source": "apify",
-   "branch_id": "rshaf-rass-shananah",
-   "brand": "رشف",
-   "branch_name": "الرس - شارع الشنانة",
-   "city": "الرس",
-   "stars": 1,
-   "text": "خدمتهم لا يعلى عليها وقهوتهم بطلة 👌🏻",
-   "text_translated": null,
-   "published_at": "2026-12-21T05:11:16.259Z",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20%D9%83%D8%A7%D9%81%D9%8A%D9%87&query_place_id=ChIJK0_hObDLgxUR1aGuGOiI7tc",
-   "owner_reply": "حيّاكم الله، رضاكم عن الخدمة والقهوة هو اللي نشتغل عليه كل يوم 🩵",
-   "collected_at": "2026-12-21T08:50:08Z",
-   "analysis": {
-    "sentiment": "positive",
-    "topics": [
-     "staff",
-     "taste"
-    ],
-    "negative_topics": [],
-    "severity": "none",
-    "summary": "إشادة بالخدمة والقهوة رغم تقييم نجمة واحدة",
-    "staff_mentions": [],
-    "products": [
-     "قهوة"
-    ],
-    "action": "",
-    "model": "claude-haiku-5-5"
-   },
-   "alerted": true
   },
   {
    "id": "Ci9DQUlRQUNvZENodHljRjlvT2t0MFNFOVVNVEpxYTAxWFMwbDNkM3BIZDFFd2FXYxAB",
@@ -4300,33 +4514,6 @@
     "products": [
      "قهوة"
     ],
-    "action": "",
-    "model": "claude-haiku-5-5"
-   },
-   "alerted": "skip"
-  },
-  {
-   "id": "Ci9DQUlRQUNvZENodHljRjlvT2xSTk1uRklOa0k1YTJSWWNrSlBaM2w2VjBsM1JsRRAB",
-   "source": "apify",
-   "branch_id": "rshaf-rass-shananah",
-   "brand": "رشف",
-   "branch_name": "الرس - شارع الشنانة",
-   "city": "الرس",
-   "stars": 5,
-   "text": "",
-   "text_translated": null,
-   "published_at": "2026-12-09T10:18:00.213Z",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20%D9%83%D8%A7%D9%81%D9%8A%D9%87&query_place_id=ChIJK0_hObDLgxUR1aGuGOiI7tc",
-   "owner_reply": "هلا والله، شاكرين لك تقييمك، وعساها زيارة ثانية قريبة 🩵",
-   "collected_at": "2026-12-09T17:53:59Z",
-   "analysis": {
-    "sentiment": "positive",
-    "topics": [],
-    "negative_topics": [],
-    "severity": "none",
-    "summary": "تقييم 5 نجوم بدون تعليق",
-    "staff_mentions": [],
-    "products": [],
     "action": "",
     "model": "claude-haiku-5-5"
    },
