@@ -1,6 +1,70 @@
 {
- "updated_at": "2026-12-21T19:49:40Z",
+ "updated_at": "2026-12-22T00:00:04Z",
  "reviews": [
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2poS2JYVmhiV2QxUldoWk1tNXJZek5YWlZKYVRrRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-shananah",
+   "brand": "رشف",
+   "branch_name": "الرس - شارع الشنانة",
+   "city": "الرس",
+   "stars": 5,
+   "text": "Sanjeevافضل بارستا",
+   "text_translated": "سانجيف أفزال باريستا",
+   "published_at": "2026-12-21T23:16:19.095Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20%D9%83%D8%A7%D9%81%D9%8A%D9%87&query_place_id=ChIJK0_hObDLgxUR1aGuGOiI7tc",
+   "owner_reply": "أهلاً وسهلاً محمد، سانجيب يستاهل لقب أفضل باريستا منك 🩵",
+   "collected_at": "2026-12-21T23:59:16Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "إشادة بجودة البارستا Sanjeev.",
+    "staff_mentions": [
+     {
+      "name": "Sanjeev",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2xJeVIwNVZkalJUV0RkUk0xTXlZWEJOZFRKeU4zYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-unayzah-kingabdulaziz",
+   "brand": "رشف",
+   "branch_name": "عنيزة - طريق الملك عبدالعزيز",
+   "city": "عنيزة",
+   "stars": 5,
+   "text": "سريع وجدا محترم الموظف",
+   "text_translated": null,
+   "published_at": "2026-12-21T20:07:40.942Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJ7dQlfADtgRURVltPqlQdA5k",
+   "owner_reply": "السرعة والاحترام هم اللي نشتغل عليهم، والفريق بيوصله رأيك، بالعافية 🩵",
+   "collected_at": "2026-12-21T23:59:16Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "speed",
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "سرعة في الخدمة وتعامل محترم من الموظف.",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
   {
    "id": "Ci9DQUlRQUNvZENodHljRjlvT25GTWJYUm5ialZXUkU0dE1ITjBWa2xaU1dKUlZGRRAB",
    "source": "apify",
