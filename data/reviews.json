@@ -1,6 +1,84 @@
 {
- "updated_at": "2026-12-22T02:08:28Z",
+ "updated_at": "2026-12-22T08:51:19Z",
  "reviews": [
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2t4dmNXWlNRVFJJZWtOcmJtaElTM1p1YkZjd2QwRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-uyunaljawa",
+   "brand": "رشف",
+   "branch_name": "عيون الجواء - طريق الملك فهد",
+   "city": "عيون الجواء",
+   "stars": 5,
+   "text": "بودينغ الكوكيز لذيذ خصوصًا وهو حار! وشكر خاص للموظف توفائيل على تعامله اللطيف واحترافيته في الخدمة",
+   "text_translated": null,
+   "published_at": "2026-12-22T08:49:48.293Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJuVnVa6CneBURXAxeZAEW-mk",
+   "owner_reply": null,
+   "collected_at": "2026-12-22T08:50:23Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "taste",
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "بودينغ الكوكيز لذيذ وخدمة لطيفة من الموظف توفائيل",
+    "staff_mentions": [
+     {
+      "name": "توفائيل",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [
+     "بودينغ الكوكيز"
+    ],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2xkak5uZ3RTR3hqZHpJelRGZDFjVlF4TjBGV1ZGRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-shananah",
+   "brand": "رشف",
+   "branch_name": "الرس - شارع الشنانة",
+   "city": "الرس",
+   "stars": 5,
+   "text": "كافي فوق التقيمم وافضل موظفين عبدالله وانجي",
+   "text_translated": null,
+   "published_at": "2026-12-22T03:16:51.829Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20%D9%83%D8%A7%D9%81%D9%8A%D9%87&query_place_id=ChIJK0_hObDLgxUR1aGuGOiI7tc",
+   "owner_reply": "فوق التقييم بشهادتك، وعبدالله وانجي بيفرحون لما يعرفون 🩵",
+   "collected_at": "2026-12-22T08:50:23Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "taste",
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "قهوة ممتازة مع إشادة بالموظفين عبدالله وانجي",
+    "staff_mentions": [
+     {
+      "name": "عبدالله",
+      "sentiment": "positive"
+     },
+     {
+      "name": "انجي",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [
+     "كافي"
+    ],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
   {
    "id": "Ci9DQUlRQUNvZENodHljRjlvT2poS2JYVmhiV2QxUldoWk1tNXJZek5YWlZKYVRrRRAB",
    "source": "apify",
