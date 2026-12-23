@@ -1,6 +1,72 @@
 {
- "updated_at": "2026-12-23T05:57:25Z",
+ "updated_at": "2026-12-23T13:43:02Z",
  "reviews": [
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT21sRGJuWnRhR1ptYkZCbFRuTXRVa3RrVlhGS1VuYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-shananah",
+   "brand": "رشف",
+   "branch_name": "الرس - شارع الشنانة",
+   "city": "الرس",
+   "stars": 5,
+   "text": "اشكر العامل الي اسمه اتوقع سانجيب\nعطاني خدمة حلوه والله وشكرا لكم",
+   "text_translated": null,
+   "published_at": "2026-12-23T09:32:26.431Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20%D9%83%D8%A7%D9%81%D9%8A%D9%87&query_place_id=ChIJK0_hObDLgxUR1aGuGOiI7tc",
+   "owner_reply": "إذا كان سانجيب فعلاً بنعلّمه بالخدمة الحلوة اللي ذكرتها، وإن كان غيره فالفريق كله بيوصله الكلام 🩵",
+   "collected_at": "2026-12-23T13:42:14Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff",
+     "facility"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "شكر لعامل قدّم خدمة حلوة",
+    "staff_mentions": [
+     {
+      "name": "سانجيب",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2xkak9XNXZTMDVzU0RGaE9YaEZlQzEyU0RSblFuYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-shananah",
+   "brand": "رشف",
+   "branch_name": "الرس - شارع الشنانة",
+   "city": "الرس",
+   "stars": 5,
+   "text": "السويت عندهم لذيذ",
+   "text_translated": null,
+   "published_at": "2026-12-23T04:56:44.984Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20%D9%83%D8%A7%D9%81%D9%8A%D9%87&query_place_id=ChIJK0_hObDLgxUR1aGuGOiI7tc",
+   "owner_reply": "السويت لذيذ وهذا اللي نبيه، حياك في أي وقت 🩵",
+   "collected_at": "2026-12-23T13:42:14Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "taste"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "السويت لذيذ",
+    "staff_mentions": [],
+    "products": [
+     "سويت"
+    ],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
   {
    "id": "Ci9DQUlRQUNvZENodHljRjlvT2tob2RGUjRiMVpPZGxOdU9IVmlOMU5vUmpnNFprRRAB",
    "source": "apify",
