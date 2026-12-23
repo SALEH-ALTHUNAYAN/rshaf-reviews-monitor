@@ -1,6 +1,80 @@
 {
- "updated_at": "2026-12-23T13:43:02Z",
+ "updated_at": "2026-12-23T19:57:58Z",
  "reviews": [
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2tOMlZtOXhVamxrYVc5VE5EWXlOV1ZaY0dKNU1GRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-unayzah-kingabdulaziz",
+   "brand": "رشف",
+   "branch_name": "عنيزة - طريق الملك عبدالعزيز",
+   "city": "عنيزة",
+   "stars": 5,
+   "text": "الموظف إبراهيم صراحة أهنيكم عليييه شخص جداً محبوب ، اطلب قهوتي من هنقهر عشان اجي استلمها قبل دوامي سريع سريع والآقيها جاهزه غير وجهه البشوش والنفسيه الحلّوه خلاني أعتمد قهوتي كل ظُهر من رشف",
+   "text_translated": null,
+   "published_at": "2026-12-23T14:09:32.404Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJ7dQlfADtgRURVltPqlQdA5k",
+   "owner_reply": "يا مرحبا حور، قهوتك جاهزة قبل لا توصلين وإبراهيم وراها، ونفرح إنها صارت عادة ظهرك 🩵",
+   "collected_at": "2026-12-23T19:57:04Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "speed",
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "موظف إبراهيم محبوب، والطلب جاهز بسرعة قبل الدوام",
+    "staff_mentions": [
+     {
+      "name": "إبراهيم",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [
+     "قهوة"
+    ],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT21aVWVYWkNkMkY0WmtGV1h5MVZOV2gzTTI5Q05uYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-unayzah-kingabdulaziz",
+   "brand": "رشف",
+   "branch_name": "عنيزة - طريق الملك عبدالعزيز",
+   "city": "عنيزة",
+   "stars": 4,
+   "text": "أحلى قهوه من الأخ ابرهيم",
+   "text_translated": null,
+   "published_at": "2026-12-23T13:51:37.536Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJ7dQlfADtgRURVltPqlQdA5k",
+   "owner_reply": "ابرهيم أدى اللي عليه، والقهوة الأحلى عندك تشرّفنا، ونتمنى نكسب النجمة الخامسة الزيارة الجاية 🩵",
+   "collected_at": "2026-12-23T19:57:04Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "taste",
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "القهوة ممتازة، والثناء على الموظف ابرهيم",
+    "staff_mentions": [
+     {
+      "name": "ابرهيم",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [
+     "قهوه"
+    ],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
   {
    "id": "Ci9DQUlRQUNvZENodHljRjlvT21sRGJuWnRhR1ptYkZCbFRuTXRVa3RrVlhGS1VuYxAB",
    "source": "apify",
