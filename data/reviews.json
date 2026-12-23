@@ -1,6 +1,33 @@
 {
- "updated_at": "2026-12-23T19:57:58Z",
+ "updated_at": "2026-12-23T22:32:19Z",
  "reviews": [
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2s1SmRXRlpNbmx1WTBoVFFXWXdVVTVrV1hkemRHYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-hazm",
+   "brand": "رشف",
+   "branch_name": "الرس - الحزم (شارع الجريف)",
+   "city": "الرس",
+   "stars": 5,
+   "text": "احلى تقيييم ينزل لرمضان مكسر كل الفروع  رشف لو ماتكافؤنه  بنزعل منكم 🤣",
+   "text_translated": null,
+   "published_at": "2026-12-23T21:48:54.924Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJM1scVFrLgxURrgNoyU5fHDk",
+   "owner_reply": "هلا بك، رمضان يستاهل وأكثر، وتعليقك بيوصله ويوصل الإدارة بعد 🩵",
+   "collected_at": "2026-12-23T22:31:27Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "تقييم خماسي مع مزاح يمدح الفرع ويطالب بالمكافأة",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
   {
    "id": "Ci9DQUlRQUNvZENodHljRjlvT2tOMlZtOXhVamxrYVc5VE5EWXlOV1ZaY0dKNU1GRRAB",
    "source": "apify",
