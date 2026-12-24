@@ -1,6 +1,36 @@
 {
- "updated_at": "2026-12-24T00:19:58Z",
+ "updated_at": "2026-12-24T08:48:43Z",
  "reviews": [
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2tFMldFUTROSFZKVWxSUGJFWktWRGRKVGw5RWJIYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-uyunaljawa",
+   "brand": "رشف",
+   "branch_name": "عيون الجواء - طريق الملك فهد",
+   "city": "عيون الجواء",
+   "stars": 5,
+   "text": "اصناف جميله وتطبيقهم يسهل الطلب وسريع",
+   "text_translated": null,
+   "published_at": "2026-12-24T03:35:20.957Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJuVnVa6CneBURXAxeZAEW-mk",
+   "owner_reply": "الله يحييك، فرحنا إن الأصناف عجبتك، وسهولة الطلب وسرعته من التطبيق هي اللي نشتغل عليها 🩵",
+   "collected_at": "2026-12-24T08:47:50Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "speed",
+     "other"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "العميل راضٍ عن جودة الأصناف وسرعة الخدمة وسهولة الطلب عبر التطبيق",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
   {
    "id": "Ci9DQUlRQUNvZENodHljRjlvT2s1SmRXRlpNbmx1WTBoVFFXWXdVVTVrV1hkemRHYxAB",
    "source": "apify",
