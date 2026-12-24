@@ -1,6 +1,41 @@
 {
- "updated_at": "2026-12-24T17:16:14Z",
+ "updated_at": "2026-12-24T22:27:47Z",
  "reviews": [
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT213d1ZUbEZTMFJZUmw4M2RIZHNlbVp5TVhwWFdXYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-buraydah-naziyah",
+   "brand": "رشف",
+   "branch_name": "بريدة - النازية (طريق الملك خالد)",
+   "city": "بريدة",
+   "stars": 5,
+   "text": "فرع جميل والموظف البنقالي معشوق محترم ولبق",
+   "text_translated": null,
+   "published_at": "2026-12-24T18:59:20.161Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJKx-2PtpZfxURLHd-NlnOqSA",
+   "owner_reply": "معشوق بيسمع منّا عن لباقته، وفرحنا إن الفرع عجبك، تشرفنا بزيارتك 🩵",
+   "collected_at": "2026-12-24T22:26:56Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "facility",
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "إشادة بجمال الفرع وبأدب الموظف معشوق ولباقته",
+    "staff_mentions": [
+     {
+      "name": "معشوق",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
   {
    "id": "Ci9DQUlRQUNvZENodHljRjlvT2xBdGJsZFhPV3RsWVhacVdqSlFRMnQ0TWt0aGQzYxAB",
    "source": "apify",
