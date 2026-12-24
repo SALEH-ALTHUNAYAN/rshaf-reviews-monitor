@@ -1,6 +1,67 @@
 {
- "updated_at": "2026-12-24T08:48:43Z",
+ "updated_at": "2026-12-24T17:16:14Z",
  "reviews": [
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2xBdGJsZFhPV3RsWVhacVdqSlFRMnQ0TWt0aGQzYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-unayzah-kingabdulaziz",
+   "brand": "رشف",
+   "branch_name": "عنيزة - طريق الملك عبدالعزيز",
+   "city": "عنيزة",
+   "stars": 5,
+   "text": "",
+   "text_translated": null,
+   "published_at": "2026-12-24T13:44:17.151Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJ7dQlfADtgRURVltPqlQdA5k",
+   "owner_reply": "الله يسعدك ويعطيك العافية 🩵",
+   "collected_at": "2026-12-24T17:15:10Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "تقييم 5 نجوم بدون نص",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT25oUmVHMXJabVZIVDFWNFRTMVNXRlpmTVdWUmVXYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-shananah",
+   "brand": "رشف",
+   "branch_name": "الرس - شارع الشنانة",
+   "city": "الرس",
+   "stars": 5,
+   "text": "Sanjeb تعامل وقعوه موزونه",
+   "text_translated": "تفاعل سنجيب مع الجمهور.",
+   "published_at": "2026-12-24T10:44:29.630Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20%D9%83%D8%A7%D9%81%D9%8A%D9%87&query_place_id=ChIJK0_hObDLgxUR1aGuGOiI7tc",
+   "owner_reply": "يا أهلاً، تعامل سانجيب الموزون هو اللي نبيه عندنا، وبيوصله رأيك اليوم 🩵",
+   "collected_at": "2026-12-24T17:15:10Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "إشادة بتعامل الموظف Sanjeb مع العميل",
+    "staff_mentions": [
+     {
+      "name": "Sanjeb",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
   {
    "id": "Ci9DQUlRQUNvZENodHljRjlvT2tFMldFUTROSFZKVWxSUGJFWktWRGRKVGw5RWJIYxAB",
    "source": "apify",
