@@ -1,6 +1,35 @@
 {
- "updated_at": "2026-12-25T05:56:53Z",
+ "updated_at": "2026-12-25T13:41:47Z",
  "reviews": [
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT21kTkxUUjRlV1kwYVhOUGJEQlRkVUZZTkMwMFJYYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-uyunaljawa",
+   "brand": "رشف",
+   "branch_name": "عيون الجواء - طريق الملك فهد",
+   "city": "عيون الجواء",
+   "stars": 5,
+   "text": "نفر كويس جداً لتعامل",
+   "text_translated": null,
+   "published_at": "2026-12-25T10:15:42.800Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJuVnVa6CneBURXAxeZAEW-mk",
+   "owner_reply": "حياك الله زياد، الفريق بيعرف إن تعاملهم عجبك مره، نشوفك قريب 🩵",
+   "collected_at": "2026-12-25T13:41:02Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "إشادة بحسن تعامل الموظفين",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
   {
    "id": "Ci9DQUlRQUNvZENodHljRjlvT2twaFdrMVBSakZ6YjBad1dWOVpNWEpNYTI1UmVrRRAB",
    "source": "apify",
@@ -17,16 +46,21 @@
    "collected_at": "2026-12-25T05:55:43Z",
    "analysis": {
     "sentiment": "positive",
-    "topics": [],
+    "topics": [
+     "staff"
+    ],
     "negative_topics": [],
     "severity": "none",
-    "summary": "",
-    "staff_mentions": [],
+    "summary": "إشادة بلطف الموظف رمضان والرغبة بالعودة لأجله",
+    "staff_mentions": [
+     {
+      "name": "Ramadan",
+      "sentiment": "positive"
+     }
+    ],
     "products": [],
     "action": "",
-    "model": "stars-only",
-    "attempts": 1,
-    "v": 2
+    "model": "claude-haiku-5-5"
    },
    "alerted": "skip"
   },
