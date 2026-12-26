@@ -1,6 +1,266 @@
 {
- "updated_at": "2026-12-26T12:57:51Z",
+ "updated_at": "2026-12-26T18:51:21Z",
  "reviews": [
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT20xcFpYRnhaRUp3Y25KZloyTjJUVEpTVVdWTlgwRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-unayzah-kingabdulaziz",
+   "brand": "رشف",
+   "branch_name": "عنيزة - طريق الملك عبدالعزيز",
+   "city": "عنيزة",
+   "stars": 5,
+   "text": "Ibrahim bast one 👍👍",
+   "text_translated": "إبراهيم الأفضل 👍👍",
+   "published_at": "2026-12-26T18:31:13.692Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJ7dQlfADtgRURVltPqlQdA5k",
+   "owner_reply": "إبراهيم يستحق تلك الإشارة، أراك قريباً 🩵",
+   "collected_at": "2026-12-26T18:50:26Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "إشادة بالموظف Ibrahim وتقييم خماسي",
+    "staff_mentions": [
+     {
+      "name": "Ibrahim",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT21acGMyNWZkemgxU21WeVozWnZUV3R0Ukdnd1RuYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-buraydah-aliibnabitalib",
+   "brand": "رشف",
+   "branch_name": "بريدة - طريق علي بن أبي طالب",
+   "city": "بريدة",
+   "stars": 5,
+   "text": "",
+   "text_translated": null,
+   "published_at": "2026-12-26T17:09:18.677Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJZ_1jIQBXfxUR7NZU6LCPplk",
+   "owner_reply": null,
+   "collected_at": "2026-12-26T18:50:26Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "تقييم خماسي بدون نص",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT25aZlVrUndkSFUyT1hkeWRHMTBjRmQxVUVwdVlXYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-buraydah-aliibnabitalib",
+   "brand": "رشف",
+   "branch_name": "بريدة - طريق علي بن أبي طالب",
+   "city": "بريدة",
+   "stars": 5,
+   "text": "ولا غلطه انصحكم فيه",
+   "text_translated": null,
+   "published_at": "2026-12-26T16:20:15.616Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJZ_1jIQBXfxUR7NZU6LCPplk",
+   "owner_reply": "يا هلا صالح، توصيتك لنا تسوى عندنا واجد، الله يحفظك 🩵",
+   "collected_at": "2026-12-26T18:50:26Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "ينصح بالمقهى ويؤكد أنه لا يخطئ",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2xKSFNWWndhR3N6V25CU09VdEpSREJJTmkxVWMyYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-buraydah-aliibnabitalib",
+   "brand": "رشف",
+   "branch_name": "بريدة - طريق علي بن أبي طالب",
+   "city": "بريدة",
+   "stars": 5,
+   "text": "Thank you so much Mr. Omar",
+   "text_translated": "شكراً جزيلاً لك يا سيد عمر",
+   "published_at": "2026-12-26T15:53:51.384Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJZ_1jIQBXfxUR7NZU6LCPplk",
+   "owner_reply": "شكراً لك، سيسمع عمر هذا الكلام من الفريق اليوم 🩵",
+   "collected_at": "2026-12-26T18:50:26Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "شكر للموظف Omar",
+    "staff_mentions": [
+     {
+      "name": "Omar",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT21kemNGQm9SVWQ0VkhoZlIzRjRSVE5SVW5aVmRWRRAB",
+   "source": "apify",
+   "branch_id": "armeema-riyadhalkhabra",
+   "brand": "ارميما",
+   "branch_name": "رياض الخبراء",
+   "city": "رياض الخبراء",
+   "stars": 5,
+   "text": "جربت عندهم سماش برجر ممتاز جداً 😍👍🏻",
+   "text_translated": null,
+   "published_at": "2026-12-26T14:19:52.128Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%A2%D8%B1%D9%85%D9%8A%D9%85%D8%A7&query_place_id=ChIJZfrLTwA5ghURLsY5s7dTucY",
+   "owner_reply": "حياكم الله، دام السماش برجر عجبك فننتظر زيارتك الجاية 🍔🧡",
+   "collected_at": "2026-12-26T18:50:26Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "taste"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "إشادة بجودة سماش برجر",
+    "staff_mentions": [],
+    "products": [
+     "سماش برجر"
+    ],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2xFM1JXaDBNbU5JVjJwSFNYTllNVkpFUlZFM1JWRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-buraydah-aliibnabitalib",
+   "brand": "رشف",
+   "branch_name": "بريدة - طريق علي بن أبي طالب",
+   "city": "بريدة",
+   "stars": 5,
+   "text": "والله اني زبونهم من زمان وماعمري غيرت قهوتي من عندهم واهني صراحه راعي الحلال ماشاء الله بالقهوه اللي يقدمها من جميع المشروبات واحب اشكركم على الموظفين فترة المساء ( اومر وراجو ) قمة الأخلاق والابتسامة في وجه العميل وحسن التعامل. 🙏🏻🤍",
+   "text_translated": null,
+   "published_at": "2026-12-26T13:29:30.692Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJZ_1jIQBXfxUR7NZU6LCPplk",
+   "owner_reply": "وفاؤك لقهوتنا من زمان يعني لنا واجد، واومر وراجو بيوصلهم كلامك عن الابتسامة وحسن التعامل 🩵",
+   "collected_at": "2026-12-26T18:50:26Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "taste",
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "إشادة بجودة القهوة وبالموظفين المسائيين اومر وراجو",
+    "staff_mentions": [
+     {
+      "name": "اومر",
+      "sentiment": "positive"
+     },
+     {
+      "name": "راجو",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [
+     "قهوة"
+    ],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT25OVGQxaFRNelpTVUZSMVdVNXlRMkZXVFZWalIyYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-buraydah-aliibnabitalib",
+   "brand": "رشف",
+   "branch_name": "بريدة - طريق علي بن أبي طالب",
+   "city": "بريدة",
+   "stars": 5,
+   "text": "عميل ثابت لكم القهوة فوق التقييم\n\nوالموظف Ammar مايقصر  وشكرا له",
+   "text_translated": null,
+   "published_at": "2026-12-26T13:19:58.212Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJZ_1jIQBXfxUR7NZU6LCPplk",
+   "owner_reply": "صباحك خير، دام القهوة عندك فوق التقييم فهذا يكفينا، وعمار أدى اللي عليه 🩵",
+   "collected_at": "2026-12-26T18:50:26Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "taste",
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "القهوة ممتازة وإشادة بالموظف Ammar",
+    "staff_mentions": [
+     {
+      "name": "Ammar",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [
+     "قهوة"
+    ],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2tsRllVMW5ORFJUY21OME1EQm1ZbFp5YzNWVlNsRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-uyunaljawa",
+   "brand": "رشف",
+   "branch_name": "عيون الجواء - طريق الملك فهد",
+   "city": "عيون الجواء",
+   "stars": 5,
+   "text": "خدمه جميله خصوصا من خلال التطبيق",
+   "text_translated": null,
+   "published_at": "2026-12-26T11:04:49.445Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJuVnVa6CneBURXAxeZAEW-mk",
+   "owner_reply": "التطبيق خدمك زين وهذا المطلوب، تسلم يا نادر، لا تطوّل علينا 🩵",
+   "collected_at": "2026-12-26T18:50:26Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "other"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "إشادة بالخدمة عبر التطبيق",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
   {
    "id": "Ci9DQUlRQUNvZENodHljRjlvT2xaNFQxazRkVGx6TkRoQ1JGUlFjRk10TjJsdlZGRRAB",
    "source": "apify",
