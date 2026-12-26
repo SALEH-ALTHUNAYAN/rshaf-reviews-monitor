@@ -1,6 +1,33 @@
 {
- "updated_at": "2026-12-26T21:20:44Z",
+ "updated_at": "2026-12-26T23:40:03Z",
  "reviews": [
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT25vNGFqWnpOREZSWlZKelpFcDFaREp4T0dSVlQzYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-hazm",
+   "brand": "رشف",
+   "branch_name": "الرس - الحزم (شارع الجريف)",
+   "city": "الرس",
+   "stars": 5,
+   "text": "",
+   "text_translated": null,
+   "published_at": "2026-12-26T21:42:07.338Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJM1scVFrLgxURrgNoyU5fHDk",
+   "owner_reply": "حياك الله محمد 🩵",
+   "collected_at": "2026-12-26T23:39:19Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "تقييم 5 نجوم دون تعليق نصي.",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
   {
    "id": "Ci9DQUlRQUNvZENodHljRjlvT20xcFpYRnhaRUp3Y25KZloyTjJUVEpTVVdWTlgwRRAB",
    "source": "apify",
