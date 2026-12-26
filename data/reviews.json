@@ -1,6 +1,127 @@
 {
- "updated_at": "2026-12-26T05:49:15Z",
+ "updated_at": "2026-12-26T12:52:13Z",
  "reviews": [
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2xaNFQxazRkVGx6TkRoQ1JGUlFjRk10TjJsdlZGRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-buraydah-naziyah",
+   "brand": "رشف",
+   "branch_name": "بريدة - النازية (طريق الملك خالد)",
+   "city": "بريدة",
+   "stars": 1,
+   "text": "عامل باله لا يفهم",
+   "text_translated": null,
+   "published_at": "2026-12-26T10:04:19.646Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJKx-2PtpZfxURLHd-NlnOqSA",
+   "owner_reply": "حقك علينا، ما نرضى إن أحد ما يفهمك. الملاحظة وصلت لإدارة الفرع، وكلّمنا واتساب 0502041122 مع وقت الزيارة عشان نتابعها 🩵",
+   "collected_at": "2026-12-26T12:51:12Z",
+   "analysis": {
+    "sentiment": "negative",
+    "topics": [
+     "staff"
+    ],
+    "negative_topics": [
+     "staff"
+    ],
+    "severity": "medium",
+    "summary": "شكوى من عدم فهم العامل للعميل وعدم اهتمامه به",
+    "staff_mentions": [],
+    "products": [],
+    "action": "مراجعة أداء العامل المعني وتذكيره بالإصغاء للعميل وتأكيد طلبه قبل تحضيره.",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": true
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT205alRsVmtjVlpUWW14cVYyMWZhVVZJY0dZdFdYYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-shananah",
+   "brand": "رشف",
+   "branch_name": "الرس - شارع الشنانة",
+   "city": "الرس",
+   "stars": 5,
+   "text": "قهوة اليوم اعجبتني مره بس للامانة اللي معاي ماجازت لها 😂\nوالحلا فاخوريس كان زين",
+   "text_translated": null,
+   "published_at": "2026-12-26T09:57:48.981Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20%D9%83%D8%A7%D9%81%D9%8A%D9%87&query_place_id=ChIJK0_hObDLgxUR1aGuGOiI7tc",
+   "owner_reply": "قهوة اليوم عجبتك مره وهذا اللي نبيه، أما اللي معك وما عجبته فنعتذر منك، والملاحظة وصلت للفرع. كلّمنا واتساب 0502041122 مع وقت الزيارة عشان نتابعها 🩵",
+   "collected_at": "2026-12-26T12:51:12Z",
+   "analysis": {
+    "sentiment": "neutral",
+    "topics": [
+     "taste"
+    ],
+    "negative_topics": [
+     "taste"
+    ],
+    "severity": "low",
+    "summary": "القهوة أعجبت الكاتب مرة، ولم تعجب مرافقه؛ والحلا أعجبه",
+    "staff_mentions": [],
+    "products": [
+     "قهوة اليوم",
+     "حلا فاخوريس"
+    ],
+    "action": "مراجعة ثبات طعم قهوة اليوم مع الباريستا والتأكد من تطابق الوصفة.",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT21SWU9FWjJaa1p3VUVwS1dqSllaRWwxUVdoblVFRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-shananah",
+   "brand": "رشف",
+   "branch_name": "الرس - شارع الشنانة",
+   "city": "الرس",
+   "stars": 5,
+   "text": "سنجيب موظف رائع اشكره",
+   "text_translated": null,
+   "published_at": "2026-12-26T08:29:16.258Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20%D9%83%D8%A7%D9%81%D9%8A%D9%87&query_place_id=ChIJK0_hObDLgxUR1aGuGOiI7tc",
+   "owner_reply": "أهلاً وسهلاً، بنعلّم سنجيب بكلامك، ننتظرك دايم 🩵",
+   "collected_at": "2026-12-26T12:51:12Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "إشادة بموظف رائع دون ذكر اسمه",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2tNemRWVnpWVlpIWmtkS1RUSkRSelpYZDJOUVlsRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-uyunaljawa",
+   "brand": "رشف",
+   "branch_name": "عيون الجواء - طريق الملك فهد",
+   "city": "عيون الجواء",
+   "stars": 5,
+   "text": "",
+   "text_translated": null,
+   "published_at": "2026-12-26T08:22:13.510Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJuVnVa6CneBURXAxeZAEW-mk",
+   "owner_reply": "الله يعطيك العافية، زيارتك فرحتنا 🩵",
+   "collected_at": "2026-12-26T12:51:12Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "تقييم 5 نجوم بدون نص",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
   {
    "id": "Ci9DQUlRQUNvZENodHljRjlvT2toNlIxaHpjbHBKTURselN6Rm9jREYyU1haTGNGRRAB",
    "source": "apify",
