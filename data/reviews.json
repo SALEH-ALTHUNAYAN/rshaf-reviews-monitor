@@ -1,6 +1,71 @@
 {
- "updated_at": "2026-12-27T13:10:44Z",
+ "updated_at": "2026-12-27T18:52:49Z",
  "reviews": [
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2tSWlZWQndUMWhrUVdseFJta3lkR0ZrYlhSVE5tYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-unayzah-kingabdulaziz",
+   "brand": "رشف",
+   "branch_name": "عنيزة - طريق الملك عبدالعزيز",
+   "city": "عنيزة",
+   "stars": 5,
+   "text": "دولتشي تشكولت ❤👍",
+   "text_translated": null,
+   "published_at": "2026-12-27T18:30:56.975Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJ7dQlfADtgRURVltPqlQdA5k",
+   "owner_reply": "الله يحييك صالح، الدولتشي تشكولت عجبتك وهذا اللي نبيه، نورتنا 🩵",
+   "collected_at": "2026-12-27T18:51:26Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "taste"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "إشادة بمشروب دولتشي تشكولت",
+    "staff_mentions": [],
+    "products": [
+     "دولتشي تشكولت"
+    ],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2tGaVVFRmpiVWRKTVY5VlFsRjNjVkpKYlZkeWJrRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-hazm",
+   "brand": "رشف",
+   "branch_name": "الرس - الحزم (شارع الجريف)",
+   "city": "الرس",
+   "stars": 5,
+   "text": "رمضان اقوى موظف فيك يالسعودية",
+   "text_translated": null,
+   "published_at": "2026-12-27T16:21:57.770Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJM1scVFrLgxURrgNoyU5fHDk",
+   "owner_reply": "رمضان بيرفع راسه بهالكلام، ننتظر زيارتك الجاية 🩵",
+   "collected_at": "2026-12-27T18:51:26Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "إشادة بالموظف رمضان",
+    "staff_mentions": [
+     {
+      "name": "رمضان",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
   {
    "id": "Ci9DQUlRQUNvZENodHljRjlvT21KNE5rNVplRFpFZG5FNE9XTlBlV0ZLVWtGWVpYYxAB",
    "source": "apify",
@@ -29,6 +94,33 @@
       "sentiment": "positive"
      }
     ],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT25NMGFGOTFVWEpzVW1Sc1ZWRlJSRmxoZWpOak1VRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-hazm",
+   "brand": "رشف",
+   "branch_name": "الرس - الحزم (شارع الجريف)",
+   "city": "الرس",
+   "stars": 5,
+   "text": "",
+   "text_translated": null,
+   "published_at": "2026-12-27T12:02:16.696Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJM1scVFrLgxURrgNoyU5fHDk",
+   "owner_reply": "الله يحييك، دايم على البال 🩵",
+   "collected_at": "2026-12-27T18:51:26Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "تقييم خماسي النجوم دون تعليق نصي",
+    "staff_mentions": [],
     "products": [],
     "action": "",
     "model": "claude-haiku-5-5"
