@@ -1,6 +1,67 @@
 {
- "updated_at": "2026-12-27T05:41:02Z",
+ "updated_at": "2026-12-27T13:10:44Z",
  "reviews": [
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT21KNE5rNVplRFpFZG5FNE9XTlBlV0ZLVWtGWVpYYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-buraydah-aliibnabitalib",
+   "brand": "رشف",
+   "branch_name": "بريدة - طريق علي بن أبي طالب",
+   "city": "بريدة",
+   "stars": 5,
+   "text": "شكرا الاخ عمار على حسن التعامل رشف وجهتنا الاولى",
+   "text_translated": null,
+   "published_at": "2026-12-27T13:07:46.336Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJZ_1jIQBXfxUR7NZU6LCPplk",
+   "owner_reply": "هلا وغلا مجاهد، عمار بيفرح لما يسمع هالكلام، وكوننا وجهتك الأولى هذا يشرفنا، بالخدمة دايم 🩵",
+   "collected_at": "2026-12-27T13:09:34Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "شكر للموظف عمار على حسن التعامل وجعل الفرع وجهة أولى",
+    "staff_mentions": [
+     {
+      "name": "عمار",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT25WUU0yTkRVR3BKVERaNFVubzJjWFZrYkdabWNYYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-uyunaljawa",
+   "brand": "رشف",
+   "branch_name": "عيون الجواء - طريق الملك فهد",
+   "city": "عيون الجواء",
+   "stars": 5,
+   "text": "",
+   "text_translated": null,
+   "published_at": "2026-12-27T06:50:51.367Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJuVnVa6CneBURXAxeZAEW-mk",
+   "owner_reply": "يا مرحبا، تشرفنا بزيارتك 🩵",
+   "collected_at": "2026-12-27T13:09:34Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "تقييم خماسي النجوم بدون تعليق نصي",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
   {
    "id": "Ci9DQUlRQUNvZENodHljRjlvT2xCbUxXbGpTV1ZUUldGTVQwUnhjV293YUc1VWJHYxAB",
    "source": "apify",
