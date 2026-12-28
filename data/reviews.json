@@ -1,6 +1,354 @@
 {
- "updated_at": "2026-12-28T06:21:10Z",
+ "updated_at": "2026-12-28T18:59:34Z",
  "reviews": [
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT21sZlVFUjZlRE5pU1VoNWJuSkpVRXBSVldodlNrRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-hazm",
+   "brand": "رشف",
+   "branch_name": "الرس - الحزم (شارع الجريف)",
+   "city": "الرس",
+   "stars": 5,
+   "text": "«حبيت أشكر الموظف بسام على حسن تعامله وذوقه، كان خدوم وبشوش وتعامله راقي من أول ما دخلت لين طلعت. صراحة وجود موظفين مثله يخلي الواحد يرجع للكفي مرة ثانية. الله يعطيه العافية ويبارك له.",
+   "text_translated": null,
+   "published_at": "2026-12-28T17:20:39.954Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJM1scVFrLgxURrgNoyU5fHDk",
+   "owner_reply": null,
+   "collected_at": "2026-12-28T18:58:37Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "شكر للموظف بسام على حسن تعامله وذوقه",
+    "staff_mentions": [
+     {
+      "name": "بسام",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2xOM1F6VnpZMVZaV2tSc2ExWnRZVWhCWW5WUlRVRRAB",
+   "source": "apify",
+   "branch_id": "armeema-rass",
+   "brand": "ارميما",
+   "branch_name": "الرس - مجمع روسيل",
+   "city": "الرس",
+   "stars": 5,
+   "text": "",
+   "text_translated": null,
+   "published_at": "2026-12-28T16:12:48.322Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%A2%D8%B1%D9%85%D9%8A%D9%85%D8%A7&query_place_id=ChIJsXj4-w_LgxURfsDL8l_g_3c",
+   "owner_reply": "تشرفنا بزيارتك، عساها دايم عامرة 🍔🧡",
+   "collected_at": "2026-12-28T18:58:37Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "تقييم خماسي بدون نص",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT25weWFVZHdlVmRrWWpsaFZEVjJSMk54UkRjelNuYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-unayzah-kingabdulaziz",
+   "brand": "رشف",
+   "branch_name": "عنيزة - طريق الملك عبدالعزيز",
+   "city": "عنيزة",
+   "stars": 5,
+   "text": "",
+   "text_translated": null,
+   "published_at": "2026-12-28T16:03:32.851Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJ7dQlfADtgRURVltPqlQdA5k",
+   "owner_reply": "يا مرحبا سامي، دايم على البال 🩵",
+   "collected_at": "2026-12-28T18:58:37Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "تقييم خماسي بدون نص",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2xSTVdXdDVUbnB3VkhOeU1FZGhZa05ZY3pkNU0yYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-unayzah-kingabdulaziz",
+   "brand": "رشف",
+   "branch_name": "عنيزة - طريق الملك عبدالعزيز",
+   "city": "عنيزة",
+   "stars": 5,
+   "text": "قهوتهم ممتازة و سعره زين",
+   "text_translated": null,
+   "published_at": "2026-12-28T15:08:19.376Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJ7dQlfADtgRURVltPqlQdA5k",
+   "owner_reply": "يا مرحبا، ممتازة والسعر زين، هذا اللي نبيه، عساها دايم عامرة 🩵",
+   "collected_at": "2026-12-28T18:58:37Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "taste",
+     "price"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "القهوة ممتازة والسعر مناسب",
+    "staff_mentions": [],
+    "products": [
+     "قهوة"
+    ],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2xKclkzVnVjWEIwUzFKME1sVm9RMmN6Um0xMloxRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-shananah",
+   "brand": "رشف",
+   "branch_name": "الرس - شارع الشنانة",
+   "city": "الرس",
+   "stars": 5,
+   "text": "",
+   "text_translated": null,
+   "published_at": "2026-12-28T10:54:06.544Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20%D9%83%D8%A7%D9%81%D9%8A%D9%87&query_place_id=ChIJK0_hObDLgxUR1aGuGOiI7tc",
+   "owner_reply": "يا أهلاً، الله يسعدكم 🩵",
+   "collected_at": "2026-12-28T18:58:37Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "تقييم خماسي بدون نص",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2xjMFgxOXFhV3BuY2pWWlpEWlFNSFo0WDJab2IzYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-uyunaljawa",
+   "brand": "رشف",
+   "branch_name": "عيون الجواء - طريق الملك فهد",
+   "city": "عيون الجواء",
+   "stars": 5,
+   "text": "👍🏻👍🏻👍🏻Thanks tofayel",
+   "text_translated": "👍🏻👍🏻👍🏻 شكرًا لك يا توفيل",
+   "published_at": "2026-12-28T09:10:22.595Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJuVnVa6CneBURXAxeZAEW-mk",
+   "owner_reply": "قام طفيل بدوره، ويسعدنا أنك لاحظت ذلك. شكرًا لك 🩵",
+   "collected_at": "2026-11-20T21:48:07Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "إشادة عامة بدون تفاصيل",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip",
+   "edited": true
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT25kYVJIRmhRamROYUZobE5Ya3RRUzEyU21oU01VRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-shananah",
+   "brand": "رشف",
+   "branch_name": "الرس - شارع الشنانة",
+   "city": "الرس",
+   "stars": 5,
+   "text": "",
+   "text_translated": null,
+   "published_at": "2026-12-28T08:43:56.687Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20%D9%83%D8%A7%D9%81%D9%8A%D9%87&query_place_id=ChIJK0_hObDLgxUR1aGuGOiI7tc",
+   "owner_reply": "تسلمين، منوّرة بزيارتك 🩵",
+   "collected_at": "2026-12-28T18:58:37Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "تقييم خماسي بدون نص",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT21KT2NtOXJMVFo0YUZKNFpIa3RORFJLTFVoWExWRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-shananah",
+   "brand": "رشف",
+   "branch_name": "الرس - شارع الشنانة",
+   "city": "الرس",
+   "stars": 5,
+   "text": "",
+   "text_translated": null,
+   "published_at": "2026-12-28T08:39:37.501Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20%D9%83%D8%A7%D9%81%D9%8A%D9%87&query_place_id=ChIJK0_hObDLgxUR1aGuGOiI7tc",
+   "owner_reply": "يا أهلاً، نشوفك على خير 🩵",
+   "collected_at": "2026-12-28T18:58:37Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "تقييم خماسي بدون نص",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT21ZMk4yZHhSR3BOVEV0RVRtbENVelZ3U1dZeVVIYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-uyunaljawa",
+   "brand": "رشف",
+   "branch_name": "عيون الجواء - طريق الملك فهد",
+   "city": "عيون الجواء",
+   "stars": 5,
+   "text": "خدمة ممتازة",
+   "text_translated": null,
+   "published_at": "2026-12-28T06:29:38.907Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJuVnVa6CneBURXAxeZAEW-mk",
+   "owner_reply": "هلا بك، الخدمة الممتازة هذي من شغل فريق الفرع، ننتظرك دايم 🩵",
+   "collected_at": "2026-12-28T18:58:37Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "stars-only",
+    "attempts": 1,
+    "v": 2
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2paTFVWVnZaVlJZU0dSbmN5MUNaMWd0TkRCM2RHYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-shananah",
+   "brand": "رشف",
+   "branch_name": "الرس - شارع الشنانة",
+   "city": "الرس",
+   "stars": 5,
+   "text": "Sanjeev the best 👍🏻❤️",
+   "text_translated": "سانجيف هو الأفضل 👍🏻❤️",
+   "published_at": "2026-12-28T04:53:05.407Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20%D9%83%D8%A7%D9%81%D9%8A%D9%87&query_place_id=ChIJK0_hObDLgxUR1aGuGOiI7tc",
+   "owner_reply": "سيسعد سانجيف بسماع هذا يا نواف 🩵",
+   "collected_at": "2026-12-28T18:58:37Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "إشادة بجودة الخدمة",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2pKNGFreEhWRTFmVDFwWExVWkRXVVpzYjNaWFZYYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-shananah",
+   "brand": "رشف",
+   "branch_name": "الرس - شارع الشنانة",
+   "city": "الرس",
+   "stars": 5,
+   "text": "",
+   "text_translated": null,
+   "published_at": "2026-12-28T04:42:50.105Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20%D9%83%D8%A7%D9%81%D9%8A%D9%87&query_place_id=ChIJK0_hObDLgxUR1aGuGOiI7tc",
+   "owner_reply": "نورتونا، وما نبي الغيبة تطول 🩵",
+   "collected_at": "2026-12-28T18:58:37Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "إشادة بالموظف Sanjeev",
+    "staff_mentions": [
+     {
+      "name": "Sanjeev",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2pGemNGbE5UbXRWY1dZNVJXRnVXR2R0ZUhZdGNXYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-shananah",
+   "brand": "رشف",
+   "branch_name": "الرس - شارع الشنانة",
+   "city": "الرس",
+   "stars": 5,
+   "text": "",
+   "text_translated": null,
+   "published_at": "2026-12-28T04:39:07.392Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20%D9%83%D8%A7%D9%81%D9%8A%D9%87&query_place_id=ChIJK0_hObDLgxUR1aGuGOiI7tc",
+   "owner_reply": "هلا بك، الله يسعدك 🩵",
+   "collected_at": "2026-12-28T18:58:37Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "تقييم 5 نجوم بدون تعليق نصي",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
   {
    "id": "Ci9DQUlRQUNvZENodHljRjlvT21NMFgySkVWV2MzZEROTGJHdFlNakJGWDJGU2JWRRAB",
    "source": "apify",
@@ -13,7 +361,7 @@
    "text_translated": "سانجيف",
    "published_at": "2026-12-28T04:27:51.987Z",
    "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20%D9%83%D8%A7%D9%81%D9%8A%D9%87&query_place_id=ChIJK0_hObDLgxUR1aGuGOiI7tc",
-   "owner_reply": null,
+   "owner_reply": "سيسعد سانجيف برؤية اسمه هنا 🩵",
    "collected_at": "2026-12-28T06:19:44Z",
    "analysis": {
     "sentiment": "positive",
@@ -17112,37 +17460,6 @@
     "model": "claude-haiku-5-5"
    },
    "alerted": "skip"
-  },
-  {
-   "id": "Ci9DQUlRQUNvZENodHljRjlvT2xjMFgxOXFhV3BuY2pWWlpEWlFNSFo0WDJab2IzYxAB",
-   "source": "apify",
-   "branch_id": "rshaf-uyunaljawa",
-   "brand": "رشف",
-   "branch_name": "عيون الجواء - طريق الملك فهد",
-   "city": "عيون الجواء",
-   "stars": 2,
-   "text": "تأخير وعدم انضباط بالوقت المحدد 👎🏻👎🏻",
-   "text_translated": null,
-   "published_at": "2026-11-20T11:41:44.135Z",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJuVnVa6CneBURXAxeZAEW-mk",
-   "owner_reply": "حياك الله دحيم، حقك علينا بموضوع التأخير ونعتذر لك، والملاحظة وصلت لإدارة الفرع. تواصل معنا واتساب 0502041122 مع وقت زيارتك أو رقم الطلب 🩵",
-   "collected_at": "2026-11-20T21:48:07Z",
-   "analysis": {
-    "sentiment": "negative",
-    "topics": [
-     "speed"
-    ],
-    "negative_topics": [
-     "speed"
-    ],
-    "severity": "low",
-    "summary": "شكوى من تأخير الخدمة وعدم الالتزام بالوقت",
-    "staff_mentions": [],
-    "products": [],
-    "action": "مراجعة أوقات التجهيز والخدمة مع الفريق لضمان الالتزام بالوقت المحدد للعملاء.",
-    "model": "claude-haiku-5-5"
-   },
-   "alerted": true
   },
   {
    "id": "Ci9DQUlRQUNvZENodHljRjlvT2xGMU4yRXdNR1p2YmxwTE5YaExSWEpqV1VVNGRGRRAB",
