@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T21:11:53Z",
+ "updated_at": "2026-12-29T23:01:54Z",
  "reviews": [
   {
    "id": "Ci9DQUlRQUNvZENodHljRjlvT200elkwSTBUamxKYWxWc1MweEZjVk5TWjJ3M2QyYxAB",
@@ -25,8 +25,67 @@
     "products": [],
     "action": "",
     "model": "stars-only",
-    "attempts": 1,
+    "attempts": 2,
     "v": 2
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2tWMmNVTm1hbE5ZY1dwdlUwczNiVmQ2T0ZWc2RWRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-uyunaljawa",
+   "brand": "رشف",
+   "branch_name": "عيون الجواء - طريق الملك فهد",
+   "city": "عيون الجواء",
+   "stars": 5,
+   "text": "ا تجربة رائعة بكل المقاييس! القهوة مضبوطة، والحلى لذيذ جداً.",
+   "text_translated": null,
+   "published_at": "2026-12-29T20:05:00.044Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJuVnVa6CneBURXAxeZAEW-mk",
+   "owner_reply": "يا أهلاً فطوم، فرحنا إن القهوة طلعت مضبوطة على ذوقك 🩵",
+   "collected_at": "2026-12-29T23:00:30Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "taste"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "تجربة رائعة؛ قهوة مضبوطة وحلى لذيذ جداً",
+    "staff_mentions": [],
+    "products": [
+     "قهوة",
+     "الحلى"
+    ],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT21wdU9GSkZUR05IWW1SUE9UTjVVbkkxVVhvMU4yYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-bukayriyah",
+   "brand": "رشف",
+   "branch_name": "البكيرية - طريق الملك عبدالعزيز",
+   "city": "البكيرية",
+   "stars": 5,
+   "text": "",
+   "text_translated": null,
+   "published_at": "2026-12-29T19:53:54.830Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJQxBHFQAZghURcfhIamLDdPM",
+   "owner_reply": "يا هلا بو إياد، يومك سعيد 🩵",
+   "collected_at": "2026-12-29T23:00:30Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "تقييم خماسي بدون نص، والحكم من النجوم فقط",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
    },
    "alerted": "skip"
   },
@@ -46,16 +105,21 @@
    "collected_at": "2026-12-29T21:11:03Z",
    "analysis": {
     "sentiment": "positive",
-    "topics": [],
+    "topics": [
+     "staff"
+    ],
     "negative_topics": [],
     "severity": "none",
-    "summary": "",
-    "staff_mentions": [],
+    "summary": "إشادة بالموظف إبراهيم بعبارة \"حليل\"",
+    "staff_mentions": [
+     {
+      "name": "ابراهيم",
+      "sentiment": "positive"
+     }
+    ],
     "products": [],
     "action": "",
-    "model": "stars-only",
-    "attempts": 1,
-    "v": 2
+    "model": "claude-haiku-5-5"
    },
    "alerted": "skip"
   },
@@ -75,16 +139,20 @@
    "collected_at": "2026-12-29T21:11:03Z",
    "analysis": {
     "sentiment": "negative",
-    "topics": [],
-    "negative_topics": [],
-    "severity": "medium",
-    "summary": "",
+    "topics": [
+     "availability"
+    ],
+    "negative_topics": [
+     "availability"
+    ],
+    "severity": "low",
+    "summary": "تقييم سلبي بنجمة واحدة يذكر الكوكيز، والمعنى غير واضح",
     "staff_mentions": [],
-    "products": [],
-    "action": "",
-    "model": "stars-only",
-    "attempts": 1,
-    "v": 2
+    "products": [
+     "كوكيز"
+    ],
+    "action": "التواصل مع العميل لمعرفة تفاصيل شكواه بخصوص الكوكيز والتأكد من توفرها",
+    "model": "claude-haiku-5-5"
    },
    "alerted": true
   },
@@ -107,13 +175,11 @@
     "topics": [],
     "negative_topics": [],
     "severity": "none",
-    "summary": "",
+    "summary": "تقييم خماسي بدون نص، والحكم من النجوم فقط",
     "staff_mentions": [],
     "products": [],
     "action": "",
-    "model": "stars-only",
-    "attempts": 1,
-    "v": 2
+    "model": "claude-haiku-5-5"
    },
    "alerted": "skip"
   },
@@ -136,13 +202,11 @@
     "topics": [],
     "negative_topics": [],
     "severity": "none",
-    "summary": "",
+    "summary": "إشادة عامة بكلمة \"ممتاز\" دون تفاصيل",
     "staff_mentions": [],
     "products": [],
     "action": "",
-    "model": "stars-only",
-    "attempts": 1,
-    "v": 2
+    "model": "claude-haiku-5-5"
    },
    "alerted": "skip"
   },
@@ -170,7 +234,7 @@
     "products": [],
     "action": "",
     "model": "stars-only",
-    "attempts": 1,
+    "attempts": 2,
     "v": 2
    },
    "alerted": "skip"
