@@ -1,6 +1,132 @@
 {
- "updated_at": "2026-12-29T02:56:50Z",
+ "updated_at": "2026-12-29T12:29:09Z",
  "reviews": [
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT25aMmFWRTRWMDkxVEdGaE1VeFdNRWQyZFdZdE9GRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-uyunaljawa",
+   "brand": "رشف",
+   "branch_name": "عيون الجواء - طريق الملك فهد",
+   "city": "عيون الجواء",
+   "stars": 5,
+   "text": "",
+   "text_translated": null,
+   "published_at": "2026-12-29T06:35:17.815Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJuVnVa6CneBURXAxeZAEW-mk",
+   "owner_reply": "مساك الله بالخير، نورتنا 🩵",
+   "collected_at": "2026-12-29T12:28:06Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "تقييم 5 نجوم بدون تعليق نصي",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2xoRlVVWjNabkUyTWkxTWVFZ3lkbnBXVEhoRlIxRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-uyunaljawa",
+   "brand": "رشف",
+   "branch_name": "عيون الجواء - طريق الملك فهد",
+   "city": "عيون الجواء",
+   "stars": 5,
+   "text": "خدمه كويسه والعامل الي اسمه توفال تعاملة جدا كويس",
+   "text_translated": null,
+   "published_at": "2026-12-29T05:44:36.878Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJuVnVa6CneBURXAxeZAEW-mk",
+   "owner_reply": "هلا والله، بنعلّم توفال بتعامله الكويس، وبالخدمة دايم 🩵",
+   "collected_at": "2026-12-29T12:28:06Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "خدمة جيدة وتعامل ممتاز من الموظف توفال",
+    "staff_mentions": [
+     {
+      "name": "توفال",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT21GTk5EbHhTMFV0Y3pOUmEzaE5aWGxTT0VsQkxWRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-unayzah-zamil",
+   "brand": "رشف",
+   "branch_name": "عنيزة - طريق زامل السليم",
+   "city": "عنيزة",
+   "stars": 5,
+   "text": "",
+   "text_translated": null,
+   "published_at": "2026-12-29T04:12:10.668Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJa3D0Y1XtgRURx9pBCpvbLyo",
+   "owner_reply": "تشرفنا بزيارتك 🩵",
+   "collected_at": "2026-12-29T12:28:06Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "تقييم 5 نجوم بدون تعليق نصي",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT200MFVGUnhablZrWlUxWlZFZGFTbWx6UlVwcmNXYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-unayzah-zamil",
+   "brand": "رشف",
+   "branch_name": "عنيزة - طريق زامل السليم",
+   "city": "عنيزة",
+   "stars": 3,
+   "text": "استغرب من طمع بعض التجار، يوم جمعه وبعد العشاء وواقف لي عامل واحد !! سياره وحده فقط قدامي وبدون مبالغه اخذ العامل حوالي 20 دقيقه او اكثر في تجهيز الطلب مسكين مو ملحق!! وبعد ما اوصل يقول لي ما اسوي لك ايس دريب ياخذ وقت كثير !! عجيب وانتظاري طيب ؟ المهم الفلات وايت عندهم لاتتعدونه 😋",
+   "text_translated": null,
+   "published_at": "2026-12-29T03:27:55.629Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJa3D0Y1XtgRURx9pBCpvbLyo",
+   "owner_reply": "حقك علينا في الانتظار، ونفرح إن الفلات وايت عجبك. الملاحظة وصلت لإدارة الفرع، وكلّمنا واتساب 0502041122 مع وقت الزيارة عشان نتابعها، ما قصرت 🩵",
+   "collected_at": "2026-12-29T12:28:06Z",
+   "analysis": {
+    "sentiment": "negative",
+    "topics": [
+     "speed",
+     "staff",
+     "availability"
+    ],
+    "negative_topics": [
+     "speed",
+     "staff",
+     "availability"
+    ],
+    "severity": "medium",
+    "summary": "انتظار أكثر من 20 دقيقة مع عامل واحد ورفض تحضير ايس دريب",
+    "staff_mentions": [],
+    "products": [
+     "ايس دريب",
+     "فلات وايت"
+    ],
+    "action": "توفير موظف إضافي في أوقات الذروة ومراجعة توفر المشروبات وسرعة تحضيرها لتجنب رفض الطلبات.",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": true
+  },
   {
    "id": "Ci9DQUlRQUNvZENodHljRjlvT2pGQlJHTnZVMlV5U0UxSVkxUlhNVUZ4ZDBReGJVRRAB",
    "source": "apify",
