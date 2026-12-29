@@ -1,6 +1,157 @@
 {
- "updated_at": "2026-12-28T18:59:34Z",
+ "updated_at": "2026-12-29T01:28:10Z",
  "reviews": [
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2pGQlJHTnZVMlV5U0UxSVkxUlhNVUZ4ZDBReGJVRRAB",
+   "source": "apify",
+   "branch_id": "armeema-rass",
+   "brand": "ارميما",
+   "branch_name": "الرس - مجمع روسيل",
+   "city": "الرس",
+   "stars": 5,
+   "text": "",
+   "text_translated": null,
+   "published_at": "2026-12-28T23:59:22.907Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%A2%D8%B1%D9%85%D9%8A%D9%85%D8%A7&query_place_id=ChIJsXj4-w_LgxURfsDL8l_g_3c",
+   "owner_reply": "حياك الله معين، نورتنا 🍔🧡",
+   "collected_at": "2026-12-29T01:26:54Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "تقييم خماسي بدون نص",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2poZlJFZExhR1l5VnpZM2FUbHlOSE5GYjJwek9WRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-unayzah-kingabdulaziz",
+   "brand": "رشف",
+   "branch_name": "عنيزة - طريق الملك عبدالعزيز",
+   "city": "عنيزة",
+   "stars": 5,
+   "text": "",
+   "text_translated": null,
+   "published_at": "2026-12-28T22:38:27.505Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJ7dQlfADtgRURVltPqlQdA5k",
+   "owner_reply": "أهلاً وسهلاً فواز، الله يسعدك 🩵",
+   "collected_at": "2026-12-29T01:26:54Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "تقييم خماسي بدون نص",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2tOTlIzQTJObWM1ZVVOalExTlhZMHBxVGpWV2RtYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-hazm",
+   "brand": "رشف",
+   "branch_name": "الرس - الحزم (شارع الجريف)",
+   "city": "الرس",
+   "stars": 5,
+   "text": "القهوه لذييذه وسريعين جدا وتعاملهم ممتاز خاصة رمضان",
+   "text_translated": null,
+   "published_at": "2026-12-28T21:11:55.494Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJM1scVFrLgxURrgNoyU5fHDk",
+   "owner_reply": "هلا وغلا، القهوة لذيذة والسرعة معها، ورمضان بيفرح إن اسمه انذكر 🩵",
+   "collected_at": "2026-12-29T01:26:54Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "taste",
+     "speed",
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "قهوة لذيذة وسرعة وتعامل ممتاز خاصة في رمضان",
+    "staff_mentions": [],
+    "products": [
+     "القهوة"
+    ],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2xGRWNFcGxXa3MzZFU4NGRGTk9OR3hRWlVKV1YyYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-buraydah-naziyah",
+   "brand": "رشف",
+   "branch_name": "بريدة - النازية (طريق الملك خالد)",
+   "city": "بريدة",
+   "stars": 5,
+   "text": "المساند الرسمي قهوتهم ❤️ حبيت",
+   "text_translated": null,
+   "published_at": "2026-12-28T19:01:32.988Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJKx-2PtpZfxURLHd-NlnOqSA",
+   "owner_reply": "قهوتنا صار لها مساند رسمي، وهذا أحلى شي نسمعه 🩵",
+   "collected_at": "2026-12-29T01:26:54Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "taste"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "يحب القهوة ويصفها بالمساند الرسمي",
+    "staff_mentions": [],
+    "products": [
+     "القهوة"
+    ],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT25wV09XNW9kekZXYld4SmVFMXNjRmhFZVdkNlZFRRAB",
+   "source": "apify",
+   "branch_id": "armeema-rass",
+   "brand": "ارميما",
+   "branch_name": "الرس - مجمع روسيل",
+   "city": "الرس",
+   "stars": 1,
+   "text": "جيته على المدح\nولكن انصدمت ان الاكل جدا عادي وفوقها بارد الاكل",
+   "text_translated": null,
+   "published_at": "2026-12-28T18:03:45.311Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%A2%D8%B1%D9%85%D9%8A%D9%85%D8%A7&query_place_id=ChIJsXj4-w_LgxURfsDL8l_g_3c",
+   "owner_reply": "نعتذر منك، برودة الأكل وطعمه اللي ما كان بمستوى توقعك وصلت لإدارة الفرع. إذا ممكن تراسلنا واتساب 0503579222 مع وقت الطلب عشان نتابع 🧡",
+   "collected_at": "2026-12-29T01:26:54Z",
+   "analysis": {
+    "sentiment": "negative",
+    "topics": [
+     "taste",
+     "other"
+    ],
+    "negative_topics": [
+     "taste",
+     "other"
+    ],
+    "severity": "low",
+    "summary": "الأكل عادي وبارد وخيّب توقع العميل",
+    "staff_mentions": [],
+    "products": [],
+    "action": "مراجعة جودة الطعم وتقديم الوجبات ساخنة بعد تجهيزها مباشرة في فرع الرس.",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": true
+  },
   {
    "id": "Ci9DQUlRQUNvZENodHljRjlvT21sZlVFUjZlRE5pU1VoNWJuSkpVRXBSVldodlNrRRAB",
    "source": "apify",
@@ -13,7 +164,7 @@
    "text_translated": null,
    "published_at": "2026-12-28T17:20:39.954Z",
    "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJM1scVFrLgxURrgNoyU5fHDk",
-   "owner_reply": null,
+   "owner_reply": "بسام خدوم وبشوش مثل ما وصفتي، وبنعلّمه بكلامك، الله يسعدك 🩵",
    "collected_at": "2026-12-28T18:58:37Z",
    "analysis": {
     "sentiment": "positive",
@@ -246,16 +397,16 @@
    "collected_at": "2026-12-28T18:58:37Z",
    "analysis": {
     "sentiment": "positive",
-    "topics": [],
+    "topics": [
+     "staff"
+    ],
     "negative_topics": [],
     "severity": "none",
-    "summary": "",
+    "summary": "خدمة ممتازة",
     "staff_mentions": [],
     "products": [],
     "action": "",
-    "model": "stars-only",
-    "attempts": 1,
-    "v": 2
+    "model": "claude-haiku-5-5"
    },
    "alerted": "skip"
   },
