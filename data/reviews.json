@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T11:51:26Z",
+ "updated_at": "2026-12-30T19:29:08Z",
  "reviews": [
   {
    "id": "Ci9DQUlRQUNvZENodHljRjlvT21kNWNYTkRhWGh5UWtocGFIRktXbWhHU2s5U01VRRAB",
@@ -74,13 +74,11 @@
     "topics": [],
     "negative_topics": [],
     "severity": "none",
-    "summary": "",
+    "summary": "تقييم خمس نجوم بدون تعليق نصي",
     "staff_mentions": [],
     "products": [],
     "action": "",
-    "model": "stars-only",
-    "attempts": 1,
-    "v": 2
+    "model": "claude-haiku-5-5"
    },
    "alerted": "skip"
   },
