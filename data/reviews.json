@@ -1,6 +1,41 @@
 {
- "updated_at": "2026-12-29T23:01:54Z",
+ "updated_at": "2026-12-30T02:42:44Z",
  "reviews": [
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2pCVmVuZzBSVzlTTlZONVEwbEdhRmRzZUZnMVNFRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-uyunaljawa",
+   "brand": "رشف",
+   "branch_name": "عيون الجواء - طريق الملك فهد",
+   "city": "عيون الجواء",
+   "stars": 5,
+   "text": "كل الشكر والتقدير للموظف طفيل في كوفي رشف، شخص خدوم وراقي في تعامله، ودلّني على العروض بكل رحابة صدر. ما قصّر والله، خدمة ممتازة وأسلوب راقٍ، الله يعطيه العافية ويكثر من أمثاله 🌹",
+   "text_translated": null,
+   "published_at": "2026-12-29T23:38:17.381Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJuVnVa6CneBURXAxeZAEW-mk",
+   "owner_reply": "يا هلا عزيز، طفيل يستاهل وكلامك بيوصله اليوم، نشوفك قريب 🩵",
+   "collected_at": "2026-12-30T02:40:21Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff",
+     "price"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "موظف خدوم وراقٍ دلّ العميل على العروض بكل رحابة صدر",
+    "staff_mentions": [
+     {
+      "name": "طفيل",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
   {
    "id": "Ci9DQUlRQUNvZENodHljRjlvT200elkwSTBUamxKYWxWc1MweEZjVk5TWjJ3M2QyYxAB",
    "source": "apify",
@@ -20,13 +55,11 @@
     "topics": [],
     "negative_topics": [],
     "severity": "none",
-    "summary": "",
+    "summary": "تقييم بخمس نجوم بدون تعليق نصي",
     "staff_mentions": [],
     "products": [],
     "action": "",
-    "model": "stars-only",
-    "attempts": 2,
-    "v": 2
+    "model": "claude-haiku-5-5"
    },
    "alerted": "skip"
   },
@@ -229,13 +262,11 @@
     "topics": [],
     "negative_topics": [],
     "severity": "none",
-    "summary": "",
+    "summary": "تقييم بخمس نجوم بدون تعليق نصي",
     "staff_mentions": [],
     "products": [],
     "action": "",
-    "model": "stars-only",
-    "attempts": 2,
-    "v": 2
+    "model": "claude-haiku-5-5"
    },
    "alerted": "skip"
   },
