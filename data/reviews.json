@@ -1,6 +1,33 @@
 {
- "updated_at": "2026-12-30T19:29:08Z",
+ "updated_at": "2026-12-30T23:46:13Z",
  "reviews": [
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2w5a2VtVlBjM28wUzBSbE0zUnhNa0ozYmtOaVVWRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-badaie",
+   "brand": "رشف",
+   "branch_name": "البدائع - طريق الملك فيصل",
+   "city": "البدائع",
+   "stars": 5,
+   "text": "",
+   "text_translated": null,
+   "published_at": "2026-12-30T19:48:08.661Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJq88hLsYnghURAWx69ipkKoo",
+   "owner_reply": "الله يسلمك، نورتنا 🩵",
+   "collected_at": "2026-12-30T23:44:50Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "تقييم 5 نجوم بدون تعليق نصي",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
   {
    "id": "Ci9DQUlRQUNvZENodHljRjlvT21kNWNYTkRhWGh5UWtocGFIRktXbWhHU2s5U01VRRAB",
    "source": "apify",
