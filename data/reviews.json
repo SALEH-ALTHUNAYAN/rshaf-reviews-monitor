@@ -1,6 +1,35 @@
 {
- "updated_at": "2026-12-31T23:07:26Z",
+ "updated_at": "2026-12-31T23:34:20Z",
  "reviews": [
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2w5NVZHeFlabXhGWjFOV1UwTXhYMnh5YkU5VWNXYxAB",
+   "source": "apify",
+   "branch_id": "armeema-riyadhalkhabra",
+   "brand": "ارميما",
+   "branch_name": "رياض الخبراء",
+   "city": "رياض الخبراء",
+   "stars": 5,
+   "text": "الاكل مره لذيذ اعجبني وجيت من عنيييزه سمعت مدح كبير وجربته وطلع قد المدح وزود انصحكم فيه🤩👏🏻👏🏻👏🏻",
+   "text_translated": null,
+   "published_at": "2026-12-31T22:11:03.686Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%A2%D8%B1%D9%85%D9%8A%D9%85%D8%A7&query_place_id=ChIJZfrLTwA5ghURLsY5s7dTucY",
+   "owner_reply": "مشوارك من عنيزة ما راح على الفاضي، وفرحنا إن الأكل عجبك، بالعافية 🍔🧡",
+   "collected_at": "2026-12-31T23:32:39Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "taste"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "أعجب العميل الأكل ونصح به بعد سماع مدح كبير",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
   {
    "id": "Ci9DQUlRQUNvZENodHljRjlvT2pSSFVGVktSa2xvV21KZlduUnBNemh3TFdsRlFYYxAB",
    "source": "apify",
