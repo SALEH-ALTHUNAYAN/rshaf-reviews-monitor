@@ -1,6 +1,76 @@
 {
- "updated_at": "2026-12-31T17:53:47Z",
+ "updated_at": "2026-12-31T23:07:26Z",
  "reviews": [
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2pSSFVGVktSa2xvV21KZlduUnBNemh3TFdsRlFYYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-unayzah-kingabdulaziz",
+   "brand": "رشف",
+   "branch_name": "عنيزة - طريق الملك عبدالعزيز",
+   "city": "عنيزة",
+   "stars": 5,
+   "text": "سرعة في الخدمة وحسن تعامل واستقبال راقٍ من الموظف ابراهيم بشوش ومحترم ويستاهل كل الشكر والتقدير. القهوة ممتازة، وعروض التطبيق جميلة ومميزة وتستاهل الاستفادة منها. شكرًا لكم على التجربة الجميلة، وبإذن الله تتكرر الزيارة 🤍",
+   "text_translated": null,
+   "published_at": "2026-12-31T20:55:44.247Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJ7dQlfADtgRURVltPqlQdA5k",
+   "owner_reply": "مساك الله بالخير خالد، ابراهيم بيفرح بهالشهادة، والقهوة الممتازة تنتظرك مرة ثانية 🩵",
+   "collected_at": "2026-12-31T23:05:45Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "speed",
+     "staff",
+     "taste",
+     "price"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "خدمة سريعة وموظف مميز وقهوة ممتازة وعروض تطبيق جميلة",
+    "staff_mentions": [
+     {
+      "name": "ابراهيم",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [
+     "قهوة"
+    ],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT21oM1JEaG1TMDlOU2t4ZlRuaHVTRXR0VURWMGJGRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-badaie",
+   "brand": "رشف",
+   "branch_name": "البدائع - طريق الملك فيصل",
+   "city": "البدائع",
+   "stars": 3,
+   "text": "كوفي كويس",
+   "text_translated": null,
+   "published_at": "2026-12-31T19:22:51.617Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJq88hLsYnghURAWx69ipkKoo",
+   "owner_reply": "الكوفي كويس عندك وإحنا نبيه أحسن، فأي اقتراح عندك ننتظره يا ابو مالك. كلّمنا واتساب 0502041122 🩵",
+   "collected_at": "2026-12-31T23:05:45Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "taste"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "العميل يصف القهوة بأنها جيدة",
+    "staff_mentions": [],
+    "products": [
+     "قهوة"
+    ],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": true
+  },
   {
    "id": "Ci9DQUlRQUNvZENodHljRjlvT2tGa1NIRllUbGxWV1RsblYxaFFlRkl6ZDJSYVEyYxAB",
    "source": "apify",
@@ -13,7 +83,7 @@
    "text_translated": null,
    "published_at": "2026-12-31T17:52:09.241Z",
    "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJQxBHFQAZghURcfhIamLDdPM",
-   "owner_reply": null,
+   "owner_reply": "حياكم الله دايم 🩵",
    "collected_at": "2026-12-31T17:52:48Z",
    "analysis": {
     "sentiment": "positive",
@@ -40,7 +110,7 @@
    "text_translated": null,
    "published_at": "2026-12-31T17:49:10.346Z",
    "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJHQ-vgIU5ghUR85KEhchZuJ8",
-   "owner_reply": null,
+   "owner_reply": "المكان جميل بوجودكم، ومستوى الجودة أمانة علينا وبنحافظ عليه 🩵",
    "collected_at": "2026-12-31T17:52:48Z",
    "analysis": {
     "sentiment": "positive",
