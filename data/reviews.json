@@ -1,6 +1,150 @@
 {
- "updated_at": "2027-01-01T06:48:29Z",
+ "updated_at": "2027-01-01T16:40:14Z",
  "reviews": [
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT25kblZtMXVPRGxPUzBnM05HVlJWWEoyZDNWWVNtYxAB",
+   "source": "apify",
+   "branch_id": "armeema-rass",
+   "brand": "ارميما",
+   "branch_name": "الرس - مجمع روسيل",
+   "city": "الرس",
+   "stars": 5,
+   "text": "",
+   "text_translated": null,
+   "published_at": "2027-01-01T13:03:45.809Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%A2%D8%B1%D9%85%D9%8A%D9%85%D8%A7&query_place_id=ChIJsXj4-w_LgxURfsDL8l_g_3c",
+   "owner_reply": "مساك الله بالخير، نورتنا 🍔🧡",
+   "collected_at": "2027-01-01T16:39:10Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "تقييم 5 نجوم بدون تعليق نصي",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2sxMVkwdHZaMFpqVDBjM1JtNVFYems0U1RkcWVXYxAB",
+   "source": "apify",
+   "branch_id": "armeema-rass",
+   "brand": "ارميما",
+   "branch_name": "الرس - مجمع روسيل",
+   "city": "الرس",
+   "stars": 5,
+   "text": "زين",
+   "text_translated": null,
+   "published_at": "2027-01-01T12:34:55.764Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%A2%D8%B1%D9%85%D9%8A%D9%85%D8%A7&query_place_id=ChIJsXj4-w_LgxURfsDL8l_g_3c",
+   "owner_reply": "الزين يكفينا، حياكم مرة ثانية 🍔🧡",
+   "collected_at": "2027-01-01T16:39:10Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "تعليق إيجابي قصير: \"زين\"",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT25wSGNFVjRiazlvUzFwYVpWTjZORFpTZEMxblpGRRAB",
+   "source": "apify",
+   "branch_id": "armeema-rass",
+   "brand": "ارميما",
+   "branch_name": "الرس - مجمع روسيل",
+   "city": "الرس",
+   "stars": 5,
+   "text": "",
+   "text_translated": null,
+   "published_at": "2027-01-01T10:39:24.932Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%A2%D8%B1%D9%85%D9%8A%D9%85%D8%A7&query_place_id=ChIJsXj4-w_LgxURfsDL8l_g_3c",
+   "owner_reply": "هلا والله، وجودكم يفرحنا 🍔🧡",
+   "collected_at": "2027-01-01T16:39:10Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "تقييم 5 نجوم بدون تعليق نصي",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT25JMWJHTmhZMlptYUdKaFoyeGxZV1kwUVVNeFpGRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-riyadhalkhabra",
+   "brand": "رشف",
+   "branch_name": "رياض الخبراء - شارع محمد الخضير",
+   "city": "رياض الخبراء",
+   "stars": 5,
+   "text": "اريد شكر البريسطا اسم مالك وسيم على حسن المعامله و الشغل بإحترافيه عاليه",
+   "text_translated": null,
+   "published_at": "2027-01-01T08:09:50.598Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJHQ-vgIU5ghUR85KEhchZuJ8",
+   "owner_reply": "وسيم أدى اللي عليه وزيادة، وبنعلّمه بحسن المعاملة والاحترافية العالية 🩵",
+   "collected_at": "2027-01-01T16:39:10Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "شكر للباريستا مالك وسيم على حسن المعاملة والاحترافية",
+    "staff_mentions": [
+     {
+      "name": "مالك وسيم",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT205SGFIZHNUMWR6WTJVdGVGTmpkRmxOZGxwRllXYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-riyadhalkhabra",
+   "brand": "رشف",
+   "branch_name": "رياض الخبراء - شارع محمد الخضير",
+   "city": "رياض الخبراء",
+   "stars": 5,
+   "text": "Kashmiri is great",
+   "text_translated": "الكشميريون رائعون",
+   "published_at": "2027-01-01T08:06:35.517Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJHQ-vgIU5ghUR85KEhchZuJ8",
+   "owner_reply": "يسعدني أن الكشميري نال إعجابك، أراك قريباً 🩵",
+   "collected_at": "2026-12-01T08:18:08Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "other"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "تقييم إيجابي قصير بالإنجليزية دون تفاصيل",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
   {
    "id": "Ci9DQUlRQUNvZENodHljRjlvT20xM05VcE5WVEJ2U1hBeFdtUlllRVJwYkdOWlZHYxAB",
    "source": "apify",
@@ -13793,35 +13937,6 @@
     "products": [
      "القهوة"
     ],
-    "action": "",
-    "model": "claude-haiku-5-5"
-   },
-   "alerted": "skip"
-  },
-  {
-   "id": "Ci9DQUlRQUNvZENodHljRjlvT205SGFIZHNUMWR6WTJVdGVGTmpkRmxOZGxwRllXYxAB",
-   "source": "apify",
-   "branch_id": "rshaf-riyadhalkhabra",
-   "brand": "رشف",
-   "branch_name": "رياض الخبراء - شارع محمد الخضير",
-   "city": "رياض الخبراء",
-   "stars": 5,
-   "text": "Kashmiri is great",
-   "text_translated": "الكشميريون رائعون",
-   "published_at": "2026-12-01T06:05:20.885Z",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJHQ-vgIU5ghUR85KEhchZuJ8",
-   "owner_reply": "أهلاً وسهلاً! يسعدنا أن الطعام الكشميري نال إعجابكم، ونتطلع إلى عودتكم مجدداً 🩵",
-   "collected_at": "2026-12-01T08:18:08Z",
-   "analysis": {
-    "sentiment": "positive",
-    "topics": [
-     "other"
-    ],
-    "negative_topics": [],
-    "severity": "none",
-    "summary": "تقييم إيجابي قصير بالإنجليزية دون تفاصيل",
-    "staff_mentions": [],
-    "products": [],
     "action": "",
     "model": "claude-haiku-5-5"
    },
