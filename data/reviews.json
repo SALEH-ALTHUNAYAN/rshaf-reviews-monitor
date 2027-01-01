@@ -1,6 +1,73 @@
 {
- "updated_at": "2027-01-01T16:40:14Z",
+ "updated_at": "2027-01-01T23:13:36Z",
  "reviews": [
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2xwcVkxWk5NRlZ4U1RoaFZsSXdRbDloZDFoRGEzYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-buraydah-aliibnabitalib",
+   "brand": "رشف",
+   "branch_name": "بريدة - طريق علي بن أبي طالب",
+   "city": "بريدة",
+   "stars": 5,
+   "text": "ماشاء الله تبارك الله السبانيش لاتيه البارد تااااريخي واخلاق موظفين الي موجودين بالمغرب والعشاء ممتازه وسرعه بالخدمه",
+   "text_translated": null,
+   "published_at": "2027-01-01T17:44:00.460Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJZ_1jIQBXfxUR7NZU6LCPplk",
+   "owner_reply": "السبانش لاتيه البارد طلع تاريخي عندك، وأخلاق الفريق وسرعتهم بالمغرب والعشاء بيوصلهم كلامك عنها 🩵",
+   "collected_at": "2027-01-01T23:12:47Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "taste",
+     "staff",
+     "speed"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "إعجاب بسبانيش لاتيه البارد وأخلاق الموظفين وسرعة الخدمة",
+    "staff_mentions": [],
+    "products": [
+     "سبانيش لاتيه البارد"
+    ],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2tZeFF6WkVObmx5WkY4MVMxaGxiSEpVZVhCb04yYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-shananah",
+   "brand": "رشف",
+   "branch_name": "الرس - شارع الشنانة",
+   "city": "الرس",
+   "stars": 5,
+   "text": "عبدالله الوهيبي محترم وهو الي يخليني اجي",
+   "text_translated": null,
+   "published_at": "2027-01-01T17:17:51.115Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20%D9%83%D8%A7%D9%81%D9%8A%D9%87&query_place_id=ChIJK0_hObDLgxUR1aGuGOiI7tc",
+   "owner_reply": "أهلاً وسهلاً، عبدالله يستاهل هالكلمة، ويكفينا إنه سبب رجعتك لنا 🩵",
+   "collected_at": "2027-01-01T23:12:47Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "إشادة بأدب الموظف عبدالله الوهيبي وأنه سبب تكرار الزيارة",
+    "staff_mentions": [
+     {
+      "name": "عبدالله الوهيبي",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
   {
    "id": "Ci9DQUlRQUNvZENodHljRjlvT25kblZtMXVPRGxPUzBnM05HVlJWWEoyZDNWWVNtYxAB",
    "source": "apify",
