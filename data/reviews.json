@@ -1,6 +1,41 @@
 {
- "updated_at": "2026-12-31T23:34:20Z",
+ "updated_at": "2027-01-01T06:48:29Z",
  "reviews": [
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT20xM05VcE5WVEJ2U1hBeFdtUlllRVJwYkdOWlZHYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-rass-kingfahd",
+   "brand": "رشف",
+   "branch_name": "الرس - طريق الملك فهد",
+   "city": "الرس",
+   "stars": 3,
+   "text": "الهوت تشوكلت مايستحق سعره ابداً 13 ريال على وش مدري عباره عن ماء فقط والطعم حااامض",
+   "text_translated": null,
+   "published_at": "2027-01-01T00:15:15.433Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJsXOFxN_LgxURBC_JSCvJdu4",
+   "owner_reply": "حقك علينا، طعم الهوت شوكلت الحامض وخفتها ما يرضينا. ملاحظتك على الطعم والسعر وصلت لإدارة الفرع، وابعث لنا على الواتساب 0502041122 مع وقت الزيارة 🩵",
+   "collected_at": "2027-01-01T06:47:32Z",
+   "analysis": {
+    "sentiment": "negative",
+    "topics": [
+     "taste",
+     "price"
+    ],
+    "negative_topics": [
+     "taste",
+     "price"
+    ],
+    "severity": "low",
+    "summary": "شكوى من طعم الهوت تشوكلت الحامض ومائيته وسعره المرتفع",
+    "staff_mentions": [],
+    "products": [
+     "هوت تشوكلت"
+    ],
+    "action": "مراجعة وصفة الهوت تشوكلت وجودة الكاكاو المستخدم، ومراجعة تسعيره مقارنةً بحجمه وجودته.",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": true
+  },
   {
    "id": "Ci9DQUlRQUNvZENodHljRjlvT2w5NVZHeFlabXhGWjFOV1UwTXhYMnh5YkU5VWNXYxAB",
    "source": "apify",
