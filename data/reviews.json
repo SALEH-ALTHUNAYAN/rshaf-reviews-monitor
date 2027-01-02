@@ -1,6 +1,67 @@
 {
- "updated_at": "2027-01-01T23:34:34Z",
+ "updated_at": "2027-01-02T06:04:41Z",
  "reviews": [
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT2t4S0xXUldNR2xhYlRGVlQyZGxUMDg0ZGxCeExXYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-badaie",
+   "brand": "رشف",
+   "branch_name": "البدائع - طريق الملك فيصل",
+   "city": "البدائع",
+   "stars": 5,
+   "text": "",
+   "text_translated": null,
+   "published_at": "2027-01-02T03:24:16.586Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJq88hLsYnghURAWx69ipkKoo",
+   "owner_reply": "الله يسعدك، تشرفنا بزيارتك 🩵",
+   "collected_at": "2027-01-02T06:03:09Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "تقييم 5 نجوم بدون نص",
+    "staff_mentions": [],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT21jNGR6ZzFOM0E1ZWxwd1dIcFphMXBQWDJWaWRrRRAB",
+   "source": "apify",
+   "branch_id": "rshaf-uyunaljawa",
+   "brand": "رشف",
+   "branch_name": "عيون الجواء - طريق الملك فهد",
+   "city": "عيون الجواء",
+   "stars": 5,
+   "text": "Thank you mr Topail good your service",
+   "text_translated": "شكراً لك سيد توبايل، خدمتك جيدة",
+   "published_at": "2027-01-02T02:42:34.649Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJuVnVa6CneBURXAxeZAEW-mk",
+   "owner_reply": "سيسعد توبايل بسماع هذا يا سالم. الخدمة الجيدة هي بالضبط ما نسعى إليه 🩵",
+   "collected_at": "2027-01-02T06:03:09Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "شكر للموظف Topail وإشادة بجودة الخدمة",
+    "staff_mentions": [
+     {
+      "name": "Topail",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
   {
    "id": "Ci9DQUlRQUNvZENodHljRjlvT2xwcVkxWk5NRlZ4U1RoaFZsSXdRbDloZDFoRGEzYxAB",
    "source": "apify",
