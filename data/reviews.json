@@ -1,6 +1,40 @@
 {
- "updated_at": "2027-01-02T06:04:41Z",
+ "updated_at": "2027-01-02T13:30:29Z",
  "reviews": [
+  {
+   "id": "Ci9DQUlRQUNvZENodHljRjlvT21OWFZ6RXlSMG80VG05SlgyMWtiREZLTWt0TlNuYxAB",
+   "source": "apify",
+   "branch_id": "rshaf-badaie",
+   "brand": "رشف",
+   "branch_name": "البدائع - طريق الملك فيصل",
+   "city": "البدائع",
+   "stars": 5,
+   "text": "عبّد الملك\nممتاز",
+   "text_translated": null,
+   "published_at": "2027-01-02T10:32:27.468Z",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%B4%D9%81%20RSHAF&query_place_id=ChIJq88hLsYnghURAWx69ipkKoo",
+   "owner_reply": "حياك الله، بنعلّم عبدالملك إنه طلع ممتاز عندك 🩵",
+   "collected_at": "2027-01-02T13:29:31Z",
+   "analysis": {
+    "sentiment": "positive",
+    "topics": [
+     "staff"
+    ],
+    "negative_topics": [],
+    "severity": "none",
+    "summary": "إشادة قصيرة بالتجربة مع ذكر اسم شخص",
+    "staff_mentions": [
+     {
+      "name": "عبّد الملك",
+      "sentiment": "positive"
+     }
+    ],
+    "products": [],
+    "action": "",
+    "model": "claude-haiku-5-5"
+   },
+   "alerted": "skip"
+  },
   {
    "id": "Ci9DQUlRQUNvZENodHljRjlvT2t4S0xXUldNR2xhYlRGVlQyZGxUMDg0ZGxCeExXYxAB",
    "source": "apify",
